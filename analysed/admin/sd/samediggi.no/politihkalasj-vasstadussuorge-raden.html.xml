@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Politihkalasj vásstádussuorge ráden / Sámedikkeráde / Organisasjåvnå struktuvrra / Sámmedikke birra  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>292</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Sammedikke-birra/Organisasjaavnaa-struktuvrra/Samedikkerade/Politihkalasj-vasstadussuorge-raden</origFileName><parallel_text xml:lang="nob" location="politiske-ansvarsomraader-i-raadet.html"/><parallel_text xml:lang="sma" location="politihkeles-diedtesuerkieh-raeresne.html"/><parallel_text xml:lang="sme" location="politihkalas-ovddasvastadussuorggit-radis.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Politihkalasj>"
+	"politihkalasj" A Attr @>N #1->2
+: 
+"<vásstádussuorge>"
+	"suorgge" N Sem/Plc-abstr Pl Nom @HNOUN #2->0
+		"vásstádus" N Sem/Prod-ling Cmp/SgNom Cmp #2->0
+: 
+"<ráden>"
+	"ráde" N Sem/Org_Prod-cogn Ess @<SPRED #3->2
+	"ráde" N Sem/Org_Prod-cogn Sg Ine @<ADVL #3->2
+: 
+"<¶>"
+	"¶" CLB #4->2
+:\n
+"<Sámediggepresidænnta>"
+	"presidænnta" N Sem/Hum Sg Nom @>N #1->2
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #1->2
+: 
+"<Aili>"
+	"Aili" N Prop Sem/Fem Attr @>N #2->3
+: 
+"<Keskitalo>"
+	"Keskitalo" N Prop Sem/Sur Sg Gen @>N #3->8
+	"Keskitalo" N Prop Sem/Sur Sg Nom @SUBJ> #3->8
+: 
+"<ja>"
+	"ja" CC @CNP #4->3
+: 
+"<Sámediggeráde>"
+	"ráde" N Sem/Org_Prod-cogn Sg Nom @SUBJ> #5->3
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #5->3
+	"ráde" N Sem/Org_Prod-cogn Pl Nom @SUBJ> #5->3
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #5->3
+: 
+"<ietjá>"
+	"ietjá" Pron Indef Attr @>N #6->7
+: 
+"<ájrrasa>"
+	"ájras" N Sem/Hum Pl Nom @SUBJ> #7->8
+: 
+"<li>"
+	"liehket" <aux> V IV Ind Prs Pl3 @FAUX #8->0
+: 
+"<mierredam>"
+	"mierredit" <mv> V TV Gram/3syll PrfPrc @IMV #9->8
+: 
+"<ja>"
+	"ja" CC @CNP #10->9
+: 
+"<juogatjam>"
+	"juogatjit" <mv> V TV Gram/3syll PrfPrc @IMV #11->9
+: 
+"<politihkalasj>"
+	"politihkalasj" A Attr @>N #12->13
+: 
+"<vásstádussuorgijt>"
+	"suorgge" N Sem/Plc-abstr Pl Acc @<OBJ #13->11
+		"vásstádus" N Sem/Prod-ling Cmp/SgNom Cmp #13->11
+: 
+"<gaskanisá>"
+	"gaskan" Adv PxPl3 @<ADVL #14->11
+	"gasska" N Sem/Feat-measr_Plc Sg Ine PxPl3 @<ADVL #14->11
+"<.>"
+	"." CLB #15->8
+: 
+"<Dánna>"
+	"dánna" Adv @ADVL> #1->2
+	"dát" Pron Dem Sg Ine @ADVL> #1->2
+: 
+"<gávna>"
+	"gávnnat" <mv> V TV Imprt Sg2 @FMV #2->0
+	"gávnnat" <mv> V TV Ind Prs Sg2 @FMV #2->0
+: 
+"<guhtimusj>"
+	"guhtimusj" Pron Rel Sg Nom @SUBJ> #3->6
+: 
+"<politihkalasj>"
+	"politihkalasj" A Attr @>N #4->5
+: 
+"<suorges>"
+	"suorgge" N Sem/Plc-abstr Sg Ela @ADVL> #5->6
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FS-N< #6->2
+: 
+"<geŋga>"
+	"guhti" Pron Indef Sg Gen Foc/Neg-k @>N #7->8
+	"guhti" Pron Indef Sg Gen Foc/Pos-k @>N #7->8
+	"gæŋŋga" N Sem/Dummytag Sg Gen @>N #7->8
+	"gæŋŋga" A Sg Gen @>N #7->8
+: 
+"<vásstádus>"
+	"vásstádus" N Sem/Prod-ling Sg Nom @<SPRED #8->6
+"<.>"
+	"." CLB #9->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Media>"
+	"media" N Sem/Org Pl Nom @HNOUN #1->0
+	"media" N Sem/Org Sg Nom @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Ann-Mari>"
+	"Ann-Mari" N Prop Sem/Fem Attr @>N #1->2
+: 
+"<Thomassen>"
+	"Thomassen" N Prop Sem/Sur Sg Nom @HNOUN #2->0
+: 
+"<¶>"
+	"¶" CLB #3->2
+:\n
+
+]]></dependency></body></document>

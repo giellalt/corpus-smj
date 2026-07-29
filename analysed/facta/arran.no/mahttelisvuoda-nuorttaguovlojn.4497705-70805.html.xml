@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>41</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/mahttelisvuoda-nuorttaguovlojn.4497705-70805.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Máhttelisvuoda>"
+	"máhttelisvuohta" N Sem/State Pl Nom @SUBJ> #1->2
+	"máhttelisvuohta" N Sem/State Sg Gen @>N #1->2
+: 
+"<nuorttaguovlojn>"
+	"nuorttaguovllo" N Sem/Plc Pl Ine @X #2->0
+	"nuorttaguovllo" N Sem/Plc Sg Com @X #2->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #3->4
+: 
+"<Árran>"
+	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #4->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #5->6
+: 
+"<julevsáme>"
+	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #6->7
+: 
+"<guovdásj>"
+	"guovdásj" N Sem/Plc Sg Nom @X #7->0
+"</>"
+	"/" PUNCT MIDDLE #8->9
+"<lulesamisk>"
+	"lulesamisk" ? @X #9->0
+: 
+"<senter>"
+	"senter" ? @X #10->0
+: 
+"<¶>"
+	"¶" CLB #11->4
+:\n
+"<Máhttelisvuoda>"
+	"máhttelisvuohta" N Sem/State Pl Nom @HNOUN #1->0
+: 
+"<nuorttaguovlojn>"
+	"nuorttaguovllo" N Sem/Plc Pl Ine @<ADVL #2->1
+	"nuorttaguovllo" N Sem/Plc Sg Com @<ADVL #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Stivrrajådediddje>"
+	"stivrrajådediddje" N Sem/Hum Gram/NomAg Sg Nom @>N #1->2
+	"stivrrajådediddje" N Sem/Hum Gram/NomAg Pl Nom @SUBJ> #1->2
+	"stivrrajådediddje" N Sem/Hum Gram/NomAg Sg Gen @>N #1->2
+: 
+"<Johan>"
+	"Johan" N Prop Sem/Mal Attr @>N #2->3
+: 
+"<Petter>"
+	"Petter" N Prop Sem/Mal Attr @>N #3->4
+: 
+"<Barlindhaug>"
+	"Barlindhaug" N Prop Sem/Sur Attr @>N #4->5
+: 
+"<Barlindhaug>"
+	"Barlindhaug" N Prop Sem/Sur Sg Nom <ext> @SUBJ> #5->7
+: 
+"<ASan>"
+	"AS" N Prop Sem/Org ACR Err/Orth Sg Ine <hab> @ADVL> #6->7
+: 
+"<lej>"
+	"liehket" <mv> V IV Ind Prt Sg3 SentInit @FMV #7->0
+: 
+"<sáhkavuorro>"
+	"sáhkavuorro" N Sem/Prod-audio Sg Nom <ext> @<SUBJ #8->7
+: 
+"<Rájsá>"
+	"Rájsá" ? @X #9->0
+: 
+"<joarkkaskåvlå>"
+	"joarkkaskåvllå" N Sem/Edu_Org Sg Gen @>Num #10->11
+: 
+"<18.01.>"
+	"18.01." Num Arab Sem/Date Sg Nom @<ADVL #11->7
+: 
+"<2007>"
+	"2007" Num Arab Sem/Year Sg Gen @<ADVL #12->7
+: 
+"<temabiejven>"
+	"biejves" N Sem/Act Ess @<SPRED #13->7
+		"tiebmá" N Err/Orth Sem/Semcon Cmp/SgGen Cmp #13->7
+	"biejvve" N Sem/Plc_Time Sg Ine @<ADVL #13->7
+		"tiebmá" N Err/Orth Sem/Semcon Cmp/SgGen Cmp #13->7
+	"biejves" N Sem/Act Ess @<SPRED #13->7
+		"tiebmá" N Err/Orth Sem/Semcon Cmp/SgNom Cmp #13->7
+	"biejvve" N Sem/Plc_Time Sg Ine @<ADVL #13->7
+		"tiebmá" N Err/Orth Sem/Semcon Cmp/SgNom Cmp #13->7
+: 
+"<">"
+	""" PUNCT #14->15
+"<Makkár>"
+	"makkár" Pron Rel Sg Nom @SUBJ> #15->18
+: 
+"<máhttelisvuoda>"
+	"máhttelisvuohta" N Sem/State Pl Nom @SUBJ> #16->18
+: 
+"<nuorttan>"
+	"nuorttan" Adv @ADVL> #17->18
+: 
+"<gávnnuji>"
+	"gávnnut" <mv> V IV Ind Prs Pl3 @FS-<ADVL #18->7
+"<?>"
+	"?" CLB #19->18
+"<">"
+	""" PUNCT #1->1
+"<.>"
+	"." CLB #2->2
+: 
+"<Barlindhauga>"
+	"Barlindhaug" N Prop Sem/Sur Sg Gen @>N #1->2
+: 
+"<låbijn>"
+	"loahpe" N Sem/Time Pl Ine @ADVL> #2->3
+	"loahpe" N Sem/Time Sg Com @ADVL> #2->3
+: 
+"<almmudip>"
+	"almmudit" <mv> V IV Gram/3syll Imprt Pl1 @FMV #3->0
+	"almmudit" <mv> V IV Gram/3syll Ind Prs Pl1 @FMV #3->0
+: 
+"<suv>"
+	"sån" Pron Pers Sg3 Gen @>N #4->5
+: 
+"<lågådallamav>"
+	"lågådallam" N Sem/Dummytag Gram/NomAct Sg Acc @<OBJ #5->3
+: 
+"<">"
+	""" PUNCT #6->7
+"<Máhttelisvuoda>"
+	"máhttelisvuohta" N Sem/State Pl Nom @<SUBJ #7->8
+	"máhttelisvuohta" N Sem/State Sg Gen @>N #7->8
+: 
+"<nuorttaguovlojn>"
+	"nuorttaguovllo" N Sem/Plc Pl Ine @<ADVL #8->3
+"<">"
+	""" PUNCT #9->8
+"<,>"
+	"," CLB #10->11
+: 
+"<majt>"
+	"mij" Pron Rel Pl Acc @OBJ> #11->14
+: 
+"<dárruj>"
+	"dárro" N Sem/Hum_Lang Sg Ill @ADVL> #12->14
+: 
+"<dánna>"
+	"dánna" Adv @ADVL> #13->14
+	"dát" Pron Dem Sg Ine @ADVL> #13->14
+: 
+"<gávna>"
+	"gávnnat" <mv> V TV Ind Prs Sg2 @FS-N< #14->8
+"<.>"
+	"." CLB #15->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

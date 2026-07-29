@@ -1,0 +1,144 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Registrerim</title><genre code="admin"/><author><person firstname="" lastname="kirken.no" sex="unknown" born="" nationality=""/></author><year>2020</year><wordcount>35</wordcount><conversion_status type="standard"/><availability><license type="standard"/></availability><origFileName>https://kirken.no/globalassets/kirken.no/aktuelt/filer%202020/infoplakater%20og%20registreringsmal/lulesam%20-%20korona%20-%20registreringsplakat.pdf</origFileName><parallel_text xml:lang="eng" location="korona_registreringsplakat_eng.pdf"/><parallel_text xml:lang="nno" location="korona_registreringsplakat_nynorsk.pdf"/><parallel_text xml:lang="nob" location="korona_registreringsplakat_nob.pdf"/><parallel_text xml:lang="sma" location="korona_registreringsplakat_sma.pdf"/><parallel_text xml:lang="sme" location="korona_registreringsplakat_sme.pdf"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 180635 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Oajválattja>"
+	"oajválasj" N Sem/Org Pl Nom @SUBJ> #1->2
+: 
+"<li>"
+	"liehket" <aux> V IV Ind Prs Pl3 @FAUX #2->0
+: 
+"<mierredam>"
+	"mierredit" <mv> V TV Gram/3syll PrfPrc @IMV #3->2
+: 
+"<hæhttup>"
+	"hæhttut" <aux> V IV Ind Prs Pl1 @FAUX #4->2
+: 
+"<diehtet>"
+	"diehtet" <mv> V TV Inf @IMV #5->4
+: 
+"<gudi>"
+	"guhti" Pron Rel Pl Nom @SUBJ> #6->7
+: 
+"<li>"
+	"liehket" <mv> V IV Ind Prs Pl3 @FS-N< #7->5
+: 
+"<girkkon>"
+	"girkko" N Sem/Build_Org Sg Ine @<ADVL #8->7
+"<,>"
+	"," CLB #9->10
+: 
+"<váj>"
+	"váj" CC @CVP #10->7
+	"váj" CS @CVP #10->7
+: 
+"<máhttep>"
+	"máhttet" <aux> V TV Ind Prs Pl1 @FS-<ADVL #11->7
+: 
+"<viehkedit>"
+	"viehkedit" <mv> V TV Gram/3syll Inf @FS-IMV #12->11
+: 
+"<jus>"
+	"jus" CS @CVP #13->14
+: 
+"<sjaddá>"
+	"sjaddat" <aux> V IV Ind Prs Sg3 @FS-<ADVL #14->12
+: 
+"<dárbbo>"
+	"dárbbo" N Sem/Perc-phys Sg Nom @<SUBJ #15->14
+: 
+"<njoammomav>"
+	"njoammot" Ex/V IV Der/NomAct N Sg Acc @OBJ> #16->17
+: 
+"<guoradit>"
+	"guoradit" <mv> V TV Gram/3syll Inf @FS-IMV #17->14
+:  
+"<¶>"
+	"¶" CLB #18->2
+:\n
+"<Dán>"
+	"dát" Pron Dem Sg Gen Attr @>N #1->2
+	"dát" Pron Dem Sg Ill Attr @>N #1->2
+	"dát" Pron Dem Sg Ine Attr @>N #1->2
+: 
+"<girkkon>"
+	"girkko" N Sem/Build_Org Ess @ADVL> #2->4
+	"girkko" N Sem/Build_Org Sg Ine @ADVL> #2->4
+: 
+"<guosse>"
+	"guosse" N Sem/Hum Pl Nom @SUBJ> #3->4
+: 
+"<tjálli>"
+	"tjállet" <mv> V TV Ind Prs Pl3 @FMV #4->0
+: 
+"<ietjasa>"
+	"iesj" Pron Refl Sg Acc PxPl3 @<OBJ #5->4
+: 
+"<namáv>"
+	"namma" N Sem/Cat Sg Acc @<OBJ #6->4
+: 
+"<ja>"
+	"ja" CC @CNP #7->6
+: 
+"<telefåvnnånummarav>"
+	"nummar" N Sem/Sign Sg Acc @<OBJ #8->6
+		"telefåvnnå" N Sem/Obj-el Cmp/SgNom Cmp #8->6
+"<.>"
+	"." CLB #9->4
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Listav>"
+	"lissta" N Sem/Txt Sg Acc @OBJ> #1->2
+: 
+"<vuorkkip>"
+	"vuorkkit" <mv> V TV Ind Prs Pl1 @FMV #2->0
+: 
+"<10>"
+	"10" Num Arab Sem/Time-clock Sg Nom @SUBJ> #3->6
+	"10" Num Arab Sem/ID @>N #3->6
+	"10" Num Arab Sem/Time-clock Pl Nom @>N #3->6
+	"10" Num Arab Sem/Time-clock Sg Gen @>N #3->6
+	"10" Num Arab Sg Nom @SUBJ> #3->6
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Sg Gen @>P #4->5
+: 
+"<åvddål>"
+	"åvddål" Po @ADVL> #5->6
+: 
+"<dåssjiduvvá>"
+	"dåssjidit" Ex/V Ex/TV Der/PassL <mv> V IV Ind Prs Sg3 @FMV #6->2
+"<.>"
+	"." CLB #7->2
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Dát>"
+	"dát" Pron Dem Sg Nom @SUBJ> #1->2
+: 
+"<tjuovvu>"
+	"tjuovvot" <mv> V TV Ind Prs Sg3 @FMV #2->0
+: 
+"<Covid-19>"
+	"covid-19" N Sem/State-sick ACR Pl Nom @<SUBJ #3->2
+	"covid-19" N Sem/State-sick ACR Sg Nom @<SUBJ #3->2
+"<->"
+	"-" PUNCT MIDDLE #4->5
+"<njuolgadustjállaga§>"
+	"njuolgadustjállaga§" ? @X #5->0
+: 
+"<13.>"
+	"13" A Arab Ord Attr @X #6->0
+:  
+"<¶>"
+	"¶" CLB #7->2
+:\n
+"<Registrerim>"
+	"registrierit" <mv> V TV PrfPrc @IMV #1->0
+:  
+"<¶>"
+	"¶" CLB #2->1
+:\n
+
+]]></dependency></body></document>

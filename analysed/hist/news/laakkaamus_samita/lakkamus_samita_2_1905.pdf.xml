@@ -1,0 +1,1609 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="hist"/><author><unknown/></author><wordcount>4127</wordcount><conversion_status type="standard"/><availability><license type="standard"/></availability><multilingual/><origFileName>../Laakkaamus_Samita/Låkkåmus_samita_2_1905.pdf</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Säula>"
+	"Säula" ? @X #1->0
+: 
+"<ftuorra>"
+	"ftuorra" ? @X #2->0
+: 
+"<ammo>"
+	"ammo" ? @X #3->0
+: 
+"<=>"
+	"=" PUNCT #4->5
+: 
+"<äpme>"
+	"äpme" ? @X #5->0
+"<.>"
+	"." CLB #6->6
+: 
+"<">"
+	""" PUNCT #1->2
+"<fDiibji>"
+	"fDiibji" ? @X #2->0
+: 
+"<tä>"
+	"tä" ? @X #3->0
+: 
+"<riefatam>"
+	"riefatam" ? @X #4->0
+: 
+"<manna>"
+	"mij" Pron Rel Ess @ADVL> #5->8
+	"mij" Pron Rel Sg Ine @ADVL> #5->8
+"<,>"
+	"," CLB #6->5
+: 
+"<parne>"
+	"parne" ? @X #7->0
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit Err/Orth @FMV #8->0
+: 
+"<mibji>"
+	"mibji" ? @X #9->0
+: 
+"<røattetum>"
+	"røattetum" ? @X #10->0
+"<.>"
+	"." CLB #11->8
+"<">"
+	""" PUNCT #1->9
+: 
+"<“>"
+	"“" PUNCT LEFT #2->9
+"<'>"
+	"'" PUNCT #3->4
+"<Diåu>"
+	"Diåu" ? @X #4->0
+: 
+"<ietfi>"
+	"ietfi" ? @X #5->0
+: 
+"<Supmel>"
+	"Supmel" ? @X #6->0
+: 
+"<märaltam>"
+	"märaltam" ? @X #7->0
+"<,>"
+	"," CLB #8->7
+: 
+"<att>"
+	"att" N Sem/Cat ABBR Gram/IAbbr Pl Nom @HNOUN #9->0
+	"att" N Sem/Cat ABBR Gram/IAbbr Sg Nom @HNOUN #9->0
+: 
+"<fän>"
+	"fän" ? @X #10->0
+: 
+"<älfoSroatti>"
+	"älfoSroatti" ? @X #11->0
+: 
+"<ietja§>"
+	"ietja§" ? @X #12->0
+: 
+"<aimvriefatam>"
+	"aimvriefatam" ? @X #13->0
+: 
+"<5j3arneio>"
+	"5j3arneio" ? @X #14->0
+"<.>"
+	"." CLB #15->9
+"<">"
+	""" PUNCT #1->2
+: 
+"<3lina>"
+	"3lina" ? @X #2->0
+"<=>"
+	"=" PUNCT #3->4
+"<riefatam>"
+	"riefatam" ? @X #4->0
+: ^
+"<arne>"
+	"arne" ? @X #5->0
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Pl3 SentInit Err/Orth @FMV #6->0
+	"liehket" <mv> V IV Ind Prs Sg2 SentInit Err/Orth @FMV #6->0
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit Err/Orth @FMV #6->0
+: 
+"<nappo>"
+	"nappo" ? @X #7->0
+: 
+"<Supntela>"
+	"Supntela" ? @X #8->0
+: 
+"<.>"
+	"." CLB #9->6
+"<ftuorra>"
+	"ftuorra" ? @X #1->0
+: 
+"<jäulanoattaltaffa>"
+	"jäulanoattaltaffa" ? @X #2->0
+: 
+"<mibji>"
+	"mibji" ? @X #3->0
+"<.>"
+	"." CLB #4->4
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Sat>"
+	"Sat" ? @X #1->0
+: 
+"<manna>"
+	"mij" Pron Rel Ess @ADVL> #2->5
+	"mij" Pron Rel Sg Ine @ADVL> #2->5
+"<,>"
+	"," CLB #3->2
+: 
+"<futti>"
+	"futti" ? @X #4->0
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit Err/Orth @FMV #5->0
+: 
+"<mibji>"
+	"mibji" ? @X #6->0
+: 
+"<riefatam>"
+	"riefatam" ? @X #7->0
+"<,>"
+	"," CLB #8->7
+: 
+"<fätjotuioma>"
+	"fätjotuioma" ? @X #9->0
+: 
+"<Sntmanuel>"
+	"Sntmanuel" ? @X #10->0
+"<,>"
+	"," CLB #11->10
+: 
+"<Supmef>"
+	"Supmef" ? @X #12->0
+: 
+"<miaina>"
+	"miaina" ? @X #13->0
+"<.>"
+	"." CLB #14->5
+: 
+"<Mi>"
+	"Mi" ? @X #1->0
+: 
+"<tat>"
+	"tat" ? @X #2->0
+: 
+"<manna>"
+	"mij" Pron Rel Ess @ADVL> #3->4
+	"mij" Pron Rel Sg Ine @ADVL> #3->4
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit Err/Orth @FS-N< #4->0
+"<,>"
+	"," CLB #5->4
+: 
+"<tat>"
+	"tat" ? @X #6->0
+: 
+"<nmofeturotoa>"
+	"nmofeturotoa" ? @X #7->0
+: 
+"<faif>"
+	"faif" ? @X #8->0
+: 
+"<tjietfafammuft>"
+	"tjietfafammuft" ? @X #9->0
+: 
+"<fu>"
+	"fu" ? @X #10->0
+: 
+"<namaift>"
+	"namaift" ? @X #11->0
+"<,>"
+	"," CLB #12->11
+: 
+"<maifte>"
+	"maifte" ? @X #13->0
+: 
+"<färt>"
+	"fært" Pron Indef Attr @X #14->0
+: 
+"<oftaf>"
+	"oftaf" ? @X #15->0
+: 
+"<tietet>"
+	"tietet" ? @X #16->0
+: 
+"<ärotäm>"
+	"ärotäm" ? @X #17->0
+: 
+"<fu>"
+	"fu" ? @X #18->0
+: 
+"<äiito§>"
+	"äiito§" ? @X #19->0
+: 
+"<parfoift>"
+	"parfoift" ? @X #20->0
+"<.>"
+	"." CLB #21->4
+: 
+"<9Jtia>"
+	"9Jtia" ? @X #1->0
+: 
+"<Säneftibje>"
+	"Säneftibje" ? @X #2->0
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Pl3 SentInit Err/Orth @FMV #3->0
+	"liehket" <mv> V IV Ind Prs Sg2 SentInit Err/Orth @FMV #3->0
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit Err/Orth @FMV #3->0
+: 
+"<Suptnela>"
+	"Suptnela" ? @X #4->0
+: ©iona 
+"<riemteš>"
+	"riemteš" ? @X #5->0
+: 
+"<fänäfi§>"
+	"fänäfi§" ? @X #6->0
+"<.>"
+	"." CLB #7->3
+: 
+"<tltnama>"
+	"tltnama" ? @X #1->0
+: 
+"<fänäfafaf>"
+	"fänäfafaf" ? @X #2->0
+"<)>"
+	")" PUNCT RIGHT #3->4
+: 
+"<paja§>"
+	"paja§" ? @X #4->0
+"<=>"
+	"=" PUNCT #5->6
+"<anetutomif>"
+	"anetutomif" ? @X #6->0
+"<)>"
+	")" PUNCT RIGHT #7->8
+: 
+"<ietjafa>"
+	"ietjafa" ? @X #8->0
+: 
+"<rifaift>"
+	"rifaift" ? @X #9->0
+"<,>"
+	"," CLB #10->9
+: 
+"<tualla>"
+	"tualla" ? @X #11->0
+: 
+"<i>"
+	"ij" <aux> V IV Neg Ind Prs Sg2 @FAUX #12->0
+: 
+"<läf>"
+	"läf" ? @X #13->0
+"<)>"
+	")" PUNCT RIGHT #14->15
+: 
+"<näit>"
+	"näit" ? @X #15->0
+: ©iona 
+"<fänäfafa>"
+	"fänäfafa" ? @X #16->0
+: 
+"<fautoi>"
+	"fautoi" ? @X #17->0
+"<.>"
+	"." CLB #18->12
+: ©än 
+"<fuobba>"
+	"fuobba" ? @X #1->0
+: 
+"<l>"
+	"liehket" <mv> V IV Ind Prs Sg3 Clt @FMV #2->0
+"<)>"
+	")" PUNCT RIGHT #3->2
+"<ärrarouota§>"
+	"ärrarouota§" ? @X #4->0
+: 
+"<ietja§>"
+	"ietja§" ? @X #5->0
+: 
+"<älfi>"
+	"älfi" ? @X #6->0
+: 
+"<nanne>"
+	"nanne" Adv @<ADVL #7->2
+"<.>"
+	"." CLB #8->2
+: 
+"<Säppe>"
+	"Säppe" ? @X #1->0
+: 
+"<tän>"
+	"tän" ? @X #2->0
+: 
+"<ja>"
+	"ja" CC @CNP #3->2
+: 
+"<män>"
+	"män" ? @X #4->0
+: 
+"<tjäffäljin>"
+	"tjäffäljin" ? @X #5->0
+"<,>"
+	"," CLB #6->5
+: 
+"<ju§>"
+	"ju§" ? @X #7->0
+: 
+"<ntäi>"
+	"ntäi" ? @X #8->0
+: 
+"<aHa§>"
+	"aHa§" ? @X #9->0
+: 
+"<jaffin>"
+	"jaffin" ? @X #10->0
+: 
+"<fu>"
+	"fu" ? @X #11->0
+: 
+"<nala>"
+	"nala" ? @X #12->0
+"<,>"
+	"," CLB #13->14
+: 
+"<ja>"
+	"ja" CC @CVP #14->0
+: 
+"<fän>"
+	"fän" ? @X #15->0
+: 
+"<fuobba>"
+	"fuobba" ? @X #16->0
+: 
+"<ntiatu>"
+	"ntiatu" ? @X #17->0
+: 
+"<jaaftan>"
+	"jaaftan" ? @X #18->0
+: 
+"<miaina>"
+	"miaina" ? @X #19->0
+: 
+"<mia>"
+	"mia" ? @X #20->0
+: 
+"<ftuorra>"
+	"ftuorra" ? @X #21->0
+: 
+"<märräfjit>"
+	"märräfjit" ? @X #22->0
+: 
+"<ja>"
+	"ja" CC @CNP #23->22
+: 
+"<fiertamit>"
+	"fiertamit" ? @X #24->0
+"<.>"
+	"." CLB #25->14
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<SÖaipe>"
+	"SÖaipe" ? @X #1->0
+: 
+"<mia>"
+	"mia" ? @X #2->0
+: 
+"<tnaimof>"
+	"tnaimof" ? @X #3->0
+"<)>"
+	")" PUNCT RIGHT #4->5
+: 
+"<lulun>"
+	"liehket" <mv> V IV Cond Pl3 @FMV #5->0
+: 
+"<tiemtoat>"
+	"tiemtoat" ? @X #6->0
+: 
+"<atooft>"
+	"atooft" ? @X #7->0
+: 
+"<ja>"
+	"ja" CC @CVP #8->5
+: 
+"<manai>"
+	"manai" ? @X #9->0
+: 
+"<lafai>"
+	"lafai" ? @X #10->0
+: 
+"<fitet>"
+	"fitet" ? @X #11->0
+: 
+"<japiemetit>"
+	"japiemetit" ? @X #12->0
+: 
+"<faifa>"
+	"faifa" ? @X #13->0
+: 
+"<äutäft>"
+	"äutäft" ? @X #14->0
+"<,>"
+	"," CLB #15->14
+: 
+"<ntarn>"
+	"ntarn" ? @X #16->0
+: 
+"<Supmel>"
+	"Supmel" ? @X #17->0
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Pl3 SentInit Err/Orth @FMV #18->5
+	"liehket" <mv> V IV Ind Prs Sg2 SentInit Err/Orth @FMV #18->5
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit Err/Orth @FMV #18->5
+: 
+"<taffam>"
+	"taffam" ? @X #19->0
+: 
+"<mia>"
+	"mia" ? @X #20->0
+: 
+"<äutäft>"
+	"äutäft" ? @X #21->0
+"<,>"
+	"," CLB #22->23
+: 
+"<ja>"
+	"ja" CC @CVP #23->18
+: 
+"<aitan>"
+	"aitan" ? @X #24->0
+: 
+"<äutäft>"
+	"äutäft" ? @X #25->0
+"<,>"
+	"," CLB #26->25
+: 
+"<mato>"
+	"mato" ? @X #27->0
+: 
+"<fän>"
+	"fän" ? @X #28->0
+: 
+"<fitta>"
+	"fitta" ? @X #29->0
+: 
+"<ja>"
+	"ja" CC @CNP #30->29
+: 
+"<falfa>"
+	"falfa" ? @X #31->0
+: 
+"<taffat>"
+	"taffat" ? @X #32->0
+: 
+"<miaina>"
+	"miaina" ? @X #33->0
+"<.>"
+	"." CLB #34->5
+: 
+"<%>"
+	"%" N Symbol Sg Nom @HNOUN #1->0
+:  
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Satte>"
+	"sadde" N Sem/Hum Err/Orth Gram/NomAg Pl Nom @SUBJ> #1->2
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Pl3 SentInit Err/Orth @FMV #2->0
+: ©mevje 
+"<tuaft>"
+	"tuaft" ? @X #3->0
+: 
+"<dbtjon>"
+	"dbtjon" ? @X #4->0
+: 
+"<ruoptot>"
+	"ruopptot" Err/Orth Adv @<ADVL #5->2
+: 
+"<ietjae>"
+	"ietjae" ? @X #6->0
+: 
+"<tuotta>"
+	"tuotta" ? @X #7->0
+: 
+"<flaggam>"
+	"flaggam" ? @X #8->0
+: 
+"<jata>"
+	"jata" ? @X #9->0
+: 
+"<tipfjom>"
+	"tipfjom" ? @X #10->0
+"<,>"
+	"," CLB #11->10
+: 
+"<mangel>"
+	"mangel" ? @X #12->0
+: 
+"<få>"
+	"få" ? @X #13->0
+: 
+"<Söuona>"
+	"Söuona" ? @X #14->0
+: 
+"<ntärfa>"
+	"ntärfa" ? @X #15->0
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Sg2 SentInit Err/Orth @FMV #16->2
+: 
+"<maltetum>"
+	"maltetum" ? @X #17->0
+: 
+"<ierit>"
+	"ierit" Adv @<ADVL #18->16
+: 
+"<tafte>"
+	"tafte" ? @X #19->0
+"<.>"
+	"." CLB #20->2
+: ©merje 
+"<atef>"
+	"atef" ? @X #1->0
+: 
+"<jala>"
+	"jala" ? @X #2->0
+: 
+"<latte>"
+	"laddet" <mv> V IV Imprt Sg2 @FMV #3->0
+: 
+"<ffaøøa>"
+	"ffaøøa" ? @X #4->0
+: 
+"<ietjaS>"
+	"ietjaS" ? @X #5->0
+: 
+"<miffi§>"
+	"miffi§" ? @X #6->0
+: 
+"<ruoSfaina>"
+	"ruoSfaina" ? @X #7->0
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Sg2 SentInit Err/Orth @FMV #8->3
+: 
+"<tålen>"
+	"tålen" ? @X #9->0
+: 
+"<man>"
+	"man" Adv @<ADVL #10->8
+"<*>"
+	"*" PUNCT #11->12
+: 
+"<itam>"
+	"itam" ? @X #12->0
+: 
+"<emcrje>"
+	"emcrje" ? @X #13->0
+: 
+"<almofa>"
+	"almofa" ? @X #14->0
+: 
+"<autan>"
+	"autan" ? @X #15->0
+: 
+"<måbbe>"
+	"måbbe" ? @X #16->0
+: 
+"<fubnelatj>"
+	"fubnelatj" ? @X #17->0
+: 
+"<tdnomiåŧfin>"
+	"tdnomiåŧfin" ? @X #18->0
+"<.>"
+	"." CLB #19->3
+: 
+"<,>"
+	"," CLB #1->6
+"<R'ä>"
+	"R'ä" ? @X #2->0
+: 
+"<tat>"
+	"tat" ? @X #3->0
+: 
+"<maino§>"
+	"maino§" ? @X #4->0
+: 
+"<fänafišs>"
+	"fänafišs" ? @X #5->0
+: ©uftaf 
+"<2>"
+	"2" Num Arab Sem/Time-clock Pl Nom @HNOUN #6->0
+	"2" Num Arab Sem/Time-clock Sg Nom @HNOUN #6->0
+	"2" Num Arab Sg Nom @HNOUN #6->0
+: 
+"<5lboIf>"
+	"5lboIf" ? @X #7->0
+: 
+"<tdvoi>"
+	"tdvoi" ? @X #8->0
+: 
+"<Spfflantan>"
+	"Spfflantan" ? @X #9->0
+: 
+"<Sutfjentfa>"
+	"Sutfjentfa" ? @X #10->0
+: 
+"<lävopieteft>"
+	"lävopieteft" ? @X #11->0
+"<,>"
+	"," CLB #12->11
+: 
+"<talloi>"
+	"talloi" ? @X #13->0
+: 
+"<fuobbin>"
+	"fuobbin" ? @X #14->0
+: 
+"<fmänffalattjaf>"
+	"fmänffalattjaf" ? @X #15->0
+"<)>"
+	")" PUNCT RIGHT #16->17
+: 
+"<tam>"
+	"tam" ? @X #17->0
+: 
+"<ale>"
+	"alle" N Sem/Plc Sg Gen @X #18->0
+"<!>"
+	"!" CLB #19->6
+: 
+"<ja>"
+	"ja" CC @CVP #1->0
+: 
+"<miffi§>"
+	"miffi§" ? @X #2->0
+: 
+"<flaøøato>"
+	"flaøøato" ? @X #3->0
+: 
+"<ietjafa>"
+	"ietjafa" ? @X #4->0
+: 
+"<tårvofuotoa>"
+	"tårvofuotoa" ? @X #5->0
+: 
+"<autån>"
+	"autån" ? @X #6->0
+"<.>"
+	"." CLB #7->1
+: 
+"<.>"
+	"." CLB #1->1
+"<Ranne>"
+	"Ranne" N Prop Sem/Fem Sg Nom @X #1->0
+: 
+"<iffeni§>"
+	"iffeni§" ? @X #2->0
+: 
+"<amaš>"
+	"amaš" ? @X #3->0
+: 
+"<rila>"
+	"rila" ? @X #4->0
+: 
+"<i>"
+	"ij" <aux> V IV Neg Ind Prs Sg2 @FAUX #5->0
+: 
+"<almatjal>"
+	"almatjal" ? @X #6->0
+"<)>"
+	")" PUNCT RIGHT #7->8
+: 
+"<muoinin>"
+	"muoinin" ? @X #8->0
+: 
+"<tam>"
+	"tam" ? @X #9->0
+: 
+"<alef>"
+	"alef" ? @X #10->0
+: 
+"<lineto>"
+	"lineto" ? @X #11->0
+: 
+"<ictja§>"
+	"ictja§" ? @X #12->0
+: 
+"<miffi§>"
+	"miffi§" ? @X #13->0
+: 
+"<ruo§faina>"
+	"ruo§faina" ? @X #14->0
+"<,>"
+	"," CLB #15->14
+: 
+"<tappe>"
+	"tappe" ? @X #16->0
+: 
+"<fi>"
+	"fi" N Sem/Lang ABBR Gram/IAbbr Pl Nom @<SUBJ #17->5
+	"fi" N Sem/Lang ABBR Gram/IAbbr Sg Nom @<SUBJ #17->5
+: 
+"<mnitin>"
+	"mnitin" ? @X #18->0
+: 
+"<tam>"
+	"tam" ? @X #19->0
+: 
+"<muottafift>"
+	"muottafift" ? @X #20->0
+: 
+"<tiema>"
+	"tiema" ? @X #21->0
+"<»>"
+	"»" PUNCT RIGHT #22->21
+"<,>"
+	"," CLB #23->5
+: 
+"<matta>"
+	"madda" N Sem/Dummytag Sg Gen @>A #24->25
+: 
+"<tjappa>"
+	"tjábbe" A Err/Orth Attr @X #25->0
+: 
+"<lantam>"
+	"lantam" ? @X #26->0
+: 
+"<ttiuovtan>"
+	"ttiuovtan" ? @X #27->0
+"<.>"
+	"." CLB #28->5
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Sopanalattjaf>"
+	"Sopanalattjaf" ? @X #1->0
+"<)>"
+	")" PUNCT RIGHT #2->3
+: 
+"<roibnijin>"
+	"roibnijin" ? @X #3->0
+: 
+"<aftat>"
+	"aftat" ? @X #4->0
+: 
+"<¶>"
+	"¶" CLB #5->5
+:\n
+"<Varjeli>"
+	"Varjeli" ? @X #1->0
+: 
+"<târro'juompl>"
+	"târro'juompl" ? @X #2->0
+"<)>"
+	")" PUNCT RIGHT #3->4
+: 
+"<miertijin>"
+	"miertijin" ? @X #4->0
+: 
+"<patarit>"
+	"patarit" ? @X #5->0
+: 
+"<japanalattjai>"
+	"japanalattjai" ? @X #6->0
+: 
+"<äutäft>"
+	"äutäft" ? @X #7->0
+"<.>"
+	"." CLB #8->8
+: 
+"<2Bimaf>"
+	"2Bimaf" ? @X #1->0
+: 
+"<tan>"
+	"tan" N ABBR Gram/IAbbr Pl Nom @HNOUN #2->0
+	"tan" N ABBR Gram/IAbbr Sg Nom @HNOUN #2->0
+: 
+"<jafe>"
+	"jafe" ? @X #3->0
+: 
+"<muofta§>"
+	"muofta§" ? @X #4->0
+: 
+"<peiroen>"
+	"peiroen" ? @X #5->0
+: 
+"<miertijin>"
+	"miertijin" ? @X #6->0
+: 
+"<farjelaf>"
+	"farjelaf" ? @X #7->0
+"<)>"
+	")" PUNCT RIGHT #8->9
+: 
+"<mabbet>"
+	"mabbet" ? @X #9->0
+: 
+"<japanalattjaita>"
+	"japanalattjaita" ? @X #10->0
+: 
+"<nano§>"
+	"nano§" ? @X #11->0
+: 
+"<fäftnifam>"
+	"fäftnifam" ? @X #12->0
+"<,>"
+	"," CLB #13->12
+: 
+"<tport>"
+	"tport" ? @X #14->0
+: 
+"<tJlrtpuram>"
+	"tJlrtpuram" ? @X #15->0
+"<,>"
+	"," CLB #16->17
+: 
+"<man>"
+	"man" Adv @<ADVL #17->2
+: 
+"<äutäft>"
+	"äutäft" ? @X #18->0
+: 
+"<mäbbe>"
+	"mäbbe" ? @X #19->0
+: 
+"<tufana>"
+	"tufana" ? @X #20->0
+: 
+"<japanalatj>"
+	"japanalatj" ? @X #21->0
+: 
+"<tärro'älmat>"
+	"tärro'älmat" ? @X #22->0
+"<)>"
+	")" PUNCT RIGHT #23->24
+: 
+"<jalo>"
+	"jalo" ? @X #24->0
+"<.>"
+	"." CLB #25->2
+"<flafgi>"
+	"flafgi" ? @X #1->0
+: 
+"<lebjin>"
+	"lebjin" ? @X #2->0
+: 
+"<mabbam>"
+	"mabbam" ? @X #3->0
+: 
+"<ietjafa>"
+	"ietjafa" ? @X #4->0
+: 
+"<päffam>"
+	"päffam" ? @X #5->0
+"<.>"
+	"." CLB #6->6
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<SOfdbbe>"
+	"SOfdbbe" ? @X #1->0
+: 
+"<tujana>"
+	"tujana" ? @X #2->0
+: 
+"<favjelatj>"
+	"favjelatj" ? @X #3->0
+: 
+"<jämmamlmal>"
+	"jämmamlmal" ? @X #4->0
+"<)>"
+	")" PUNCT RIGHT #5->6
+: 
+"<mnobjon>"
+	"mnobjon" ? @X #6->0
+: 
+"<tjiefnala§fai>"
+	"tjiefnala§fai" ? @X #7->0
+: 
+"<ietjaja>"
+	"ietjaja" ? @X #8->0
+: 
+"<patojai>"
+	"patojai" ? @X #9->0
+: 
+"<funi>"
+	"funi" ? @X #10->0
+: 
+"<ja>"
+	"ja" CC @CNP #11->10
+: 
+"<måbbe>"
+	"måbbe" ? @X #12->0
+: 
+"<tujana>"
+	"tujana" ? @X #13->0
+: 
+"<ietjatap>"
+	"ietjatap" ? @X #14->0
+: 
+"<maltetummin>"
+	"maltetummin" ? @X #15->0
+: 
+"<fanfati>"
+	"fanfati" ? @X #16->0
+: 
+"<japanalattjaijt>"
+	"japanalattjaijt" ? @X #17->0
+"<.>"
+	"." CLB #18->18
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Supmel>"
+	"Supmel" ? @X #1->0
+: 
+"<tä>"
+	"tä" ? @X #2->0
+: 
+"<pifotam>"
+	"pifotam" ? @X #3->0
+: 
+"<ietja§>"
+	"ietja§" ? @X #4->0
+: 
+"<3efu§>"
+	"3efu§" ? @X #5->0
+: 
+"<.>"
+	"." CLB #6->6
+"<Uriitnja>"
+	"Uriitnja" ? @X #1->0
+: 
+"<pafto>"
+	"pafto" ? @X #2->0
+"<.>"
+	"." CLB #3->3
+: 
+"<@>"
+	"@" N Symbol @X #1->0
+"<u>"
+	"u" N Sem/Sign ABBR Gram/TAbbr Pl Nom @N< #2->1
+	"u" N Sem/Sign ABBR Gram/TAbbr Sg Nom @N< #2->1
+: 
+"<ftereS>"
+	"ftereS" ? @X #3->0
+"<*>"
+	"*" PUNCT #4->5
+: 
+"<toitota>"
+	"toitota" ? @X #5->0
+: 
+"<naggi>"
+	"naggi" ? @X #6->0
+: 
+"<fu>"
+	"fu" ? @X #7->0
+: 
+"<tafa>"
+	"tafa" ? @X #8->0
+"<.>"
+	"." CLB #9->9
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<San>"
+	"San" N Prop Sem/Sur Sg Nom @HNOUN #1->0
+: 
+"<aifen>"
+	"aifen" ? @X #2->0
+: 
+"<tebjin>"
+	"tebjin" ? @X #3->0
+: 
+"<marfa>"
+	"marfa" ? @X #4->0
+: 
+"<taitat>"
+	"taitat" ? @X #5->0
+"<)>"
+	")" PUNCT RIGHT #6->7
+: 
+"<fantep>"
+	"fantep" ? @X #7->0
+: 
+"<pietniŧap>"
+	"pietniŧap" ? @X #8->0
+"<.>"
+	"." CLB #9->1
+: 
+"<.>"
+	"." CLB #1->1
+"<ftatotiŧatatj>"
+	"ftatotiŧatatj" ? @X #1->0
+: 
+"<priiftai>"
+	"priiftai" ? @X #2->0
+: 
+"<partoft>"
+	"partoft" ? @X #3->0
+: 
+"<fami>"
+	"fami" ? @X #4->0
+: 
+"<taffan>"
+	"taffan" ? @X #5->0
+: 
+"<ittji>"
+	"ij" <aux> V IV Neg Ind Prt Sg2 @FAUX #6->0
+: 
+"<pdtep>"
+	"pdtep" ? @X #7->0
+: 
+"<ietja>"
+	"iesj" Pron Refl Pl Nom @<SUBJ #8->6
+: 
+"<td>"
+	"td" ? @X #9->0
+: 
+"<atte>"
+	"atte" ? @X #10->0
+: 
+"<farnep>"
+	"farnep" ? @X #11->0
+: 
+"<piebjiit>"
+	"piebjiit" ? @X #12->0
+: 
+"<afhtätmafatjmuota>"
+	"afhtätmafatjmuota" ? @X #13->0
+"<,>"
+	"," CLB #14->13
+: 
+"<neita>"
+	"neita" ? @X #15->0
+: 
+"<fOtarja>"
+	"fOtarja" ? @X #16->0
+: 
+"<ja>"
+	"ja" CC @CNP #17->16
+: 
+"<fdmeg>"
+	"fdmeg" ? @X #18->0
+: 
+"<aitefi>"
+	"aitefi" ? @X #19->0
+: 
+"<idmait>"
+	"idmait" ? @X #20->0
+: 
+"<ietjafa>"
+	"ietjafa" ? @X #21->0
+: 
+"<fdPtai>"
+	"fdPtai" ? @X #22->0
+: 
+"<nata>"
+	"nata" ? @X #23->0
+"<.>"
+	"." CLB #24->6
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Mangemufat>"
+	"Mangemufat" ? @X #1->0
+: 
+"<tafai>"
+	"tafai" ? @X #2->0
+: 
+"<Ilme>"
+	"ilmme" N Sem/Substnc_Wthr Pl Nom @HNOUN #3->0
+: 
+"<famenätnama>"
+	"famenätnama" ? @X #4->0
+: 
+"<fjärra>"
+	"fjärra" ? @X #5->0
+: 
+"<£>"
+	"£" N Symbol Sg Nom @HNOUN #6->3
+"<)>"
+	")" PUNCT RIGHT #7->8
+"<lau§>"
+	"lau§" ? @X #8->0
+: ©raan 
+"<fatefe>"
+	"fatefe" ? @X #9->0
+"<=>"
+	"=" PUNCT #10->11
+: 
+"<fam>"
+	"fam" ? @X #11->0
+: 
+"<ietja§>"
+	"ietja§" ? @X #12->0
+: 
+"<fultalibjita>"
+	"fultalibjita" ? @X #13->0
+"<.>"
+	"." CLB #14->3
+"<">"
+	""" PUNCT #1->1
+: 
+"<¶>"
+	"¶" CLB #2->2
+:\n
+"<San>"
+	"San" N Prop Sem/Sur Sg Nom @SUBJ> #1->4
+: 
+"<aife>"
+	"aife" ? @X #2->0
+: 
+"<rajeft>"
+	"rajeft" ? @X #3->0
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit Err/Orth @FMV #4->0
+: 
+"<fami>"
+	"fami" ? @X #5->0
+: 
+"<muoirigalatj>"
+	"muoirigalatj" ? @X #6->0
+: 
+"<muofe>"
+	"muofe" ? @X #7->0
+: 
+"<ane>"
+	"adnet" <mv> V TV Imprt Sg2 @FMV #8->4
+: 
+"<änaput>"
+	"änaput" ? @X #9->0
+: 
+"<puorranam>"
+	"puorranam" ? @X #10->0
+"<.>"
+	"." CLB #11->4
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Sžöatta>"
+	"Sžöatta" ? @X #1->0
+: 
+"<ätna>"
+	"ätna" ? @X #2->0
+: 
+"<jamef>"
+	"jamef" ? @X #3->0
+"<)>"
+	")" PUNCT RIGHT #4->5
+: 
+"<Itilj>"
+	"Itilj" ? @X #5->0
+: 
+"<ai>"
+	"ai" ? @X #6->0
+: 
+"<pdtarn>"
+	"pdtarn" ? @X #7->0
+: 
+"<jatne>"
+	"jatne" ? @X #8->0
+"<»>"
+	"»" PUNCT RIGHT #9->10
+: 
+"<tjuoutafi>"
+	"tjuoutafi" ? @X #10->0
+: 
+"<ja>"
+	"ja" CC @CNP #11->10
+: 
+"<mieåjof>"
+	"mieåjof" ? @X #12->0
+"<)>"
+	")" PUNCT RIGHT #13->14
+: 
+"<3upmeta>"
+	"3upmeta" ? @X #14->0
+: 
+"<ja>"
+	"ja" CC @CNP #15->14
+: 
+"<atmatji>"
+	"atmatji" ? @X #16->0
+: 
+"<dutdn>"
+	"dutdn" ? @X #17->0
+: 
+"<ndu>"
+	"ndu" ? @X #18->0
+: 
+"<ŧd>"
+	"ŧd" ? @X #19->0
+: 
+"<Mftafi§>"
+	"Mftafi§" ? @X #20->0
+: 
+"<atmatjat>"
+	"atmatjat" ? @X #21->0
+"<)>"
+	")" PUNCT RIGHT #22->23
+: 
+"<fatfif>"
+	"fatfif" ? @X #23->0
+"<)>"
+	")" PUNCT RIGHT #24->25
+: 
+"<mie§fot>"
+	"mie§fot" ? @X #25->0
+"<.>"
+	"." CLB #26->26
+: 
+"<San>"
+	"San" N Prop Sem/Sur Sg Nom @SUBJ> #1->9
+: 
+"<aittaft>"
+	"aittaft" ? @X #2->0
+: 
+"<nti>"
+	"nti" ? @X #3->0
+: 
+"<fatfap>"
+	"fatfap" ? @X #4->0
+: 
+"<fitet>"
+	"fitet" ? @X #5->0
+: 
+"<Supmetam>"
+	"Supmetam" ? @X #6->0
+"<,>"
+	"," CLB #7->6
+: 
+"<futti>"
+	"futti" ? @X #8->0
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit Err/Orth @FMV #9->0
+: 
+"<miefetatn>"
+	"miefetatn" ? @X #10->0
+: 
+"<famit>"
+	"famit" ? @X #11->0
+: 
+"<ierit>"
+	"ierit" Adv @<ADVL #12->9
+: 
+"<fta>"
+	"fta" ? @X #13->0
+: 
+"<tdiotj>"
+	"tdiotj" ? @X #14->0
+: 
+"<fjevtnjetift>"
+	"fjevtnjetift" ? @X #15->0
+: 
+"<ja>"
+	"ja" CC @CNP #16->15
+: 
+"<tdtrøom>"
+	"tdtrøom" ? @X #17->0
+: 
+"<fiatw>"
+	"fiatw" ? @X #18->0
+: 
+"<pitorre>"
+	"pitorre" ? @X #19->0
+: 
+"<!>"
+	"!" CLB #20->9
+"<äino>"
+	"äino" ? @X #1->0
+: 
+"<nata>"
+	"nata" ? @X #2->0
+"<,>"
+	"," CLB #3->2
+: 
+"<SÖaipe>"
+	"SÖaipe" ? @X #4->0
+: 
+"<taitat>"
+	"taitat" ? @X #5->0
+"<)>"
+	")" PUNCT RIGHT #6->7
+: 
+"<famet>"
+	"famet" ? @X #7->0
+"<)>"
+	")" PUNCT RIGHT #8->9
+: 
+"<ja>"
+	"ja" CC @CNP #9->7
+: 
+"<taitat>"
+	"taitat" ? @X #10->0
+"<)>"
+	")" PUNCT RIGHT #11->12
+: 
+"<atmofaf>"
+	"atmofaf" ? @X #12->0
+"<)>"
+	")" PUNCT RIGHT #13->14
+: 
+"<tutun>"
+	"tutun" ? @X #14->0
+: 
+"<mantartit>"
+	"mantartit" ? @X #15->0
+: 
+"<tan>"
+	"tan" N ABBR Gram/IAbbr Pl Nom @X #16->0
+	"tan" N ABBR Gram/IAbbr Sg Nom @X #16->0
+: 
+"<ŧäino>"
+	"ŧäino" ? @X #17->0
+: 
+"<ttanne>"
+	"ttanne" ? @X #18->0
+"<!>"
+	"!" CLB #19->19
+: £tøme 
+"<hruopta>"
+	"hruopta" ? @X #1->0
+: 
+"<lä>"
+	"liehket" <mv> V IV Ind Prs Pl3 SentInit Err/Orth @FMV #2->0
+	"liehket" <mv> V IV Ind Prs Sg2 SentInit Err/Orth @FMV #2->0
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit Err/Orth @FMV #2->0
+: 
+"<tatumi>"
+	"tatumi" ? @X #3->0
+: 
+"<lutoltolaliha>"
+	"lutoltolaliha" ? @X #4->0
+: 
+"<fala>"
+	"fala" ? @X #5->0
+: 
+"<ättto>"
+	"ättto" ? @X #6->0
+"<.>"
+	"." CLB #7->2
+: ^
+"<uoiton>"
+	"uoiton" ? @X #1->0
+: 
+"<13>"
+	"13" Num Arab Sem/Time-clock Pl Nom @HNOUN #2->0
+	"13" Num Arab Sg Nom @HNOUN #2->0
+	"13" Num Arab Sem/Time-clock Sg Nom @HNOUN #2->0
+: 
+"<peitoen>"
+	"peitoen" ? @X #3->0
+: 
+"<ŧatfomtanon>"
+	"ŧatfomtanon" ? @X #4->0
+: 
+"<färai>"
+	"färai" ? @X #5->0
+: 
+"<jftdftotuobbarin>"
+	"jftdftotuobbarin" ? @X #6->0
+: 
+"<6tara>"
+	"6tara" ? @X #7->0
+"<=>"
+	"=" PUNCT #8->9
+: 
+"<fammona>"
+	"fammona" ? @X #9->0
+: 
+"<fuoŧnan>"
+	"fuoŧnan" ? @X #10->0
+: 
+"<jamefuina>"
+	"jamefuina" ? @X #11->0
+: 
+
+"<3lnna>"
+	"3lnna" ? @X #12->0
+: £ar§botter 
+"<Somina>"
+	"Somina" ? @X #13->0
+"<,>"
+	"," CLB #14->13
+: 
+"<3>"
+	"3" Num Arab Sem/Time-clock Sg Gen @X #15->0
+"<(>"
+	"(" PUNCT LEFT #16->17
+"<5>"
+	"5" Num Arab Sem/Time-clock Sg Gen @X #17->0
+: 
+"<jafe>"
+	"jafe" ? @X #18->0
+: 
+"<muora§>"
+	"muora§" ? @X #19->0
+"<.>"
+	"." CLB #20->2
+: ©an 
+"<l>"
+	"liehket" <mv> V IV Ind Prs Sg3 Clt @FMV #1->0
+: 
+"<i>"
+	"I" Num Rom Sg Nom <ext> @<SUBJ #2->1
+	"ij" <aux> V IV Neg Ind Prs Sg2 @FAUX #2->1
+	"i" N Sem/Sign ABBR Gram/TAbbr Pl Nom <ext> @<SUBJ #2->1
+	"i" N Sem/Sign ABBR Gram/TAbbr Sg Nom <ext> @<SUBJ #2->1
+: 
+"<tärno>"
+	"tärno" ? @X #3->0
+: 
+"<S.>"
+	"S" N Sem/Sign ABBR Gram/TAbbr Sg Gen @Num< #4->2
+	"s" N Sem/Sign ABBR Gram/TAbbr Sg Gen @Num< #4->2
+: ©imrna 
+"<tunne>"
+	"tunne" ? @X #5->0
+: 
+"<ja>"
+	"ja" CC @CNP #6->5
+: 
+"<tattai>"
+	"tattai" ? @X #7->0
+: 
+"<mannat>"
+	"mannat" <mv> V IV Inf @IMV #8->2
+: 
+"<räinait>"
+	"räinait" ? @X #9->0
+: 
+"<fättjat>"
+	"fättjat" ? @X #10->0
+: 
+"<tuobbarin>"
+	"tuobbarin" ? @X #11->0
+"<,>"
+	"," CLB #12->11
+: 
+"<!>"
+	"!" CLB #13->1
+"<å>"
+	"å" N Sem/Sign ABBR Gram/TAbbr Pl Nom @HNOUN #1->0
+	"å" N Sem/Sign ABBR Gram/TAbbr Sg Nom @HNOUN #1->0
+: 
+"<tuotto>"
+	"tuotto" ? @X #2->0
+: 
+"<tjäŧčat>"
+	"tjäŧčat" ? @X #3->0
+: 
+"<pdti>"
+	"pdti" ? @X #4->0
+: 
+"<ftt>"
+	"ftt" ? @X #5->0
+: 
+"<pabjeti>"
+	"pabjeti" ? @X #6->0
+"<.>"
+	"." CLB #7->1
+: 
+"<ipäna>"
+	"ipäna" ? @X #1->0
+: 
+"<mat>"
+	"mij" Pron Rel Sg Par @X #2->0
+: 
+"<ruoptot>"
+	"ruopptot" Err/Orth Adv @ADVL> #3->3
+: 
+"<pdti>"
+	"pdti" ? @X #4->0
+"<,>"
+	"," CLB #5->4
+: 
+"<matta>"
+	"madda" N Sem/Dummytag Pl Nom @X #6->0
+: 
+"<ittji>"
+	"ij" <aux> V IV Neg Ind Prt Sg2 @FS-N< #7->2
+: 
+"<fån>"
+	"fån" ? @X #8->0
+: 
+"<ietj>"
+	"ietj" ? @X #9->0
+"<.>"
+	"." CLB #10->10
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Sat>"
+	"Sat" ? @X #1->0
+: 
+"<amifa>"
+	"amifa" ? @X #2->0
+: 
+"<fitta>"
+	"fitta" ? @X #3->0
+: 
+"<ai>"
+	"ai" ? @X #4->0
+: 
+"<fjåttat>"
+	"fjåttat" ? @X #5->0
+: ^
+"<upmeta>"
+	"upmeta" ? @X #6->0
+: 
+"<patom>"
+	"patom" ? @X #7->0
+: 
+"<ja>"
+	"ja" CC @CNP #8->7
+: 
+"<fuptfaftit>"
+	"fuptfaftit" ? @X #9->0
+: 
+"<tdtotj>"
+	"tdtotj" ? @X #10->0
+: 
+"<atmatji>"
+	"atmatji" ? @X #11->0
+: 
+"<pirta>"
+	"pirta" ? @X #12->0
+: 
+"<ja>"
+	"ja" CC @CNP #13->12
+: 
+"<ietja>"
+	"iesj" Pron Refl Pl Nom @HNOUN #14->0
+: 
+"<dmi>"
+	"dmi" ? @X #15->0
+: 
+"<pirra>"
+	"pirra" ? @X #16->0
+"<,>"
+	"," CLB #17->16
+: 
+"<mait>"
+	"mait" ? @X #18->0
+: 
+"<tä>"
+	"tä" ? @X #19->0
+: 
+"<aufe>"
+	"aufe" ? @X #20->0
+: 
+"<tåffdt>"
+	"tåffdt" ? @X #21->0
+"<.>"
+	"." CLB #22->14
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

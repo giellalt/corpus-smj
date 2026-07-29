@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Ruhtadoarjja sáme sebrijda</title><genre code="news"/><author><person firstname="Sander" lastname="Andersen" sex="m" born="" nationality="NO"/></author><year>2006</year><publChannel><publication><publisher>Lokalavisa Nordsalten</publisher></publication></publChannel><wordcount>51</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Inga Mikkelsen" email="inga.l.mikkelsen@uit.no"/><multilingual><language xml:lang="nob"/></multilingual><origFileName>http://www.nord-salten.no/no/nyheter/samisk/ruhtadoarjja-s-me-sebrijda.4191</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 64438 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Ruhtadoarjja>"
+	"ruhtadoarjja" N Sem/Money Sg Nom @HNOUN #1->0
+: 
+"<sáme>"
+	"sábme" N Sem/Hum_Lang Pl Nom @HNOUN #2->1
+: 
+"<sebrijda>"
+	"sebrijda" ? @X #3->0
+: 
+"<¶>"
+	"¶" CLB #4->1
+:\n
+"<Dán>"
+	"dát" Pron Dem Sg Gen Attr @>N #1->2
+	"dát" Pron Dem Sg Ill Attr @>N #1->2
+	"dát" Pron Dem Sg Ine Attr @>N #1->2
+: 
+"<jage>"
+	"jahke" N Sem/Time Pl Nom @SUBJ> #2->4
+	"jahke" N Sem/Time Sg Gen @ADVL> #2->4
+: 
+"<aj>"
+	"aj" Adv @ADVL> #3->4
+	"aj" Pcle @PCLE #3->4
+: 
+"<juohká>"
+	"juohket" <mv> V TV Ind Prs Sg3 @FMV #4->0
+: 
+"<Nordlánda>"
+	"Nordlánnda" N Prop Sem/Plc Sg Gen @>N #5->6
+: 
+"<fylkkasuohkan>"
+	"fylkkasuohkan" N Sem/Org Sg Nom @<SUBJ #6->4
+: 
+"<ruhtadårjav>"
+	"ruhtadoarjja" N Sem/Money Sg Acc @<OBJ #7->4
+: 
+"<sáme>"
+	"sáme" A Attr @>N #8->9
+: 
+"<siebrijda>"
+	"siebrre" N Sem/Org Pl Ill @<ADVL #9->4
+: 
+"<ja>"
+	"ja" CC @CNP #10->9
+: 
+"<institusjåvnåjda>"
+	"institusjåvnnå" N Sem/Org Pl Ill @<ADVL #11->9
+"<.>"
+	"." CLB #12->4
+: 
+"<Ulmme>"
+	"ulmme" N Sem/Semcon Sg Nom @SUBJ> #1->5
+: 
+"<dájna>"
+	"dát" Pron Dem Sg Com @>N #2->3
+: 
+"<ruhtadårjajn>"
+	"ruhtadoarjja" N Sem/Money Sg Com @ADVL> #3->5
+: 
+"<la>"
+	"liehket" V IV Ind Prs Sg3 @X #4->0
+: 
+"<nannit>"
+	"nannit" <mv> V TV Inf @IMV #5->4
+: 
+"<ja>"
+	"ja" CC @CVP #6->0
+: 
+"<åvdånahttet>"
+	"åvdånahttet" ? @X #7->0
+: 
+"<sáme>"
+	"sábme" N Sem/Hum_Lang Sg Gen @>N #8->9
+: 
+"<gielav>"
+	"giella" N Sem/Lang_Tool-catch Sg Acc @<OBJ #9->9
+: 
+"<ja>"
+	"ja" CC @CNP #10->9
+: 
+"<kultuvrav>"
+	"kultuvrra" N Sem/Domain Sg Acc @<OBJ #11->9
+"<.>"
+	"." CLB #12->6
+: 
+"<Dåhkki>"
+	"dåhkkit" <mv> V TV Imprt Sg2 @FMV #1->0
+: 
+"<doajmmarudájt>"
+	"doajmmaruhta" N Sem/Money Pl Acc @<OBJ #2->1
+: 
+"<ja>"
+	"ja" CC @CNP #3->2
+: 
+"<aj>"
+	"aj" Adv @<ADVL #4->1
+	"aj" Pcle @PCLE #4->1
+: 
+"<sierra>"
+	"sierra" A Attr @>N #5->6
+: 
+"<prosjevtajda>"
+	"prosjækta" N Sem/Act Pl Ill @ADVL> #6->7
+: 
+"<åhtsåt>"
+	"åhtsåt" <mv> V TV Inf @IMV #7->1
+	"åhttse" N Sem/Hum Err/Orth Gram/NomAg Sg Acc PxSg2 @<OBJ #7->1
+"<.>"
+	"." CLB #8->1
+: 
+"<Åhtsåmájgge>"
+	"ájgge" N Sem/Time Sg Nom @SUBJ> #1->2
+		"åhtsåm" N Sem/Dummytag Gram/NomAct Cmp/SgNom Cmp #1->2
+: 
+"<l>"
+	"liehket" <mv> V IV Ind Prs Sg3 Clt @FMV #2->0
+: 
+"<guovvamáno>"
+	"guovvamánno" N Sem/Time Pl Nom @<ADVL #3->2
+	"guovvamánno" N Sem/Time Sg Gen @>A #3->2
+: 
+"<15.>"
+	"15" A Arab Ord Attr @>N #4->5
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Pl Nom @<SPRED #5->2
+	"biejvve" N Sem/Plc_Time Sg Gen @<ADVL #5->2
+"<.>"
+	"." CLB #6->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

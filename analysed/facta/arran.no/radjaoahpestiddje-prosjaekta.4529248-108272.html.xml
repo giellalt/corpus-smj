@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>61</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/radjaoahpestiddje-prosjaekta.4529248-108272.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Rádjáoahpestiddje>"
+	"rádjáoahpestiddje" N Sem/Hum Gram/NomAg Sg Gen @>N #1->2
+: 
+"<prosjækta>"
+	"prosjækta" N Sem/Act Sg Nom @SUBJ> #2->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #3->4
+: 
+"<Árran>"
+	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #4->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #5->6
+: 
+"<julevsáme>"
+	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #6->7
+: 
+"<guovdásj>"
+	"guovdásj" N Sem/Plc Sg Nom @X #7->0
+"</>"
+	"/" PUNCT MIDDLE #8->9
+"<lulesamisk>"
+	"lulesamisk" ? @X #9->0
+: 
+"<senter>"
+	"senter" ? @X #10->0
+: 
+"<¶>"
+	"¶" CLB #11->2
+:\n
+"<Rádjáoahpestiddje>"
+	"rádjáoahpestiddje" N Sem/Hum Gram/NomAg Sg Nom @HNOUN #1->0
+	"rádjáoahpestiddje" N Sem/Hum Gram/NomAg Pl Nom @HNOUN #1->0
+: 
+"<prosjækta>"
+	"prosjækta" N Sem/Act Sg Nom @HNOUN #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Gånnå>"
+	"gånnå" Adv @ADVL> #1->3
+"<:>"
+	":" CLB #2->3
+: 
+"<Árran julevsáme guovdátjin>"
+	"Árran julevsáme guovdásj" N Prop Sem/Org Sg Ine @HNOUN #3->0
+"<,>"
+	"," CLB #4->3
+: 
+"<auditorijin>"
+	"auditorijin" ? @X #5->0
+: 
+"<¶>"
+	"¶" CLB #6->3
+:\n
+"<Goassa>"
+	"goassa" Adv @ADVL> #1->3
+"<:>"
+	":" CLB #2->3
+: 
+"<Dijstagá>"
+	"dijstahka" N Sem/Time Pl Nom @HNOUN #3->0
+"<,>"
+	"," CLB #4->3
+: 
+"<javllamáno>"
+	"javllamánno" N Sem/Time Pl Nom @<ADVL #5->3
+: 
+"<9.>"
+	"9" A Arab Ord Attr @>N #6->7
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Pl Nom @<ADVL #7->3
+"<,>"
+	"," CLB #8->7
+: 
+"<kl.>"
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Nom @<ADVL #9->3
+"<18.00>"
+	"18.00" Num Arab Sem/Time-clock Pl Nom @HNOUN #10->9
+	"18.00" Num Arab Sem/Time-clock Sg Nom @HNOUN #10->9
+"<.>"
+	"." CLB #11->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Prosjæktajuogos>"
+	"juohko" N Sem/Dummytag Sg Acc PxSg3 @OBJ> #1->11
+		"prosjækta" N Sem/Act Cmp/SgNom Cmp #1->11
+: 
+"<”>"
+	"”" PUNCT RIGHT #2->3
+"<Dutkam->"
+	"dutkam" N Sem/Act Gram/NomAct Cmp/SgNom Cmp/SplitR Cmp @>N #3->7
+: 
+"<ja>"
+	"ja" CC @CNP #4->3
+: 
+"<duodastimbarggo>"
+	"barggo" N Sem/Act_Plc Sg Nom @SUBJ> #5->11
+		"duodastibme" N Sem/Semcon Gram/NomAct Cmp/SgNom Cmp #5->11
+: 
+"<rádjáoahpestiddje>"
+	"rádjáoahpestiddje" N Sem/Hum Gram/NomAg Sg Nom @SUBJ> #6->11
+	"rádjáoahpestiddje" N Sem/Hum Gram/NomAg Pl Nom @SUBJ> #6->11
+	"rádjáoahpestiddje" N Sem/Hum Gram/NomAg Sg Gen @>N #6->11
+: 
+"<dåjmajs>"
+	"doajmma" N Sem/Act Pl Ela @ADVL> #7->11
+: 
+"<nuppát>"
+	"nuppát" A Ord Attr @>N #8->9
+: 
+"<væráltdoaron>"
+	"væráltdoarro" N Sem/Dummytag Sg Ine @ADVL> #9->11
+"<”>"
+	"”" PUNCT RIGHT #10->11
+: 
+"<bivddá>"
+	"bivddet" <mv> V TV Ind Prs Sg3 @FMV #11->0
+: 
+"<seminárraj>"
+	"seminárra" N Sem/Edu_Event Sg Ill @<ADVL #12->11
+"<.>"
+	"." CLB #13->11
+: 
+"<Dutkamprosjevta>"
+	"dutkamprosjækta" N Sem/Act Pl Nom @SUBJ> #1->4
+: 
+"<gasskabåddåsasj>"
+	"gasskabåddåsasj" A Attr @>N #2->3
+: 
+"<båhtusa>"
+	"boados" N Sem/Semcon Pl Nom @SUBJ> #3->4
+: 
+"<vuoseduvvi>"
+	"vuoseduvvat" <mv> V IV Ind Prs Pl3 @FMV #4->0
+"<.>"
+	"." CLB #5->4
+: 
+"<Rádjáoahpestiddje>"
+	"rádjáoahpestiddje" N Sem/Hum Gram/NomAg Sg Gen @>N #1->4
+: 
+"<ja>"
+	"ja" CC @CNP #2->1
+: 
+"<sijáj>"
+	"sån" Pron Pers Pl3 Gen @>N #3->1
+: 
+"<lágámusá>"
+	"lagámusá" N Err/Orth Sem/Rel Pl Nom @SUBJ> #4->5
+: 
+"<li>"
+	"liehket" <mv> V IV Ind Prs Pl3 @FMV #5->0
+: 
+"<sierraláhkáj>"
+	"sierraláhkáj" Adv @<ADVL #6->5
+: 
+"<buorisboahtedum>"
+	"buorisboahtedum" ? @X #7->0
+"<.>"
+	"." CLB #8->5
+: 
+"<Buorisboahtem>"
+	"buorisboahtem" N Sem/Dummytag Gram/NomAct Sg Nom @HNOUN #1->0
+"<.>"
+	"." CLB #2->1
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

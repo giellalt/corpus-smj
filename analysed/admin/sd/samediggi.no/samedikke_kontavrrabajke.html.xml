@@ -1,0 +1,276 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Sámedikke kontåvrråbájke - Sámedigge</title><genre code="admin"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="nob"/><wordcount>158</wordcount><conversion_status type="standard"/><availability><free/></availability><multilingual/><origFileName>https://sametinget.no/om-sametinget/kontakt-sametinget/sametingets-kontorsteder/?sprak=15</origFileName><parallel_text xml:lang="nob" location="sametingets_kontorsteder.html"/><parallel_text xml:lang="sma" location="saemiedigkien_kontovresijjieh.html"/><parallel_text xml:lang="sme" location="samedikki_kanturbaikkit.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Sámedikke>"
+	"Sámedigge" N Prop Sem/Org Sg Gen @>N #1->2
+	"sámedigge" N Sem/Build_Org Sg Gen @>N #1->2
+: 
+"<kontåvrråbájke>"
+	"bájkke" N Sem/Plc Pl Nom @HNOUN #2->0
+		"kontåvrrå" N Sem/Buildpart_Plc Cmp/SgNom Cmp #2->0
+: 
+"<¶>"
+	"¶" CLB #3->2
+:\n
+"<Lassen>"
+	"Lasse" N Prop Sem/Mal Sg Ine @ADVL> #1->6
+	"Lassen" N Prop Sem/Sur Sg Nom @SUBJ> #1->6
+: 
+"<sámediggehuodnahij>"
+	"huonaj" N Sem/Build Pl Com @ADVL> #2->6
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #2->6
+	"huonaj" N Sem/Build Pl Gen @>N #2->6
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #2->6
+	"huonaj" N Sem/Build Sg Ill @ADVL> #2->6
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #2->6
+: 
+"<Kárášjågån>"
+	"Kárásjjåhkå" Err/Orth N Prop Sem/Plc Sg Ine @ADVL> #3->6
+"<,>"
+	"," CLB #4->5
+: 
+"<de>"
+	"de" CC @CVP #5->6
+: 
+"<li>"
+	"liehket" <mv> V IV Ind Prs Pl3 @FMV #6->0
+: 
+"<Sámedikken>"
+	"Sámedigge" N Prop Sem/Org Sg Ine @<ADVL #7->6
+: 
+"<gáktsa>"
+	"gáktsa" Num Sg Nom @<SUBJ #8->6
+: 
+"<kontåvrråbájke>"
+	"bájkke" N Sem/Plc Sg Gen @>N #9->11
+		"kontåvrrå" N Sem/Buildpart_Plc Cmp/SgNom Cmp #9->11
+"<:>"
+	":" CLB #10->6
+: 
+"<Vuonnabadán>"
+	"Vuonnabahta" N Prop Sem/Plc Sg Ine @<ADVL #11->6
+: 
+"<Unjárgan>"
+	"Unjárgga" N Prop Sem/Plc Sg Ine @<ADVL #12->6
+"<,>"
+	"," CLB #13->12
+: 
+"<Guovdageainnun>"
+	"Guovdageainnun" ? @X #14->0
+"<,>"
+	"," CLB #15->14
+: 
+"<Olmmáivákken>"
+	"Olmmáivágge" N Prop Sem/Plc Sg Ine @<ADVL #16->6
+: 
+"<Gáivuonan>"
+	"Gáivuonan" ? @X #17->0
+"<,>"
+	"," CLB #18->17
+: 
+"<Romsan>"
+	"Romsan" ? @X #19->0
+"<,>"
+	"," CLB #20->19
+: 
+"<Skániken>"
+	"Skániken" ? @X #21->0
+: 
+"<Dielddanuoren>"
+	"Dielddanuorre" N Prop Sem/Plc Sg Ine @<ADVL #22->6
+"<,>"
+	"," CLB #23->22
+: 
+"<Ájluovtan>"
+	"Ájluokta" N Prop Sem/Plc Sg Ine @<ADVL #24->6
+: 
+"<Hábmeris>"
+	"Hábmel" N Prop Sem/Plc Sg Ela @<ADVL #25->6
+"<,>"
+	"," CLB #26->25
+: 
+"<Aarborten>"
+	"Aarborten" ? @X #27->0
+: 
+"<ja>"
+	"ja" CC @CNP #28->27
+: 
+"<Snåasen>"
+	"Snåasen" ? @X #29->0
+"<.>"
+	"." CLB #30->6
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Rabásájge>"
+	"rabásájgge" N Sem/Dummytag Pl Nom @HNOUN #1->0
+"<:>"
+	":" CLB #2->1
+: 
+"<mánnodagás>"
+	"mánnodahka" N Sem/Time Sg Ela @ADVL> #3->5
+	"mánnodahka" N Sem/Time Sg Gen PxSg3 @>N #3->5
+: 
+"<bierjjedahkaj>"
+	"bierjjedahka" N Sem/Time Sg Ill @ADVL> #4->5
+: 
+"<08.00-15.30>"
+	"08.00-15.30" Num Arab Sem/Time-clock Span Pl Nom @HNOUN #5->1
+	"08.00-15.30" Num Arab Sem/Time-clock Span Sg Nom @HNOUN #5->1
+: 
+"<¶>"
+	"¶" CLB #6->1
+:\n
+"<Telefåvnnå>"
+	"telefåvnnå" N Sem/Obj-el Sg Nom @HNOUN #1->0
+"<:>"
+	":" CLB #2->1
+: 
+"<+47 78 47 40 00>"
+	"+47 78 47 40 00" Num Arab TEL @>N #3->4
+: 
+"<E-poassta>"
+	"e-poassta" N Sem/Txt Sg Nom @HNOUN #4->1
+"<:>"
+	":" CLB #5->1
+: 
+"<samediggi@samediggi.no>"
+	"samediggi@samediggi.no" URL #6->6
+: 
+"<¶>"
+	"¶" CLB #7->1
+:\n
+"<Vuoseda>"
+	"vuosedit" <mv> V TV Gram/3syll Imprt Sg2 @FMV #1->0
+: 
+"<kártan>"
+	"kártta" N Sem/Txt Sg Ine @<ADVL #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Vuoseda>"
+	"vuosedit" <mv> V TV Gram/3syll Imprt Sg2 @FMV #1->0
+: 
+"<kártan>"
+	"kártta" N Sem/Txt Sg Ine @<ADVL #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Vuoseda>"
+	"vuosedit" <mv> V TV Gram/3syll Imprt Sg2 @FMV #1->0
+: 
+"<kártan>"
+	"kártta" N Sem/Txt Sg Ine @<ADVL #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Vuoseda>"
+	"vuosedit" <mv> V TV Gram/3syll Imprt Sg2 @FMV #1->0
+: 
+"<kártan>"
+	"kártta" N Sem/Txt Sg Ine @<ADVL #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Vuoseda>"
+	"vuosedit" <mv> V TV Gram/3syll Imprt Sg2 @FMV #1->0
+: 
+"<kártan>"
+	"kártta" N Sem/Txt Sg Ine @<ADVL #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Vuoseda>"
+	"vuosedit" <mv> V TV Gram/3syll Imprt Sg2 @FMV #1->0
+: 
+"<kártan>"
+	"kártta" N Sem/Txt Sg Ine @<ADVL #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Ájluokta>"
+	"Ájluokta" N Prop Sem/Plc Sg Nom @VOC #1->0
+"<,>"
+	"," CLB #2->3
+: 
+"<Hábmer>"
+	"Hábmel" N Prop Sem/Plc Sg Nom @APP-N< #3->1
+: 
+"<¶>"
+	"¶" CLB #4->1
+:\n
+"<Guossidimadræssa>"
+	"adræssa" N Sem/Plc-abstr Sg Nom @HNOUN #1->3
+		"guossidibme" N Sem/Act Gram/NomAct Cmp/SgNom Cmp #1->3
+"<:>"
+	":" CLB #2->3
+: 
+"<Árran>"
+	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #3->0
+: 
+"<lulesamiske>"
+	"lulesamiske" ? @X #4->0
+: 
+"<senter>"
+	"senter" ? @X #5->0
+"<,>"
+	"," CLB #6->5
+: 
+"<Njárgga>"
+	"Njárgga" N Prop Sem/Plc Sg Nom @<SUBJ #7->3
+: 
+"<33>"
+	"33" Num Arab Sg Nom @<SUBJ #8->3
+"<,>"
+	"," CLB #9->8
+: 
+"<8270>"
+	"8270" Num Arab Sem/ID @>N #10->11
+	"8270" Num Arab TEL @>N #10->11
+: 
+"<Ájluokta>"
+	"Ájluokta" N Prop Sem/Plc Sg Nom @<SUBJ #11->8
+"</>"
+	"/" PUNCT MIDDLE #12->13
+"<Drag>"
+	"Drag" N Prop Sem/Plc Sg Nom @<SUBJ #13->3
+	"Drag" N Prop Sem/Sur Sg Nom @<SUBJ #13->3
+: 
+"<¶>"
+	"¶" CLB #14->3
+:\n
+"<Vuoseda>"
+	"vuosedit" <mv> V TV Gram/3syll Imprt Sg2 @FMV #1->0
+: 
+"<kártan>"
+	"kártta" N Sem/Txt Sg Ine @<ADVL #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Vuoseda>"
+	"vuosedit" <mv> V TV Gram/3syll Imprt Sg2 @FMV #1->0
+: 
+"<kártan>"
+	"kártta" N Sem/Txt Sg Ine @<ADVL #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Vuoseda>"
+	"vuosedit" <mv> V TV Gram/3syll Imprt Sg2 @FMV #1->0
+: 
+"<kártan>"
+	"kártta" N Sem/Txt Sg Ine @<ADVL #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+
+]]></dependency></body></document>

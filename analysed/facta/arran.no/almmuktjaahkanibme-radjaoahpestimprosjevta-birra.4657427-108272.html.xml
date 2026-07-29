@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>52</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/almmuktjaahkanibme-radjaoahpestimprosjevta-birra.4657427-108272.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Álmmuktjåhkanibme>"
+	"álmmuktjåhkanibme" N Sem/Event Gram/NomAct Sg Nom @SUBJ> #1->0
+: 
+"<rádjáoahpestimprosjevta>"
+	"prosjækta" N Sem/Act Sg Gen @>P #2->3
+		"oahpestibme" N Sem/Dummytag Gram/NomAct Cmp/SgNom Cmp #2->3
+			"rádjá" N Sem/Plc-line Cmp/SgNom Cmp #2->3
+: 
+"<birra>"
+	"birra" Po @ADVL> #3->5
+: 
+"<->"
+	"-" PUNCT MIDDLE #4->5
+: 
+"<Árran>"
+	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #5->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #6->7
+: 
+"<julevsáme>"
+	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #7->8
+: 
+"<guovdásj>"
+	"guovdásj" N Sem/Plc Sg Nom @X #8->0
+"</>"
+	"/" PUNCT MIDDLE #9->10
+"<lulesamisk>"
+	"lulesamisk" ? @X #10->0
+: 
+"<senter>"
+	"senter" ? @X #11->0
+: 
+"<¶>"
+	"¶" CLB #12->1
+:\n
+"<Álmmuktjåhkanibme>"
+	"álmmuktjåhkanibme" N Sem/Event Gram/NomAct Sg Nom @HNOUN #1->0
+: 
+"<rádjáoahpestimprosjevta>"
+	"prosjækta" N Sem/Act Sg Gen @>P #2->3
+		"oahpestibme" N Sem/Dummytag Gram/NomAct Cmp/SgNom Cmp #2->3
+			"rádjá" N Sem/Plc-line Cmp/SgNom Cmp #2->3
+: 
+"<birra>"
+	"birra" Po @ADVL #3->0
+: 
+"<¶>"
+	"¶" CLB #4->1
+:\n
+"<Árran julevsáme guovdátja>"
+	"Árran julevsáme guovdásj" N Prop Sem/Org Sg Gen @>N #1->2
+: 
+"<auditåvrån>"
+	"auditåvrrå" N Sem/Build-room Sg Ine @ADVL> #2->3
+: 
+"<Ájgge>"
+	"ájgge" N Sem/Time Sg Nom @HNOUN #3->0
+"<:>"
+	":" CLB #4->3
+: 
+"<javllamáno>"
+	"javllamánno" N Sem/Time Pl Nom @HNOUN #5->3
+: 
+"<10.>"
+	"10" A Arab Ord Attr @>N #6->7
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Pl Nom @<ADVL #7->5
+: 
+"<kl.>"
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Nom @<ADVL #8->5
+: 
+"<18.00>"
+	"18.00" Num Arab Sem/Time-clock Pl Nom @HNOUN #9->8
+	"18.00" Num Arab Sem/Time-clock Sg Nom @HNOUN #9->8
+: 
+"<¶>"
+	"¶" CLB #10->3
+:\n
+"<Båhtusa>"
+	"boados" N Sem/Semcon Pl Nom @SUBJ> #1->5
+	"boahtet" <mv> V IV ImprtII Pl3 @FMV #1->5
+: 
+"<prosjevtas>"
+	"prosjækta" N Sem/Act Sg Ela @<ADVL #2->1
+: 
+"<dá>"
+	"dát" Pron Dem Pl Nom @SUBJ> #3->5
+: 
+"<rádjáj>"
+	"rádje" N Sem/Plc-abstr Sg Ill @ADVL> #4->5
+	"rádjá" N Sem/Plc-line Sg Ill @ADVL> #4->5
+	"rádjáj" Po @ADVL> #4->5
+: 
+"<åvddånbuvteduvvi>"
+	"åvddånbuktet" Ex/V Err/Cmp Ex/TV Der/PassL <mv> V IV Ind Prs Pl3 @FMV #5->0
+"<.>"
+	"." CLB #6->5
+: 
+"<NRK-filmma>"
+	"filmma" N Sem/Prod-vis Sg Nom @SUBJ> #1->2
+		"NRK" N Prop Sem/Org ACR Cmp/OblHyph Cmp #1->2
+	"filmma" N Sem/Prod-vis Sg Nom @SUBJ> #1->2
+		"NRK" N Prop Sem/Org ACR Dyn Cmp/OblHyph Cmp #1->2
+	"filmma" N Sem/Prod-vis Sg Nom @SUBJ> #1->2
+		"NRK" N Prop Sem/Org ACR Dyn Err/Orth Cmp/Hyph Cmp #1->2
+	"filmma" N Sem/Prod-vis Sg Nom @SUBJ> #1->2
+		"NRK" N Prop Sem/Org ACR Err/Orth Cmp/Hyph Cmp #1->2
+:  
+"<vuoseduvvá>"
+	"vuoseduvvat" <mv> V IV Ind Prs Sg3 @FMV #2->0
+"<.>"
+	"." CLB #3->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

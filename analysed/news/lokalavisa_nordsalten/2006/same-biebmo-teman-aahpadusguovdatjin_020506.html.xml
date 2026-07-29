@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Sáme biebmo temán åhpadusguovdátjin</title><genre code="news"/><author><person firstname="Sander" lastname="Andersen" sex="m" born="" nationality="NO"/></author><year>2006</year><publChannel><publication><publisher>Lokalavisa Nordsalten</publisher></publication></publChannel><wordcount>81</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Inga Mikkelsen" email="inga.l.mikkelsen@uit.no"/><multilingual><language xml:lang="nob"/></multilingual><origFileName>http://www.nord-salten.no/no/nyheter/samisk/s-me-biebmo-tem-n-ahpadusguovd-tjin.4154</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 64438 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Sáme>"
+	"sáme" A Attr @>N #1->2
+: 
+"<biebmo>"
+	"biebbmo" N Sem/Event_Food Pl Nom @HNOUN #2->0
+: 
+"<temán>"
+	"tiebmá" N Err/Orth Sem/Semcon Ess @<SPRED #3->2
+	"tiebmá" N Err/Orth Sem/Semcon Sg Ine @<ADVL #3->2
+: 
+"<åhpadusguovdátjin>"
+	"åhpadusguovdásj" N Sem/Org Ess @<SPRED #4->2
+	"åhpadusguovdásj" N Sem/Org Sg Ine @<ADVL #4->2
+: 
+"<¶>"
+	"¶" CLB #5->2
+:\n
+"<Sáme>"
+	"sáme" A Attr @>N #1->2
+: 
+"<åhpadusguovdásj>"
+	"åhpadusguovdásj" N Sem/Org Sg Nom @SUBJ> #2->4
+: 
+"<Jåhkåmåhken>"
+	"Jåhkåmåhkke" N Prop Sem/Plc Sg Ine @ADVL> #3->6
+: 
+"<la>"
+	"liehket" <aux> V IV Ind Prs Sg3 @FAUX #4->0
+: 
+"<åhpadusáv>"
+	"åhpadus" N Sem/Edu Sg Acc @OBJ> #5->6
+: 
+"<gárvedime>"
+	"gárvedit" <mv> V TV Gram/3syll Actio Ess @IMV #6->4
+: 
+"<mij>"
+	"mij" Pron Rel Sg Nom @SUBJ> #7->8
+: 
+"<vielet>"
+	"vieledit" <mv> V TV Gram/3syll Ind Prs Sg3 @FS-N< #8->5
+: 
+"<sáme>"
+	"sáme" A Attr @>N #9->10
+: 
+"<biebmov>"
+	"biebbmo" N Sem/Event_Food Sg Acc @<OBJ #10->8
+"<.>"
+	"." CLB #11->4
+: 
+"<Åhpadusguovdásj>"
+	"åhpadusguovdásj" N Sem/Org Sg Nom @SUBJ> #1->2
+: 
+"<sihtá>"
+	"sihtat" <aux> V TV Ind Prs Sg3 @FAUX #2->0
+: 
+"<åhpadusáv>"
+	"åhpadus" N Sem/Edu Sg Acc @OBJ> #3->4
+: 
+"<tjadádit>"
+	"tjadádit" <mv> V TV Gram/3syll Inf @IMV #4->2
+: 
+"<mij>"
+	"mij" Pron Rel Sg Nom @SUBJ> #5->6
+: 
+"<galggá>"
+	"galggat" <aux> V IV Ind Prs Sg3 @FS-N< #6->3
+: 
+"<turistæládusá>"
+	"æládus" N Sem/Domain Pl Nom @<SUBJ #7->8
+		"turissta" N Sem/Hum Cmp/Unass Cmp #7->8
+	"æládus" N Sem/Domain Sg Gen @>N #7->8
+		"turissta" N Sem/Hum Cmp/Unass Cmp #7->8
+: 
+"<dárbojt>"
+	"dárbbo" N Sem/Perc-phys Pl Acc @OBJ> #8->9
+: 
+"<gåbttjåt>"
+	"gåbttjåt" <mv> V TV Inf @FS-N<IMV #9->6
+: 
+"<mij>"
+	"mij" Pron Rel Sg Nom @SUBJ> #10->11
+: 
+"<guosská>"
+	"guosskat" <mv> V IV Ind Prs Sg3 @FS-N< #11->8
+: 
+"<sáme>"
+	"sáme" A Attr @>N #12->14
+: 
+"<iemelágásj>"
+	"iemelágásj" A Attr @>N #13->14
+: 
+"<biebmojt>"
+	"biebbmo" N Sem/Event_Food Pl Acc @<OBJ #14->11
+"<.>"
+	"." CLB #15->2
+: 
+"<Oahppe>"
+	"oahppe" N Sem/Hum Gram/NomAg Pl Nom @SUBJ> #1->2
+: 
+"<galggi>"
+	"galggat" <aux> V IV Ind Prs Pl3 @FAUX #2->0
+: 
+"<oahppat>"
+	"oahppat" <mv> V TV Inf @IMV #3->2
+: 
+"<boahttsubiergov>"
+	"boahttsubierggo" N Sem/Food Sg Acc @<OBJ #4->3
+"<,>"
+	"," CLB #5->18
+: 
+"<låttijt>"
+	"lådde" N Sem/Ani Pl Acc @OBJ> #6->13
+"<,>"
+	"," CLB #7->18
+: 
+"<guolijt>"
+	"guolle" N Sem/Ani-fish Pl Acc @OBJ> #8->6
+"<,>"
+	"," CLB #9->18
+: 
+"<muorjijt>"
+	"muorjje" N Sem/Fruit Pl Acc @OBJ> #10->6
+: 
+"<ja>"
+	"ja" CC @CNP #11->10
+: 
+"<guobbarijt>"
+	"guoppar" N Sem/Plant Pl Acc @OBJ> #12->6
+: 
+"<gárvedit>"
+	"gárvedit" <mv> V TV Gram/3syll Inf @IMV #13->3
+: 
+"<gåktu>"
+	"gåktu" Adv @<ADVL #14->13
+: 
+"<sáme>"
+	"sáme" A Attr @>N #15->16
+: 
+"<ájgij>"
+	"ájgge" N Sem/Time Pl Gen @>P #16->17
+: 
+"<tjadá>"
+	"tjadá" Po @<ADVL #17->13
+: 
+"<lij>"
+	"liehket" <aux> V IV Ind Prt Sg3 @FS-<ADVL #18->13
+: 
+"<dahkam>"
+	"dahkat" <mv> V TV PrfPrc @IMV #19->18
+"<.>"
+	"." CLB #20->2
+: 
+"<Ulmme>"
+	"ulmme" N Sem/Semcon Sg Nom @SUBJ> #1->3
+: 
+"<l>"
+	"liehket" V IV Ind Prs Sg3 Clt @X #2->0
+: 
+"<vaddet>"
+	"vaddet" <mv> V TV Inf @IMV #3->2
+: 
+"<oahppijda>"
+	"oahppe" N Sem/Hum Gram/NomAg Pl Ill @<ADVL #4->3
+: 
+"<vuodov>"
+	"vuodo" N Sem/Cat_Plantpart_Semcon Sg Acc @<OBJ #5->3
+: 
+"<vaj>"
+	"vaj" CS @CVP #6->7
+: 
+"<máhtti>"
+	"máhttet" <aux> V TV Ind Prs Pl3 @FS-VFIN< #7->2
+: 
+"<ietjasa>"
+	"iesj" Pron Refl Sg Acc PxPl3 @OBJ> #8->10
+: 
+"<viddnudagáv>"
+	"vidnudahka" N Err/Orth Sem/Org Sg Acc @OBJ> #9->10
+: 
+"<vuododit>"
+	"vuododit" <mv> V TV Gram/3syll Inf @FS-IMV #10->7
+"<,>"
+	"," CLB #11->6
+: 
+"<jali>"
+	"jali" CC @CVP #12->7
+: 
+"<nuppij>"
+	"nubbe" A Ord Pl Gen @>P #13->14
+	"nubbe" Pron Indef Pl Gen @>P #13->14
+	"nubbe" Pron Recipr Pl Gen @>P #13->14
+: 
+"<åvdås>"
+	"åvdås" Po @ADVL> #14->15
+: 
+"<barggat>"
+	"barggat" <mv> V TV Inf @FS-IMV #15->10
+"<.>"
+	"." CLB #16->16
+: 
+"<Jus>"
+	"jus" CS @CVP #1->2
+: 
+"<lij>"
+	"liehket" <mv> V IV Ind Prt Sg3 @FMV #2->0
+: 
+"<galle>"
+	"galla" Pron Interr Sg Gen @>N #3->4
+	"galle" Adv @>N #3->4
+: 
+"<åhttsijs>"
+	"åhttse" N Sem/Hum Gram/NomAg Pl Ela @ADVL> #4->6
+"<,>"
+	"," CLB #5->4
+: 
+"<boahtá>"
+	"boahtet" <mv> V IV Ind Prs Sg3 @FMV #6->2
+: 
+"<åhpadus>"
+	"åhpadit" <mv> V TV Gram/3syll ImprtII Sg3 @FMV #7->2
+	"åhpadus" N Sem/Edu Sg Nom @<SUBJ #7->2
+: 
+"<jåhtuj>"
+	"jåhto" N Sem/Process Sg Ill @<ADVL #8->7
+: 
+"<boahtte>"
+	"boahtte" A Attr @>N #9->10
+: 
+"<tjaktjaj>"
+	"tjaktja" N Sem/Time Sg Ill @<ADVL #10->7
+: 
+"<¶>"
+	"¶" CLB #11->2
+:\n
+
+]]></dependency></body></document>

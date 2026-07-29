@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>KNUT HAMSUN JOARKKASKÅVLLA</title><genre code="blogs"/><author><unknown/></author><year>2016</year><wordcount>74</wordcount><conversion_status type="standard"/><availability><license type="standard"/></availability><multilingual><language xml:lang="nob"/></multilingual><origFileName>http://luonndomanna.blogg.no/1481207338_knut_hamsun_joarkkask.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 161400 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<luonndomanna>"
+	"luonndomanna" ? @X #1->0
+: 
+"<¶>"
+	"¶" CLB #2->2
+:\n
+"<Knut>"
+	"Knut" N Prop Sem/Mal Attr @>N #1->2
+: 
+"<Hamsun>"
+	"Hamsun" N Prop Sem/Sur Sg Nom @HNOUN #2->0
+: 
+"<joarkkaskåvlla>"
+	"skåvllå" N Err/Orth Sem/Edu_Org Sg Nom @HNOUN #3->2
+		"joarkka" N Sem/Dummytag Cmp/SgNom Cmp #3->2
+: 
+"<¶>"
+	"¶" CLB #4->2
+:\n
+"<Mån>"
+	"mån" Pron Pers Sg1 Nom @SUBJ> #1->2
+: 
+"<lijkkuv>"
+	"lijkkut" <mv> V TV Ind Prs Sg1 @FMV #2->0
+: 
+"<muv>"
+	"mån" Pron Pers Sg1 Gen @>N #3->4
+: 
+"<skåvlåv>"
+	"skåvllå" N Sem/Edu_Org Sg Acc @<OBJ #4->2
+"<.>"
+	"." CLB #5->2
+: 
+"<Mån>"
+	"mån" Pron Pers Sg1 Nom @SUBJ> #1->2
+: 
+"<lijkkuv>"
+	"lijkkut" <mv> V TV Ind Prs Sg1 @FMV #2->0
+: 
+"<gå>"
+	"gå" CS @CVP #3->5
+: 
+"<mij>"
+	"mån" Pron Pers Pl1 Nom @SUBJ> #4->5
+: 
+"<ep>"
+	"ij" <aux> V IV Neg Ind Prs Pl1 @FS-<ADVL #5->2
+: 
+"<dåssju>"
+	"dåssju" Adv @ADVL> #6->7
+: 
+"<ane>"
+	"adnet" <mv> V TV Ind ConNeg @FS-IMV #7->5
+: 
+"<skåvlåv>"
+	"skåvllå" N Sem/Edu_Org Sg Acc @<OBJ #8->7
+"<,>"
+	"," CLB #9->3
+: 
+"<valla>"
+	"valla" CC @CVP #10->5
+: 
+"<mij>"
+	"mån" Pron Pers Pl1 Nom @SUBJ> #11->12
+: 
+"<guohtsap>"
+	"guohtsat" <mv> V IV Ind Prs Pl1 @FMV #12->2
+: 
+"<ja>"
+	"ja" CC @CVP #13->12
+: 
+"<ájrustip>"
+	"ájrustit" <mv> V IV Gram/3syll Imprt Pl1 @FMV #14->12
+	"ájrustit" <mv> V IV Gram/3syll Ind Prs Pl1 @FMV #14->12
+"<.>"
+	"." CLB #15->2
+: 
+"<Lijkkuv>"
+	"lijkkut" <mv> V TV Ind Prs Sg1 @FMV #1->0
+: 
+"<guohtsat>"
+	"guohtsat" <mv> V IV Inf @IMV #2->1
+: 
+"<ja>"
+	"ja" CC @CVP #3->1
+: 
+"<ájrustit>"
+	"ájrustit" <mv> V IV Gram/3syll Inf @IMV #4->2
+"<.>"
+	"." CLB #5->1
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Mån>"
+	"mån" Pron Pers Sg1 Nom @SUBJ> #1->2
+: 
+"<lijkkuv>"
+	"lijkkut" <mv> V TV Ind Prs Sg1 @FMV #2->0
+: 
+"<muv>"
+	"mån" Pron Pers Sg1 Gen @>N #3->4
+: 
+"<klássav>"
+	"klássa" N Sem/Cat_Group_Hum Sg Acc @<OBJ #4->2
+"<,>"
+	"," CLB #5->4
+: 
+"<danna>"
+	"dat" Pron Dem Sg Ine <hab> @ADVL> #6->7
+: 
+"<li>"
+	"liehket" <mv> V IV Ind Prs Pl3 @FMV #7->2
+: 
+"<nav>"
+	"navti" Adv Sh @<ADVL #8->7
+: 
+"<buorre>"
+	"buorre" A Attr @>N #9->10
+: 
+"<ulmutja>"
+	"ulmusj" N Sem/Hum Pl Nom <ext> @<SUBJ #10->7
+"<,>"
+	"," CLB #11->12
+: 
+"<ja>"
+	"ja" CC @CVP #12->7
+: 
+"<nav>"
+	"nav" Pcle @PCLE #13->7
+	"navti" Adv Sh @<ADVL #13->7
+: 
+"<buorre>"
+	"buorre" A Attr @>N #14->15
+: 
+"<rádna>"
+	"ráddna" N Sem/Hum Pl Nom @X #15->0
+"<.>"
+	"." CLB #16->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Ja>"
+	"ja" CC @CVP #1->3
+: 
+"<mij>"
+	"mån" Pron Pers Pl1 Nom @SUBJ> #2->3
+: 
+"<adnep>"
+	"adnet" <mv> V TV Ind Prs Pl1 @FMV #3->0
+: 
+"<nav>"
+	"nav" Pcle @PCLE #4->3
+	"navti" Adv Sh @<ADVL #4->3
+: 
+"<buorre>"
+	"buorre" A Sg Nom @X #5->0
+: 
+"<ja>"
+	"ja" CC @CNP #6->5
+: 
+"<nav>"
+	"nav" Pcle @PCLE #7->3
+	"navti" Adv Sh @<ADVL #7->3
+: 
+"<kula>"
+	"kula" ? @X #8->0
+: 
+"<åhpadiddjijt>"
+	"åhpadiddje" N Sem/Hum Gram/NomAg Pl Acc @<OBJ #9->3
+"<.>"
+	"." CLB #10->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

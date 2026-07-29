@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>40</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/saminorth-asadusaj-aavdaastiddjij-tjaahkanibme-mierredusa.4607088-79912.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<SamiNorth>"
+	"SamiNorth" ? @X #1->0
+: 
+"<ásadusáj>"
+	"ásadus" N Sem/Org Pl Gen @>N #2->3
+: 
+"<åvdåstiddjij>"
+	"åvdåstiddje" N Sem/Hum Gram/NomAg Pl Gen @>N #3->4
+: 
+"<tjåhkanibme>"
+	"tjåhkanibme" N Sem/Event Gram/NomAct Sg Nom @SUBJ> #4->0
+	"tjåhkanit" V IV Gram/3syll Actio Nom @X #4->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #5->6
+: 
+"<Mierredusá>"
+	"mierredit" <mv> V TV Gram/3syll ImprtII Pl3 @FMV #6->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #7->8
+: 
+"<Árran>"
+	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #8->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #9->10
+: 
+"<julevsáme>"
+	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #10->11
+: 
+"<guovdásj>"
+	"guovdásj" N Sem/Plc Sg Nom @X #11->0
+"</>"
+	"/" PUNCT MIDDLE #12->13
+"<lulesamisk>"
+	"lulesamisk" ? @X #13->0
+: 
+"<senter>"
+	"senter" ? @X #14->0
+: 
+"<¶>"
+	"¶" CLB #15->4
+:\n
+"<SamiNorth>"
+	"SamiNorth" ? @X #1->0
+: 
+"<ásadusáj>"
+	"ásadus" N Sem/Org Pl Gen @>N #2->3
+: 
+"<åvdåstiddjij>"
+	"åvdåstiddje" N Sem/Hum Gram/NomAg Pl Gen @>N #3->4
+: 
+"<tjåhkanibme>"
+	"tjåhkanibme" N Sem/Event Gram/NomAct Sg Nom @SUBJ> #4->0
+	"tjåhkanit" V IV Gram/3syll Actio Nom @X #4->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #5->6
+: 
+"<Mierredusá>"
+	"mierredit" <mv> V TV Gram/3syll ImprtII Pl3 @FMV #6->0
+: 
+"<¶>"
+	"¶" CLB #7->4
+:\n
+"<SamiNorth>"
+	"SamiNorth" ? @X #1->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #2->3
+: 
+"<Sáme>"
+	"sáme" A Attr @>N #3->4
+: 
+"<ásadusáj>"
+	"ásadus" N Sem/Org Pl Com @ADVL> #4->5
+	"ásadus" N Sem/Org Pl Gen @>N #4->5
+: 
+"<nuorttaguovlo>"
+	"nuorttaguovllo" N Sem/Plc Pl Nom <ext> @SUBJ> #5->7
+	"nuorttaguovllo" N Sem/Plc Sg Gen @>N #5->7
+: 
+"<værmádagan>"
+	"værmádahka" N Sem/Org Err/Orth Sg Ine <hab> @ADVL> #6->7
+: 
+"<lej>"
+	"liehket" <mv> V IV Ind Prt Sg3 SentInit @FMV #7->0
+: 
+"<åvdåstiddjij>"
+	"åvdåstiddje" N Sem/Hum Gram/NomAg Pl Com @<ADVL #8->7
+	"åvdåstiddje" N Sem/Hum Gram/NomAg Pl Gen @>N #8->7
+: 
+"<tjåhkanibme>"
+	"tjåhkanibme" N Sem/Event Gram/NomAct Sg Nom <ext> @<SUBJ #9->10
+	"tjåhkanit" V IV Gram/3syll Actio Nom @>N #9->10
+: 
+"<ådåjakmáno>"
+	"ådåjakmánno" N Sem/Time Pl Nom @<ADVL #10->7
+	"ådåjakmánno" N Sem/Time Sg Gen @<ADVL #10->7
+: 
+"<16.>"
+	"16" A Arab Ord Attr @>N #11->12
+"<b.>"
+	"b" N ABBR Gram/IAbbr Sg Nom @<SUBJ #12->7
+: 
+"<2009>"
+	"2009" Num Arab Sem/Year Sg Ine Attr @>N #13->14
+: 
+"<Guovddagæjnon>"
+	"Guovddagæjnno" N Prop Sem/Plc Sg Ine @<ADVL #14->7
+"<.>"
+	"." CLB #15->7
+: 
+"<Tjåhkanime>"
+	"tjåhkanit" Ex/V IV Gram/3syll Der/NomAct N Pl Nom @SUBJ> #1->5
+	"tjåhkanibme" N Sem/Event Gram/NomAct Pl Nom @SUBJ> #1->5
+	"tjåhkanit" <mv> V IV Gram/3syll Actio Ess @IMV #1->5
+: 
+"<mierredusájt>"
+	"mierredusájt" ? @X #2->0
+: 
+"<dánna>"
+	"dánna" Adv @<ADVL #3->1
+	"dát" Pron Dem Sg Ine @<ADVL #3->1
+: 
+"<dárruj>"
+	"dárro" N Sem/Hum_Lang Sg Ill @ADVL> #4->5
+: 
+"<gávna>"
+	"gávnnat" <mv> V TV Imprt Sg2 @FMV #5->0
+	"gávnnat" <mv> V TV Ind Prs Sg2 @FMV #5->0
+"<.>"
+	"." CLB #6->5
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

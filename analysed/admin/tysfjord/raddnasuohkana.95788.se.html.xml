@@ -1,0 +1,263 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>75</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/raddnasuohkana.95788.se.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Ráddnaaktisasjbarggo>"
+	"aktisasjbarggo" N Sem/Act Sg Nom @HNOUN #1->0
+		"ráddna" N Sem/Hum Cmp/SgNom Cmp #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Divtasvuona>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Gen @>N #1->2
+: 
+"<suohkan>"
+	"suohkan" N Sem/Org Sg Nom @SUBJ> #2->3
+: 
+"<le>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit @FMV #3->0
+: 
+"<ráddnasuohkan>"
+	"suohkan" N Sem/Org Sg Nom @<SPRED #4->3
+		"ráddna" N Sem/Hum Cmp/SgNom Cmp #4->3
+: 
+"<Jiellevárijn>"
+	"Jiellevárre" N Prop Sem/Plc Sg Com @<ADVL #5->3
+: 
+"<Svierigin>"
+	"Svierik" N Prop Sem/Plc Sg Ine @<ADVL #6->3
+: 
+"<ja>"
+	"ja" CC @CNP #7->6
+: 
+"<Kirisjijn>"
+	"Kirishi" Err/Orth N Prop Sem/Plc Sg Com Err/Orth @<ADVL #8->6
+	"Kirishi" Err/Orth N Prop Sem/Sur Sg Com Err/Orth @<ADVL #8->6
+: 
+"<Leningráda>"
+	"Leningráda" ? @X #9->0
+: 
+"<oblastan>"
+	"oblastan" ? @X #10->0
+: 
+"<Ruossjan>"
+	"Ruossja" N Prop Sem/Plc Sg Ine @<ADVL #11->3
+"<.>"
+	"." CLB #12->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Ráddnaaktisasjbarggo>"
+	"aktisasjbarggo" N Sem/Act Sg Nom @SUBJ> #1->2
+		"ráddna" N Sem/Hum Cmp/SgNom Cmp #1->2
+: 
+"<sihtá>"
+	"sihtat" <aux> V TV Ind Prs Sg3 @FAUX #2->0
+: 
+"<javllat>"
+	"javllat" <mv> V TV Inf @IMV #3->2
+: 
+"<aktan>"
+	"aktan" Adv @<ADVL #4->3
+: 
+"<barggá>"
+	"barggat" <mv> V TV Ind Prs Sg3 @FMV #5->2
+	"barggát" <mv> V TV Ind Prs Sg2 @FMV #5->2
+	"barggát" <mv> V TV Ind Prs Sg3 @FMV #5->2
+: 
+"<mærrádusdásen>"
+	"dásse" N Sem/Plc Sg Ine @<ADVL #6->5
+		"mærrádus" N Sem/Prod-cogn Cmp/SgNom Cmp #6->5
+: 
+"<ja>"
+	"ja" CC @CNP #7->6
+: 
+"<aj>"
+	"aj" Adv @<ADVL #8->6
+	"aj" Pcle @PCLE #8->6
+: 
+"<álmmuga>"
+	"álmmuk" N Sem/Group_Hum Sg Gen @>P #9->10
+: 
+"<gaskan>"
+	"gaskan" Po @<ADVL #10->5
+: 
+"<ráddnasuohkanijn>"
+	"suohkan" N Sem/Org Pl Ine @<ADVL #11->5
+		"ráddna" N Sem/Hum Cmp/SgNom Cmp #11->5
+	"suohkan" N Sem/Org Sg Com @<ADVL #11->5
+		"ráddna" N Sem/Hum Cmp/SgNom Cmp #11->5
+"<.>"
+	"." CLB #12->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Moaddása>"
+	"moattes" N Coll Sem/Hum Pl Nom @SUBJ> #1->3
+: 
+"<divtasvuonagijs>"
+	"divtasvuonak" N Sem/Hum Pl Ela @ADVL> #2->6
+: 
+"<li>"
+	"liehket" <aux> V IV Ind Prs Pl3 @FAUX #3->0
+: 
+"<jagij>"
+	"jahke" N Sem/Time Pl Gen @>P #4->5
+: 
+"<miehtáj>"
+	"miehtáj" Po @ADVL> #5->6
+: 
+"<guossidam>"
+	"guossidit" <mv> V TV Gram/3syll PrfPrc @IMV #6->3
+: 
+"<dájt>"
+	"dát" Pron Dem Pl Acc Attr @>Num #7->8
+: 
+"<guokta>"
+	"guokta" Num Sg Acc @>N #8->9
+	"guokta" Num Sg Nom @<SUBJ #8->9
+: 
+"<ráddnastádajt>"
+	"stáda" N Sem/Plc Pl Acc @<OBJ #9->6
+		"ráddna" N Sem/Hum Cmp/SgNom Cmp #9->6
+: 
+"<jali>"
+	"jali" CC @CNP #10->9
+: 
+"<iejvvim>"
+	"iejvvit" <mv> V TV PrfPrc @IMV #11->6
+: 
+"<da>"
+	"dat" Pron Dem Pl Nom @<SUBJ #12->3
+: 
+"<guokta>"
+	"guokta" Num Sg Acc @>N #13->14
+: 
+"<stáda>"
+	"stáda" N Sem/Plc Sg Gen @>N #14->15
+: 
+"<viesádijt>"
+	"viesát" N Sem/Dummytag Pl Acc @<OBJ #15->11
+: 
+"<gudi>"
+	"guhti" Pron Rel Pl Nom @SUBJ> #16->17
+: 
+"<li>"
+	"liehket" <aux> V IV Ind Prs Pl3 @FS-N< #17->15
+: 
+"<Divtasvuodnaj>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Ill @ADVL> #18->20
+: 
+"<guossáj>"
+	"guosse" N Sem/Hum Sg Ill @ADVL> #19->20
+: 
+"<boahtám>"
+	"boahtet" <mv> V IV PrfPrc @FS-N<IMV #20->17
+: 
+"<dat>"
+	"dat" Pron Dem Sg Nom @<SUBJ #21->17
+: 
+"<rájes>"
+	"rájes" Po @<ADVL #22->20
+: 
+"<gå>"
+	"gå" CS @CVP #23->26
+: 
+"<ráddnakontrákta>"
+	"kontrákta" N Sem/Dummytag Sg Nom @SUBJ> #24->26
+		"ráddna" N Sem/Hum Cmp/SgNom Cmp #24->26
+: 
+"<vuolláj>"
+	"vuolle" N Sem/Part_Plc_Prod-audio Sg Ill @ADVL> #25->26
+	"vuolláj" Adv @ADVL> #25->26
+: 
+"<tjáleduvvin>"
+	"tjáledit" Ex/V Ex/TV Der/PassL <mv> V IV Ind Prt Pl3 @FS-<ADVL #26->20
+	"tjállet" Ex/V Ex/TV Der/PassL <mv> V IV Ind Prt Pl3 @FS-<ADVL #26->20
+"<.>"
+	"." CLB #27->3
+: 
+"<Suohkana>"
+	"suohkan" N Sem/Org Pl Nom @SUBJ> #1->3
+: 
+"<mielas>"
+	"miella" N Sem/Perc-emo Sg Ela @ADVL> #2->5
+: 
+"<le>"
+	"liehket" <aux> V IV Ind Prs Pl3 SentInit @FAUX #3->0
+: 
+"<dákkir>"
+	"dákkir" Pron Dem Sg Nom @<SUBJ #4->3
+: 
+"<rádnastallam>"
+	"rádnastallat" <mv> V IV PrfPrc @IMV #5->3
+: 
+"<viehka>"
+	"viehka" Adv @>A #6->7
+: 
+"<ájnas>"
+	"ájnas" A Sg Nom @X #7->0
+"<.>"
+	"." CLB #8->3
+: 
+"<Navti>"
+	"navti" Adv @ADVL> #1->2
+: 
+"<nahkap>"
+	"nahkat" <mv> V IV Ind Prs Pl1 @FMV #2->0
+: 
+"<låggŋit>"
+	"låggŋidit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #3->2
+	"låggŋit" <mv> V TV Inf @IMV #3->2
+: 
+"<oajvev>"
+	"oajvve" N Sem/Body_Plc-elevate Sg Acc @<OBJ #4->3
+: 
+"<vehi>"
+	"vehi" Adv @<ADVL #5->3
+: 
+"<ietjama>"
+	"iesj" Pron Refl Sg Acc PxDu1 Err/Orth @<OBJ #6->3
+	"iesj" Pron Refl Sg Acc PxPl1 Err/Orth @<OBJ #6->3
+: 
+"<árkkabiejves>"
+	"biejves" N Sem/Act Sg Nom @<SUBJ #7->3
+		"árkka" N Sem/Obj-surfc Cmp/SgNom Cmp #7->3
+	"biejvve" N Sem/Plc_Time Sg Acc PxSg3 @<ADVL #7->3
+		"árkka" N Sem/Obj-surfc Cmp/SgNom Cmp #7->3
+	"biejvve" N Sem/Plc_Time Sg Ela @<ADVL #7->3
+		"árkka" N Sem/Obj-surfc Cmp/SgNom Cmp #7->3
+	"biejvve" N Sem/Plc_Time Sg Gen PxSg3 @<ADVL #7->3
+		"árkka" N Sem/Obj-surfc Cmp/SgNom Cmp #7->3
+: 
+"<ja>"
+	"ja" CC @CVP #8->3
+: 
+"<sæmmi>"
+	"sæmmi" Adv @ADVL> #9->12
+	"sæmmi" Pron Indef Sg Nom @<SUBJ #9->12
+: 
+"<båttå>"
+	"båddå" N Sem/Time Pl Nom @SUBJ> #10->11
+	"båddå" N Sem/Time Sg Gen @ADVL> #10->11
+: 
+"<bessap>"
+	"bessat" <aux> V IV Ind Prs Pl1 @FAUX #11->3
+: 
+"<vuosedit>"
+	"vuosedit" <mv> V TV Gram/3syll Inf @IMV #12->11
+: 
+"<Divtasvuonav>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Acc @<OBJ #13->12
+: 
+"<rádnajda>"
+	"ráddna" N Sem/Hum Pl Ill @<ADVL #14->12
+"<.>"
+	"." CLB #15->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Vuostasj virgge giellaháldadusguovlo diehti</title><genre code="news"/><author><person firstname="Sander" lastname="Andersen" sex="m" born="" nationality="NO"/></author><year>2006</year><publChannel><publication><publisher>Lokalavisa Nordsalten</publisher></publication></publChannel><wordcount>59</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Inga Mikkelsen" email="inga.l.mikkelsen@uit.no"/><multilingual><language xml:lang="nob"/></multilingual><origFileName>http://www.nord-salten.no/no/nyheter/samisk/vuostasj-virgge-giellah-ldadusguovlo-diehti.4189</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 64438 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Vuostasj>"
+	"vuostasj" A Ord Attr @>N #1->2
+: 
+"<virgge>"
+	"virgge" N Sem/Pos Sg Nom @HNOUN #2->0
+: 
+"<giellaháldadusguovlo>"
+	"háldadusguovllo" N Sem/Org Sg Gen @>P #3->4
+		"giella" N Sem/Lang_Tool-catch Cmp/SgNom Cmp #3->4
+: 
+"<diehti>"
+	"diehti" Po @ADVL #4->0
+: 
+"<¶>"
+	"¶" CLB #5->2
+:\n
+"<Dajna>"
+	"dat" Pron Dem Sg Com @X #1->0
+: 
+"<gå>"
+	"gå" CS @CVP #2->5
+: 
+"<Divtasvuona>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Gen @>N #3->4
+: 
+"<suohkan>"
+	"suohkan" N Sem/Org Sg Nom @SUBJ> #4->5
+: 
+"<la>"
+	"liehket" <aux> V IV Ind Prs Sg3 @FS-ADVL> #5->0
+: 
+"<sáme>"
+	"sáme" A Attr @>N #6->7
+: 
+"<giellaháldadusguovlluj>"
+	"háldadusguovllo" N Sem/Org Sg Ill @ADVL> #7->8
+		"giella" N Sem/Lang_Tool-catch Cmp/SgNom Cmp #7->8
+: 
+"<boahtám>"
+	"boahtet" <mv> V IV PrfPrc @FS-IMV #8->5
+"<,>"
+	"," CLB #9->2
+: 
+"<la>"
+	"liehket" <aux> V IV Ind Prs Sg2 @FAUX #10->0
+	"liehket" <aux> V IV Ind Prs Sg3 @FAUX #10->0
+: 
+"<aj>"
+	"aj" Adv @<ADVL #11->8
+	"aj" Pcle @PCLE #11->8
+: 
+"<Nordlánda>"
+	"Nordlánnda" N Prop Sem/Plc Sg Gen @>N #12->13
+: 
+"<fylkkasuohkan>"
+	"fylkkasuohkan" N Sem/Org Sg Nom @<SUBJ #13->10
+: 
+"<mañen>"
+	"maŋen" Adv @<ADVL #14->8
+"<.>"
+	"." CLB #15->5
+: 
+"<Dajna>"
+	"dat" Pron Dem Sg Com @ADVL> #1->2
+: 
+"<åhtså>"
+	"åhtsåt" <mv> V TV Ind Prs Sg3 @FMV #2->0
+: 
+"<fylkkasuohkan>"
+	"fylkkasuohkan" N Sem/Org Sg Nom @<SUBJ #3->2
+: 
+"<giellakonsulentav>"
+	"giellakonsulænnta" N Sem/Hum Sg Acc @<OBJ #4->2
+: 
+"<gut>"
+	"guhti" Pron Rel Sg Nom Sh @SUBJ> #5->7
+: 
+"<virggáj>"
+	"virgge" N Sem/Pos Sg Ill @ADVL> #6->8
+: 
+"<galggá>"
+	"galggat" <aux> V IV Ind Prs Sg3 @FS-N< #7->4
+: 
+"<biejaduvvat>"
+	"biejaduvvat" <mv> V IV Inf @FS-N<IMV #8->7
+: 
+"<dán>"
+	"dát" Pron Dem Sg Gen Attr @>N #9->10
+	"dát" Pron Dem Sg Ill Attr @>N #9->10
+	"dát" Pron Dem Sg Ine Attr @>N #9->10
+: 
+"<dálve>"
+	"dálvve" N Sem/Time Pl Nom @<ADVL #10->8
+"<.>"
+	"." CLB #11->2
+: 
+"<Barggosadje>"
+	"barggosadje" N Sem/Plc Sg Nom @SUBJ> #1->2
+: 
+"<l>"
+	"liehket" <mv> V IV Ind Prs Sg3 Clt @FMV #2->0
+: 
+"<fylkkahuodnahin>"
+	"huonaj" N Sem/Build Sg Ine @<ADVL #3->2
+		"fylkka" N Sem/Org Cmp/SgNom Cmp #3->2
+: 
+"<Bådødjon>"
+	"Bådåddjo" Err/Orth N Prop Sem/Plc Sg Ine @<ADVL #4->2
+"<,>"
+	"," CLB #5->6
+: 
+"<valla>"
+	"valla" CC @CVP #6->2
+: 
+"<fylkkasuohkan>"
+	"fylkkasuohkan" N Sem/Org Sg Nom @SUBJ> #7->8
+: 
+"<árvustallá>"
+	"árvustallat" <mv> V TV Ind Prs Sg3 @FMV #8->2
+: 
+"<kåntåvråv>"
+	"kontåvrrå" N Err/Orth Sem/Buildpart_Plc Sg Acc @<OBJ #9->8
+: 
+"<Árranij>"
+	"Árran" N Prop Sem/Org Sg Ill @ADVL> #10->11
+: 
+"<biedjat>"
+	"biedjat" <mv> V TV Inf @IMV #11->8
+"<.>"
+	"." CLB #12->2
+: 
+"<Åhtsåmájgge>"
+	"ájgge" N Sem/Time Sg Nom @SUBJ> #1->4
+		"åhtsåm" N Sem/Dummytag Gram/NomAct Cmp/SgNom Cmp #1->4
+: 
+"<dán>"
+	"dát" Pron Dem Sg Gen Attr @>N #2->3
+	"dát" Pron Dem Sg Ill Attr @>N #2->3
+	"dát" Pron Dem Sg Ine Attr @>N #2->3
+: 
+"<virggáj>"
+	"virgge" N Sem/Pos Sg Ill @ADVL> #3->4
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FMV #4->0
+: 
+"<mañemus>"
+	"maŋŋe" Ex/N Sem/Dummytag Der/Superl A Attr @>N #5->6
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Pl Nom @<SPRED #6->4
+	"biejvve" N Sem/Plc_Time Sg Gen @>N #6->4
+: 
+"<dán>"
+	"dát" Pron Dem Sg Gen Attr @>N #7->8
+	"dát" Pron Dem Sg Ill Attr @>N #7->8
+	"dát" Pron Dem Sg Ine Attr @>N #7->8
+: 
+"<mánon>"
+	"mánno" N Sem/Measr_Plc_Time Sg Ine @<ADVL #8->4
+"<.>"
+	"." CLB #9->4
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

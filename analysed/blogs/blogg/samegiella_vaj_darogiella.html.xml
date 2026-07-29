@@ -1,0 +1,405 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>SÁMEGIELLA VAJ DÁROGIELLA?</title><genre code="blogs"/><author><unknown/></author><year>2017</year><wordcount>138</wordcount><conversion_status type="standard"/><availability><license type="standard"/></availability><multilingual><language xml:lang="nob"/></multilingual><origFileName>http://luonndomanna.blogg.no/1493211964_smegiella_vaj_drogiella.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 161400 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<luonndomanna>"
+	"luonndomanna" ? @X #1->0
+: 
+"<¶>"
+	"¶" CLB #2->2
+:\n
+"<Sámegiella>"
+	"sámegiella" N Sem/Lang Sg Nom @HNOUN #1->0
+: 
+"<vaj>"
+	"vaj" CC @CNP #2->1
+: 
+"<dárogiella>"
+	"dárogiella" N Sem/Lang Sg Nom @HNOUN #3->1
+"<?>"
+	"?" CLB #4->1
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Mån>"
+	"mån" Pron Pers Sg1 Nom @SUBJ> #1->2
+: 
+"<boadáv>"
+	"boahtet" <mv> V IV Ind Prs Sg1 @FMV #2->0
+: 
+"<familjas>"
+	"famillja" N Sem/Group_Hum Sg Acc PxSg3 @OBJ> #3->2
+	"famillja" N Sem/Group_Hum Sg Ela @<ADVL #3->2
+: 
+"<gånnå>"
+	"gånnå" Adv @<ADVL #4->2
+: 
+"<muv>"
+	"mån" Pron Pers Sg1 Gen @>N #5->6
+: 
+"<iedne>"
+	"ieddne" N Sem/Hum Pl Nom @SUBJ> #6->9
+: 
+"<ja>"
+	"ja" CC @CNP #7->6
+: 
+"<áhtje>"
+	"áhttje" N Sem/Hum Pl Nom @SUBJ> #8->6
+: 
+"<æbá>"
+	"ij" <aux> V IV Neg Ind Prs Du3 @FS-<ADVL #9->2
+: 
+"<máhte>"
+	"máhttet" <mv> V TV Ind ConNeg @IMV #10->9
+: 
+"<sámegielav>"
+	"sámegiella" N Sem/Lang Sg Acc @<OBJ #11->10
+"<.>"
+	"." CLB #12->2
+: 
+"<Muv>"
+	"mån" Pron Pers Sg1 Gen @>N #1->2
+: 
+"<áhko>"
+	"áhkko" N Sem/Hum Pl Nom @SUBJ> #2->8
+: 
+"<sihke>"
+	"sihke" Adv @>CC #3->5
+: 
+"<iedne>"
+	"ieddne" N Sem/Hum Sg Gen @>P #4->7
+: 
+"<ja>"
+	"ja" CC @CVP #5->8
+: 
+"<áhtje>"
+	"áhttje" N Sem/Hum Sg Gen @>P #6->7
+: 
+"<bieles>"
+	"bieles" Po @ADVL> #7->8
+: 
+"<máhtteba>"
+	"máhttet" <mv> V TV Ind Prs Du3 @FMV #8->0
+: 
+"<sámegielav>"
+	"sámegiella" N Sem/Lang Sg Acc @<OBJ #9->8
+"<,>"
+	"," CLB #10->11
+: 
+"<valla>"
+	"valla" CC @CVP #11->8
+: 
+"<såj>"
+	"sån" Pron Pers Du3 Nom @SUBJ> #12->13
+: 
+"<æbá>"
+	"ij" <aux> V IV Neg Ind Prs Du3 @FAUX #13->8
+: 
+"<ságasta>"
+	"ságastit" <mv> V TV Gram/3syll Ind ConNeg @IMV #14->13
+: 
+"<sámev>"
+	"sábme" N Sem/Hum_Lang Sg Acc @<OBJ #15->14
+: 
+"<muv>"
+	"mån" Pron Pers Sg1 Gen @>N #16->17
+: 
+"<siegen>"
+	"sieges" N Sem/Plc Ess @<OPRED #17->15
+"<.>"
+	"." CLB #18->8
+: 
+"<Såj>"
+	"sån" Pron Pers Du3 Nom @SUBJ> #1->2
+: 
+"<sámástibá>"
+	"sámástit" <mv> V IV Gram/3syll Ind Prs Du3 @FMV #2->0
+: 
+"<sunnu>"
+	"sån" Pron Pers Du3 Gen @>N #3->4
+: 
+"<rádnaj>"
+	"ráddna" N Sem/Hum Pl Gen @>N #4->5
+: 
+"<siegen>"
+	"sieges" N Sem/Plc Ess @<SPRED #5->2
+"<,>"
+	"," CLB #6->7
+: 
+"<valla>"
+	"valla" CC @CVP #7->8
+: 
+"<gå>"
+	"gå" CS @CVP #8->10
+: 
+"<såj>"
+	"sån" Pron Pers Du3 Nom @SUBJ> #9->10
+: 
+"<galggaba>"
+	"galggat" <aux> V IV Ind Prs Du3 @FS-<ADVL #10->2
+: 
+"<ságastit>"
+	"ságastit" <mv> V TV Gram/3syll Inf @FS-IMV #11->10
+: 
+"<mujna>"
+	"mån" Pron Pers Sg1 Com @<ADVL #12->11
+	"mån" Pron Pers Sg1 Ine @<ADVL #12->11
+: 
+"<vaj>"
+	"vaj" CS @CVP #13->19
+: 
+"<muv>"
+	"mån" Pron Pers Sg1 Gen @>N #14->15
+: 
+"<iednijn>"
+	"ieddne" N Sem/Hum Pl Ine @ADVL> #15->19
+	"ieddne" N Sem/Hum Sg Com @ADVL> #15->19
+: 
+"<jali>"
+	"jali" CC @CNP #16->15
+: 
+"<áhtjijn>"
+	"áhttje" N Sem/Hum Pl Ine @ADVL> #17->15
+	"áhttje" N Sem/Hum Sg Com @ADVL> #17->15
+: 
+"<såj>"
+	"sån" Pron Pers Du3 Nom @SUBJ> #18->19
+: 
+"<ságastibá>"
+	"ságastit" <mv> V TV Gram/3syll Ind Prs Du3 @FS-<ADVL #19->10
+: 
+"<dárogielav>"
+	"dárogiella" N Sem/Lang Sg Acc @<OBJ #20->19
+"<.>"
+	"." CLB #21->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Muv>"
+	"mån" Pron Pers Sg1 Gen @>N #1->2
+: 
+"<mielas>"
+	"miella" N Sem/Perc-emo Sg Ela @ADVL> #2->7
+: 
+"<sámegielav>"
+	"sámegiella" N Sem/Lang Sg Acc @OBJ> #3->7
+: 
+"<le>"
+	"liehket" V IV Ind Prs Pl3 SentInit @X #4->0
+	"liehket" V IV Ind Prs Sg2 SentInit @X #4->0
+	"liehket" V IV Ind Prs Sg3 SentInit @X #4->0
+: 
+"<nav>"
+	"navti" Adv Sh @ADVL> #5->7
+: 
+"<gássjel>"
+	"gássjel" A Sg Nom @<SUBJ #6->0
+: 
+"<oahppat>"
+	"oahppat" <mv> V TV Inf @IMV #7->4
+"<,>"
+	"," CLB #8->9
+: 
+"<valla>"
+	"valla" CC @CVP #9->11
+: 
+"<mån>"
+	"mån" Pron Pers Sg1 Nom @SUBJ> #10->11
+: 
+"<sidáv>"
+	"sihtat" <aux> V TV Ind Prs Sg1 @FAUX #11->0
+: 
+"<oahppat>"
+	"oahppat" <mv> V TV Inf @IMV #12->11
+: 
+"<sámegielav>"
+	"sámegiella" N Sem/Lang Sg Acc @<OBJ #13->12
+: 
+"<danen gå>"
+	"danen gå" CS @CVP #14->16
+: 
+"<mån>"
+	"mån" Pron Pers Sg1 Nom @SUBJ> #15->16
+: 
+"<dåbdåv>"
+	"dåbddåt" Hom1 <mv> V TV Ind Prs Sg1 @FS-<ADVL #16->12
+: 
+"<dat>"
+	"dat" Pron Dem Sg Nom @SUBJ> #17->18
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FMV #18->11
+: 
+"<oasse>"
+	"oasse" N Sem/Part Sg Nom @<SPRED #19->18
+: 
+"<muv>"
+	"mån" Pron Pers Sg1 Acc @SPRED<OBJ #20->19
+: 
+"<iesjdåbdos>"
+	"iesjdåbddo" N Sem/Prod-cogn Sg Ela @<ADVL #21->18
+"<.>"
+	"." CLB #22->6
+: 
+"<Mån>"
+	"mån" Pron Pers Sg1 Nom @SUBJ> #1->2
+: 
+"<sidáv>"
+	"sihtat" <aux> V TV Ind Prs Sg1 @FAUX #2->0
+: 
+"<oahppat>"
+	"oahppat" <mv> V TV Inf @IMV #3->2
+: 
+"<sámegielav>"
+	"sámegiella" N Sem/Lang Sg Acc @<OBJ #4->3
+: 
+"<vaj>"
+	"vaj" CS @CVP #5->7
+: 
+"<mån>"
+	"mån" Pron Pers Sg1 Nom @SUBJ> #6->7
+: 
+"<máhtáv>"
+	"máhttet" <aux> V TV Ind Prs Sg1 @FS-<ADVL #7->3
+: 
+"<ságastit>"
+	"ságastit" <mv> V TV Gram/3syll Inf @FS-IMV #8->7
+: 
+"<muv>"
+	"mån" Pron Pers Sg1 Acc @<OBJ #9->8
+: 
+"<berrahij>"
+	"beraj" N Sem/Group_Hum Pl Com @<ADVL #10->8
+	"beraj" N Sem/Group_Hum Sg Ill @<ADVL #10->8
+: 
+"<gå>"
+	"gå" CS @CVP #11->12
+: 
+"<ságasti>"
+	"ságastit" <mv> V TV Gram/3syll Ind Prs Pl3 @FS-<ADVL #12->8
+: 
+"<sámegielav>"
+	"sámegiella" N Sem/Lang Sg Acc @<OBJ #13->12
+"<.>"
+	"." CLB #14->2
+: 
+"<Lav>"
+	"liehket" <mv> V IV Ind Prs Sg1 @FMV #1->0
+: 
+"<gåjt>"
+	"gåjt" Adv @<ADVL #2->1
+: 
+"<ávon>"
+	"ávvo" N Sem/Perc-emo Sg Ine @<ADVL #3->1
+: 
+"<gå>"
+	"gå" CS @CVP #4->5
+: 
+"<lav>"
+	"liehket" <aux> V IV Ind Prs Sg1 @FS-<ADVL #5->1
+: 
+"<oadtjum>"
+	"oadtjot" <mv> V TV PrfPrc @FS-IMV #6->5
+: 
+"<bajássjaddat>"
+	"bajássjaddat" <mv> V Err/Cmp IV Inf @FS-IMV #7->6
+: 
+"<ájgen>"
+	"ájgge" N Sem/Time Sg Ine @<ADVL #8->7
+: 
+"<goassa>"
+	"goassa" Adv @<ADVL #9->7
+: 
+"<la>"
+	"liehket" V IV Ind Prs Sg2 @X #10->0
+	"liehket" V IV Ind Prs Sg3 @X #10->0
+: 
+"<årdnigis>"
+	"årdnik" N Sem/Dummytag Sg Ela @<ADVL #11->7
+	"årdnik" N Sem/Dummytag Sg Gen PxSg3 @>N #11->7
+	"årdnik" N Sem/Dummytag Sg Nom PxSg3 @<SUBJ #11->7
+: 
+"<sábmen>"
+	"sábme" N Sem/Hum_Lang Ess @SPRED> #12->13
+: 
+"<liehket>"
+	"liehket" <mv> V IV Inf @FS-IMV #13->10
+"<.>"
+	"." CLB #14->1
+: 
+"<Iv>"
+	"ij" <aux> V IV Neg Ind Prs Sg1 @FAUX #1->0
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs ConNeg @IMV #2->1
+: 
+"<dárbaham>"
+	"dárbahit" <mv> V TV Gram/3syll PrfPrc @IMV #3->2
+: 
+"<tjiegadit>"
+	"tjiegadit" <mv> V TV Gram/3syll Inf @IMV #4->3
+: 
+"<muv>"
+	"mån" Pron Pers Sg1 Gen @>N #5->6
+: 
+"<sámevuodav>"
+	"sámevuohta" N Sem/Dummytag Sg Acc @<OBJ #6->4
+"<,>"
+	"," CLB #7->12
+: 
+"<nav>"
+	"nav" Pcle @PCLE #8->12
+	"navti" Adv Sh @ADVL> #8->12
+: 
+"<gåk>"
+	"gåktu" Adv Sh @ADVL> #9->12
+: 
+"<nåv>"
+	"nåvti" Adv Sh @ADVL> #10->12
+: 
+"<moattes>"
+	"moadda" Pron Indef Sg Ela @ADVL> #11->12
+	"moattes" N Coll Sg Nom Sem/Hum @SUBJ> #11->12
+: 
+"<dahkin>"
+	"dahkat" <mv> V TV Ind Prt Pl3 @FS-<ADVL #12->4
+: 
+"<åvddåla>"
+	"åvddåla" Adv @<ADVL #13->12
+"<.>"
+	"." CLB #14->1
+: 
+"<Sidáv>"
+	"sihtat" <aux> V TV Ind Prs Sg1 @FAUX #1->0
+: 
+"<joarkket>"
+	"joarkket" <mv> V TV Inf @IMV #2->1
+: 
+"<sámegielav>"
+	"sámegiella" N Sem/Lang Sg Acc @OBJ> #3->4
+: 
+"<oahppat>"
+	"oahppat" <mv> V TV Inf @IMV #4->2
+: 
+"<vaj>"
+	"vaj" CS @CVP #5->6
+: 
+"<máhtáv>"
+	"máhttet" <aux> V TV Ind Prs Sg1 @FS-<ADVL #6->4
+: 
+"<muv>"
+	"mån" Pron Pers Sg1 Gen @>N #7->8
+: 
+"<identitehtav>"
+	"identitiehtta" N Sem/Feat Sg Acc @OBJ> #8->9
+: 
+"<gievrrodit>"
+	"gievrrodit" <mv> V TV Gram/3syll Inf @FS-IMV #9->6
+"<.>"
+	"." CLB #10->1
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

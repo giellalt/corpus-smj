@@ -1,0 +1,327 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>93</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/nkd-ukm-2014.5416164-99245.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<NKD>"
+	"NKD" N Prop Sem/Org ACR Dyn Sg Nom @HNOUN #1->0
+: 
+"<(>"
+	"(" PUNCT LEFT #2->3
+"<UKM>"
+	"UKM" N Prop Sem/Event ACR Sg Nom @<SPRED #3->1
+"<)>"
+	")" PUNCT RIGHT #4->5
+: 
+"<2014>"
+	"2014" Num Arab Sem/Year Pl Nom @X #5->0
+	"2014" Num Arab Sem/Year Sg Gen @X #5->0
+	"2014" Num Arab Sem/Year Sg Nom @X #5->0
+: 
+"<¶>"
+	"¶" CLB #6->1
+:\n
+"<Ájgge>"
+	"ájgge" N Sem/Time Sg Nom @HNOUN #1->0
+"<:>"
+	":" CLB #2->1
+: 
+"<såd.>"
+	"såd" N Sem/Time ABBR Gram/IAbbr Sg Nom @HNOUN #3->1
+: 
+"<snj>"
+	"snj" ? @X #4->0
+"<.>"
+	"." CLB #5->1
+: 
+"<9.>"
+	"9" A Arab Ord Attr @>N #1->2
+: 
+"<b.>"
+	"b" N ABBR Gram/IAbbr Sg Gen @>N #2->3
+	"b" N ABBR Gram/IAbbr Sg Nom @HNOUN #2->3
+: 
+"<kl.>"
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Gen @ADVL> #3->10
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Nom @HNOUN #3->10
+: 
+"<16:00>"
+	"16:00" Num Arab Sem/Time-clock Sg Gen @>N #4->3
+	"16:00" Num Arab Sem/ID @>N #4->3
+	"16:00" Num Arab Sem/Time-clock Pl Nom @>N #4->3
+	"16:00" Num Arab Sem/Time-clock Sg Nom @HNOUN #4->3
+: 
+"<Bájkke>"
+	"bájkke" N Sem/Plc Sg Nom @HNOUN #5->10
+"<:>"
+	":" CLB #6->10
+: 
+"<Puls>"
+	"Puls" ? @X #7->0
+: 
+"<musikkverksted>"
+	"musikkverksted" ? @X #8->0
+"<,>"
+	"," CLB #9->10
+: 
+"<Bálák>"
+	"bállet" <mv> V TV Ind Prs Sg2 Qst @FMV #10->0
+: 
+"<Manno>"
+	"manno" N Sem/Act Sg Nom @<SUBJ #11->10
+: 
+"<Ájluovtas>"
+	"Ájluokta" N Prop Sem/Plc Sg Ela @<ADVL #12->10
+"<:>"
+	":" CLB #13->10
+: 
+"<Færjjo>"
+	"færjjo" N Sem/Veh Sg Nom @HNOUN #14->10
+: 
+"<Ájluovtas>"
+	"Ájluokta" N Prop Sem/Plc Sg Ela @<ADVL #15->14
+: 
+"<kl.>"
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Gen @<ADVL #16->15
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Nom @HNOUN #16->15
+: 
+"<13:00>"
+	"13:00" Num Arab Sem/Time-clock Sg Gen @>N #17->16
+	"13:00" Num Arab Sem/Time-clock Pl Nom @HNOUN #17->16
+	"13:00" Num Arab Sem/Time-clock Sg Nom @HNOUN #17->16
+: 
+"<(>"
+	"(" PUNCT LEFT #18->19
+"<ruopptot>"
+	"ruopptot" Adv @<ADVL #19->17
+: 
+"<Gásluovtas>"
+	"Gásluokta" N Prop Sem/Plc Sg Ela @<ADVL #20->16
+: 
+"<kl.>"
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Gen @<ADVL #21->17
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Nom @<SPRED #21->17
+: 
+"<20:00>"
+	"20:00" Num Arab Sem/Time-clock Sg Gen @>N #22->24
+	"20:00" Num Arab Sem/ID @>N #22->24
+	"20:00" Num Arab Sem/Time-clock Pl Nom @>N #22->24
+"<)>"
+	")" PUNCT RIGHT #23->24
+: 
+"<Manno>"
+	"manno" N Sem/Act Sg Nom @<SPRED #24->0
+: 
+"<Gásluovtas>"
+	"Gásluokta" N Prop Sem/Plc Sg Ela @<ADVL #25->17
+"<:>"
+	":" CLB #26->10
+: 
+"<Gásluovta>"
+	"Gásluokta" N Prop Sem/Plc Sg Gen @>N #27->28
+: 
+"<guovdos>"
+	"guovddo" N Sem/Plc Sg Gen PxSg3 @>N #28->29
+: 
+"<kl.>"
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Acc @ADVL> #29->36
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Gen @<ADVL #29->36
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Nom @SUBJ> #29->36
+: 
+"<13:30>"
+	"13:30" Num Arab Sem/Time-clock Sg Gen @>N #30->36
+	"13:30" Num Arab Sem/ID @>N #30->36
+	"13:30" Num Arab Sem/Time-clock Pl Nom @>N #30->36
+	"13:30" Num Arab Sem/Time-clock Sg Nom @SUBJ> #30->36
+"<,>"
+	"," CLB #31->30
+: 
+"<færjjokájas>"
+	"færjjokádja" N Sem/Plc Sg Acc PxSg3 @OBJ> #32->38
+: 
+"<kl.>"
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Acc @ADVL> #33->38
+: 
+"<13:40>"
+	"13:40" Num Arab Sem/Time-clock Sg Gen @>N #34->36
+	"13:40" Num Arab Sem/ID @>N #34->36
+	"13:40" Num Arab Sem/Time-clock Pl Nom @>N #34->36
+	"13:40" Num Arab Sem/Time-clock Sg Nom @SUBJ> #34->36
+: 
+"<Oassálasste>"
+	"oassálasste" N Sem/Hum Gram/NomAg Sg Gen @Num< #35->35
+: 
+"<e>"
+	"ij" <aux> V IV Neg Ind Prs Pl3 @S< #36->10
+: 
+"<manos>"
+	"manno" N Sem/Act Sg Acc PxSg3 @OBJ> #37->38
+: 
+"<mávse>"
+	"mákset" <mv> V TV Ind ConNeg @IMV #38->36
+: 
+"<(>"
+	"(" PUNCT LEFT #39->40
+"<færjjo>"
+	"færjjo" N Sem/Veh Sg Nom @<SUBJ #40->36
+: 
+"<ja>"
+	"ja" CC @CNP #41->40
+: 
+"<bussa>"
+	"bussa" N Sem/Veh Pl Nom @<SUBJ #42->40
+	"bussa" N Sem/Veh Sg Nom @<SUBJ #42->40
+: 
+"<navku>"
+	"navku" Adv @<ADVL #43->42
+"<)>"
+	")" PUNCT RIGHT #44->43
+"<:>"
+	":" CLB #45->10
+: 
+"<Jus>"
+	"jus" CS @CVP #46->49
+: 
+"<bussan>"
+	"bussa" N Sem/Veh Ess @SPRED> #47->49
+	"bussa" N Sem/Veh Sg Ine @ADVL> #47->49
+: 
+"<saje>"
+	"sadje" N Sem/Plc_Pos Pl Nom @SUBJ> #48->49
+: 
+"<báhtsi>"
+	"báhtset" <mv> V IV Ind Prs Pl3 @FS-ADVL> #49->52
+: 
+"<de>"
+	"de" CC @CVP #50->49
+: 
+"<dá>"
+	"dát" Pron Dem Pl Nom @SUBJ> #51->52
+: 
+"<juogeduvvi>"
+	"juogeduvvat" <mv> V IV Ind Prs Pl3 @FS-ADVL> #52->36
+: 
+"<tjuovvojda>"
+	"tjuovvo" N Sem/Ani_Hum Gram/NomAg Pl Ill @<ADVL #53->52
+"<.>"
+	"." CLB #54->10
+: 
+"<Aktijvuohta>"
+	"aktijvuohta" N Sem/Plc-abstr_Rel_State Sg Nom @HNOUN #1->0
+: 
+"<ja>"
+	"ja" CC @CNP #2->1
+: 
+"<diedo>"
+	"diehto" N Sem/Prod-cogn_Txt Pl Nom @HNOUN #3->1
+"<,>"
+	"," CLB #4->3
+: 
+"<Ájluokta>"
+	"Ájluokta" N Prop Sem/Plc Sg Nom @HNOUN #5->3
+"<:>"
+	":" CLB #6->1
+: 
+"<Henry>"
+	"Henry" N Prop Sem/Mal Attr @>N #7->8
+: 
+"<Ellingsen>"
+	"Ellingsen" N Prop Sem/Sur Sg Nom @HNOUN #8->5
+"<,>"
+	"," CLB #9->8
+: 
+"<tlf.>"
+	"tlf" N Sem/Obj-el ABBR Gram/TNumAbbr Sg Nom @HNOUN #10->8
+: 
+"<905 89 617>"
+	"905 89 617" Num Arab TEL @X #11->0
+"<.>"
+	"." CLB #12->1
+: 
+"<Aktijvuohta>"
+	"aktijvuohta" N Sem/Plc-abstr_Rel_State Sg Nom @HNOUN #1->0
+: 
+"<ja>"
+	"ja" CC @CNP #2->1
+: 
+"<diedo>"
+	"diehto" N Sem/Prod-cogn_Txt Pl Nom @SUBJ> #3->0
+"<,>"
+	"," CLB #4->3
+: 
+"<Gásluokta>"
+	"Gásluokta" N Prop Sem/Plc Sg Nom @HNOUN #5->15
+"<:>"
+	":" CLB #6->1
+: 
+"<Johannes>"
+	"Johannes" N Prop Sem/Mal Attr @>N #7->8
+: 
+"<Formanowski>"
+	"Formanowski" N Prop Sem/Sur Sg Gen @>N #8->15
+	"Formanowski" N Prop Sem/Sur Sg Nom @SUBJ> #8->15
+"<,>"
+	"," CLB #9->8
+: 
+"<tlf.>"
+	"tlf" N Sem/Obj-el ABBR Gram/TNumAbbr Sg Nom @SUBJ> #10->15
+: 
+"<994 27 290>"
+	"994 27 290" Num Arab TEL @>N #11->12
+: 
+"<Aktijvuohta>"
+	"aktijvuohta" N Sem/Plc-abstr_Rel_State Sg Nom @SUBJ> #12->15
+: 
+"<ja>"
+	"ja" CC @CNP #13->12
+: 
+"<diedo>"
+	"diehto" N Sem/Prod-cogn_Txt Pl Nom @SUBJ> #14->15
+: 
+"<jiena>"
+	"jiednat" <mv> V IV Imprt Sg2 @FMV #15->0
+	"jiednat" <mv> V IV Ind Prs Sg2 @FMV #15->0
+: 
+"<ja>"
+	"ja" CC @CNP #16->15
+: 
+"<siena>"
+	"siedna" N Sem/Plc Sg Gen @>P #17->18
+: 
+"<birra>"
+	"birra" Po @<ADVL #18->15
+: 
+"<Bálágin>"
+	"Bálák" N Prop Sem/Plc Sg Ine @<ADVL #19->15
+"<:>"
+	":" CLB #20->1
+: 
+"<Erland>"
+	"Erland" N Prop Sem/Mal Attr @>N #21->22
+: 
+"<Andersen>"
+	"Andersen" N Prop Sem/Sur Sg Nom @SUBJ> #22->28
+"<,>"
+	"," CLB #23->22
+: 
+"<tlf.>"
+	"tlf" N Sem/Obj-el ABBR Gram/TNumAbbr Sg Acc @OBJ> #24->28
+: 
+"<970 25 252>"
+	"970 25 252" Num Arab TEL @>N #25->26
+: 
+"<Diededibme>"
+	"diededibme" N Sem/Act Gram/NomAct Sg Nom @APP-N< #26->24
+	"diededit" V TV Gram/3syll Actio Nom @X #26->24
+"<,>"
+	"," CLB #27->26
+: 
+"<gehtja>"
+	"gæhttjat" <mv> V TV Imprt Sg2 @FMV #28->15
+	"gæhttjat" <mv> V TV Ind Prs Sg2 @FMV #28->15
+: 
+"<www.ukm.no>"
+	"www.ukm.no" URL #29->29
+:  
+"<¶>"
+	"¶" CLB #30->1
+:\n
+
+]]></dependency></body></document>

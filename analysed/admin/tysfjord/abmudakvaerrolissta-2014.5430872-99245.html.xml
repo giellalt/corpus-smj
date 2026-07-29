@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>52</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/abmudakvaerrolissta-2014.5430872-99245.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Åbmudakværrolissta>"
+	"værrolissta" N Sem/Txt Sg Nom @HNOUN #1->0
+		"åbmudahka" N Sem/Money Cmp/SgNom Cmp #1->0
+	"lissta" N Sem/Txt Sg Nom @HNOUN #1->0
+		"åbmudakværro" N Sem/Dummytag Cmp/SgNom Cmp #1->0
+: 
+"<2014>"
+	"2014" Num Arab Sem/Year Pl Nom @HNOUN #2->1
+	"2014" Num Arab Sem/Year Sg Nom @HNOUN #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Åbmudakværrolissta>"
+	"værrolissta" N Sem/Txt Sg Nom @SUBJ> #1->9
+		"åbmudahka" N Sem/Money Cmp/SgNom Cmp #1->9
+	"lissta" N Sem/Txt Sg Nom @SUBJ> #1->9
+		"åbmudakværro" N Sem/Dummytag Cmp/SgNom Cmp #1->9
+: 
+"<priváhta>"
+	"priváhtta" A Attr @>N #2->3
+: 
+"<æjgojs>"
+	"æjggo" N Sem/State Pl Ela @ADVL> #3->9
+"<,>"
+	"," CLB #4->3
+: 
+"<æládusåbmudagájs>"
+	"åbmudahka" N Sem/Money Pl Ela @ADVL> #5->9
+		"æládus" N Sem/Domain Cmp/SgNom Cmp #5->9
+: 
+"<ja>"
+	"ja" CC @CNP #6->5
+: 
+"<vidnudakdåjmaj>"
+	"doajmma" N Sem/Act Pl Com @ADVL> #7->9
+		"vidnudahka" N Sem/Org Cmp/SgNom Cmp #7->9
+	"doajmma" N Sem/Act Pl Gen @>N #7->9
+		"vidnudahka" N Sem/Org Cmp/SgNom Cmp #7->9
+: 
+"<rustigijs>"
+	"rustik" N Sem/Dummytag Pl Ela @ADVL> #8->9
+: 
+"<le>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit @FMV #9->0
+: 
+"<almulasj>"
+	"almulasj" A Attr @>N #10->11
+: 
+"<dárkastusán>"
+	"dárkástus" N Err/Orth Sem/Domain Sg Ine @<ADVL #11->9
+: 
+"<3>"
+	"3" Num Arab Sem/Time-clock Sg Gen @>N #12->13
+	"3" Num Arab Sem/ID @>N #12->13
+	"3" Num Arab Sem/Time-clock Pl Nom @>N #12->13
+	"3" Num Arab Sg Nom @>N #12->13
+	"3" Num Arab Sem/Time-clock Sg Nom @>N #12->13
+: 
+"<vahko>"
+	"vahkko" N Sem/Measr_Time Sg Gen @>N #13->14
+: 
+"<guovvamáno>"
+	"guovvamánno" N Sem/Time Sg Gen @>A #14->15
+: 
+"<28.>"
+	"28" A Arab Ord Attr @>N #15->16
+: 
+"<biejves>"
+	"biejvve" N Sem/Plc_Time Sg Ela @<ADVL #16->9
+	"biejvve" N Sem/Plc_Time Sg Gen PxSg3 @<ADVL #16->9
+: 
+"<2014>"
+	"2014" Num Arab Sem/Year Pl Nom @<ADVL #17->9
+	"2014" Num Arab Sem/Year Sg Nom @<ADVL #17->9
+"<.>"
+	"." CLB #18->9
+: 
+"<Gujttimájgge>"
+	"ájgge" N Sem/Time Sg Nom @SUBJ> #1->2
+		"gujddit" Ex/V Err/Orth TV Der/NomAct N Cmp/SgNom Cmp #1->2
+: 
+"<le>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit @FMV #2->0
+: 
+"<6>"
+	"6" Num Arab Sem/Time-clock Sg Gen @>N #3->4
+	"6" Num Arab Sem/ID @>N #3->4
+	"6" Num Arab Sem/Time-clock Pl Nom @>N #3->4
+	"6" Num Arab Sg Nom @>N #3->4
+	"6" Num Arab Sem/Time-clock Sg Nom @>N #3->4
+: 
+"<vahko>"
+	"vahkko" N Sem/Measr_Time Sg Gen @>N #4->5
+: 
+"<guovvamáno>"
+	"guovvamánno" N Sem/Time Sg Gen @>A #5->6
+: 
+"<28.>"
+	"28" A Arab Ord Attr @>N #6->7
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Sg Gen @>P #7->8
+: 
+"<rájes>"
+	"rájes" Po @<ADVL #8->2
+"<.>"
+	"." CLB #9->2
+: 
+"<Jus>"
+	"jus" CS @CVP #1->2
+: 
+"<galga>"
+	"galggat" <aux> V IV Ind Prs Sg2 @FS-ADVL> #2->7
+: 
+"<gujttimusáv>"
+	"gujddit" Ex/V Err/Orth TV Der/mus N Sg Acc @OBJ> #3->4
+: 
+"<buktet>"
+	"buktet" <mv> V TV Inf @FS-IMV #4->2
+"<,>"
+	"," CLB #5->1
+: 
+"<de>"
+	"de" CC @CVP #6->2
+: 
+"<rája>"
+	"rádjat" <mv> V TV Ind Prs Sg2 @FMV #7->0
+: 
+"<diehki>"
+	"diehki" Adv @<ADVL #8->7
+"<:>"
+	":" CLB #9->7
+: 
+"<postmottak@tysfjord.kommune.no>"
+	"postmottak@tysfjord.kommune.no" URL #10->10
+: 
+"<jali>"
+	"jali" CC @CNP #11->8
+"<:>"
+	":" CLB #12->7
+: 
+"<Divtasvuonan>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Ine @<ADVL #13->7
+: 
+"<suohkan>"
+	"suohkan" N Sem/Org Sg Nom @HNOUN #14->13
+: 
+"<Å-værro>"
+	"værro" N Sem/Money Sg Nom @HNOUN #15->14
+		"å" N Sem/Sign ABBR Gram/TAbbr Cmp/OblHyph Cmp #15->14
+: 
+"<kåntåvrra>"
+	"kontåvrrå" N Err/Orth Sem/Buildpart_Plc Err/Orth Sg Nom @HNOUN #16->15
+: 
+"<pb>"
+	"pb" ? @X #17->0
+: 
+"<104 8591>"
+	"104 8591" Num Arab TEL @>N #18->19
+: 
+"<Kjøpsvik>"
+	"Kjøpsvik" N Prop Sem/Plc Sg Nom @>N #19->16
+	"Kjøpsvik" N Prop Sem/Sur Sg Nom @HNOUN #19->16
+: 
+"<Divtasvuona>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Gen @>N #20->21
+: 
+"<suohkan>"
+	"suohkan" N Sem/Org Sg Nom @HNOUN #21->19
+: 
+"<Åbmudakværrokåntåvrra>"
+	"kontåvrrå" N Err/Orth Sem/Buildpart_Plc Err/Orth Sg Nom @HNOUN #22->21
+		"værro" N Sem/Money Cmp/SgNom Cmp #22->21
+			"åbmudahka" N Sem/Money Cmp/SgNom Cmp #22->21
+:  
+"<¶>"
+	"¶" CLB #23->7
+:\n
+
+]]></dependency></body></document>

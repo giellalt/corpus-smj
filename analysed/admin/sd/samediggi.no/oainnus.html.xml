@@ -1,0 +1,989 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Oainnus - Sametinget</title><genre code="admin"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="nob"/><year>2022</year><wordcount>150</wordcount><conversion_status type="standard"/><availability><free/></availability><multilingual/><origFileName>https://sametinget.no/kultuvrramujtto-ja-huonajsuodjalus/kultuvrrabalgga/duorga-kultuvrrabalges/oainnus/</origFileName><parallel_text xml:lang="nob" location="oainnus.html"/><parallel_text xml:lang="sma" location="oainnus.html"/><parallel_text xml:lang="sme" location="oainnus.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Oainnus>"
+	"Oainnus" ? @X #1->0
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg2 @FMV #2->0
+	"liehket" <mv> V IV Ind Prs Sg3 @FMV #2->0
+: 
+"<nuorttasámegiela>"
+	"nuorttasámegiella" N Sem/Lang Sg Gen @>N #3->4
+: 
+"<báhko>"
+	"báhko" N Sem/Cat Sg Nom @<SPRED #4->2
+: 
+"<mij>"
+	"mij" Pron Rel Sg Nom @SUBJ> #5->6
+: 
+"<merkaj>"
+	"merkahit" <mv> V IV Gram/3syll Ind Prs Sg3 @FS-N< #6->2
+	"mærkka" N Sem/Sign Pl Com @<ADVL #6->2
+	"mærkka" N Sem/Sign Pl Gen @>N #6->2
+: 
+"<vuojnos>"
+	"vuojnno" N Sem/Body-abstr_Feat-psych Sg Ela @<ADVL #7->6
+	"vuojnno" N Sem/Body-abstr_Feat-psych Sg Gen PxSg3 @<ADVL #7->6
+"<,>"
+	"," CLB #8->9
+: 
+"<ja>"
+	"ja" CC @CVP #9->6
+: 
+"<dássta>"
+	"dát" Pron Dem Sg Ela @ADVL> #10->12
+: 
+"<besa>"
+	"bessat" <aux> V IV Ind Prs Sg2 @FAUX #11->2
+: 
+"<várddahit>"
+	"várddahit" <mv> V TV Gram/3syll Inf @IMV #12->11
+: 
+"<stuorra>"
+	"stuorak" A Attr @>N #13->14
+: 
+"<oasev>"
+	"oasse" N Sem/Part Sg Acc @<OBJ #14->12
+: 
+"<Duorga>"
+	"Duorga" N Prop Sem/Plc Sg Gen @>N #15->16
+: 
+"<duobddágis>"
+	"duobddák" N Sem/Plc Sg Nom PxSg3 @<SUBJ #16->11
+	"duobddák" N Sem/Plc Sg Acc PxSg3 @APP-N< #16->11
+	"duobddák" N Sem/Plc Sg Ela @<ADVL #16->11
+	"duobdá" N Sem/Plc Sg Nom PxSg3 @<SUBJ #16->11
+	"duobdá" N Sem/Plc Sg Acc PxSg3 @APP-N< #16->11
+	"duobdá" N Sem/Plc Sg Ela @<ADVL #16->11
+"<.>"
+	"." CLB #17->2
+: 
+"<Gábmásaje>"
+	"sadje" N Sem/Plc_Pos Pl Nom @SUBJ> #1->3
+		"gábmá" N Sem/Build_Obj Cmp/SgNom Cmp #1->3
+: 
+"<dánna>"
+	"dánna" Adv @ADVL> #2->3
+	"dát" Pron Dem Sg Ine @ADVL> #2->3
+: 
+"<vuoset>"
+	"vuosedit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #3->0
+: 
+"<bátsidisájt>"
+	"bátsidis" N Sem/Obj Pl Acc @<OBJ #4->3
+: 
+"<goahtegámás>"
+	"gábmá" N Sem/Build_Obj Sg Acc PxSg3 @<OBJ #5->3
+		"goahte" N Sem/Build Cmp/SgNom Cmp #5->3
+	"gábmá" N Sem/Build_Obj Sg Ela @<ADVL #5->3
+		"goahte" N Sem/Build Cmp/SgNom Cmp #5->3
+	"gábmá" N Sem/Build_Obj Sg Gen PxSg3 @>N #5->3
+		"goahte" N Sem/Build Cmp/SgNom Cmp #5->3
+: 
+"<ja>"
+	"ja" CC @CNP #6->5
+: 
+"<fieksegámás>"
+	"gábmá" N Sem/Build_Obj Sg Acc PxSg3 @<OBJ #7->5
+		"fiekse" N Sem/Build Cmp/SgNom Cmp #7->5
+	"gábmá" N Sem/Build_Obj Sg Ela @<ADVL #7->5
+		"fiekse" N Sem/Build Cmp/SgNom Cmp #7->5
+"<.>"
+	"." CLB #8->3
+: 
+"<Alemus>"
+	"allak" Ex/A Der/Superl A Sg Nom @SUBJ> #1->3
+: 
+"<dájs>"
+	"dát" Pron Dem Pl Ela @ADVL> #2->3
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FMV #3->0
+: 
+"<goahtegábmá>"
+	"gábmá" N Sem/Build_Obj Sg Nom @<SPRED #4->3
+		"goahte" N Sem/Build Cmp/SgNom Cmp #4->3
+"<.>"
+	"." CLB #5->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Jáhkedahtte>"
+	"jáhkedahttet" V TV PrsPrc @X #1->2
+	"jáhkedahtte" Adv @ADVL> #1->2
+	"jáhkedahttet" Ex/V TV Der/NomAg N Pl Nom @SUBJ> #1->2
+: 
+"<lijga>"
+	"liehket" <mv> V IV Ind Prt Du3 @FMV #2->0
+: 
+"<Nils>"
+	"Nils" N Prop Sem/Mal Attr @>N #3->4
+: 
+"<Henrik>"
+	"Henrik" N Prop Sem/Mal Attr @>N #4->5
+: 
+"<Andersen>"
+	"Andersen" N Prop Sem/Sur Sg Nom @<SPRED #5->2
+: 
+"<(>"
+	"(" PUNCT LEFT #6->7
+"<1807-1848>"
+	"1848" Num Arab Sem/Year Pl Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/ID "<1807>" #7->2
+	"1848" Num Arab Sem/Year Pl Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Pl Nom "<1807>" #7->2
+	"1848" Num Arab Sem/Year Pl Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Gen "<1807>" #7->2
+	"1848" Num Arab Sem/Year Pl Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Ill Attr "<1807>" #7->2
+	"1848" Num Arab Sem/Year Pl Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Ine Attr "<1807>" #7->2
+	"1848" Num Arab Sem/Year Pl Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Nom "<1807>" #7->2
+	"1848" Num Arab Sem/Year Pl Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sg Nom "<1807>" #7->2
+	"1848" Num Arab Sem/Year Pl Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab TEL "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Gen "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/ID "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Gen "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Pl Nom "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Gen "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Gen "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Gen "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Ill Attr "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Gen "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Ine Attr "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Gen "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Nom "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Gen "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sg Nom "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Gen "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab TEL "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/ID "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Pl Nom "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Gen "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Ill Attr "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Ine Attr "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sem/Year Sg Nom "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab Sg Nom "<1807>" #7->2
+	"1848" Num Arab Sem/Year Sg Nom "<1848>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"1807" Num Arab TEL "<1807>" #7->2
+"<)>"
+	")" PUNCT RIGHT #8->9
+: 
+"<Gullsteinas>"
+	"Gullstein" N Prop Sem/Plc Sg Ela @<ADVL #9->2
+	"Gullstein" N Prop Sem/Sur Sg Ela @<ADVL #9->2
+: 
+"<aktan>"
+	"aktan" Adv @<ADVL #10->2
+: 
+"<suv>"
+	"sån" Pron Pers Sg3 Acc @<OBJ #11->2
+	"sån" Pron Pers Sg3 Gen @>N #11->2
+: 
+"<áhkátjijn>"
+	"áhkásj" N Sem/Hum Gram/Dimin Pl Ine @<ADVL #12->2
+	"áhkásj" N Sem/Hum Gram/Dimin Sg Com @<ADVL #12->2
+: 
+"<Berit>"
+	"Berit" N Prop Sem/Fem Sg Nom @<SUBJ #13->2
+: 
+"<Henriksdatter>"
+	"Henriksdatter" ? @X #14->0
+: 
+"<Pingi>"
+	"Pingi" N Prop Sem/Sur Sg Nom @<SUBJ #15->2
+: 
+"<(>"
+	"(" PUNCT LEFT #16->17
+"<1805-1854>"
+	"1854" Num Arab Sem/Year Pl Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Ill Attr "<1805>" #17->2
+	"1854" Num Arab Sem/Year Pl Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/ID "<1805>" #17->2
+	"1854" Num Arab Sem/Year Pl Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Pl Nom "<1805>" #17->2
+	"1854" Num Arab Sem/Year Pl Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Gen "<1805>" #17->2
+	"1854" Num Arab Sem/Year Pl Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab TEL "<1805>" #17->2
+	"1854" Num Arab Sem/Year Pl Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Ine Attr "<1805>" #17->2
+	"1854" Num Arab Sem/Year Pl Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Nom "<1805>" #17->2
+	"1854" Num Arab Sem/Year Pl Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sg Nom "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Gen "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Ill Attr "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Gen "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/ID "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Gen "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Pl Nom "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Gen "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Gen "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Gen "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab TEL "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Gen "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Ine Attr "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Gen "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Nom "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Gen "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sg Nom "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Ill Attr "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/ID "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Pl Nom "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Gen "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab TEL "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Ine Attr "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sem/Year Sg Nom "<1805>" #17->2
+	"1854" Num Arab Sem/Year Sg Nom "<1854>" @<ADVL #17->2
+		"-" PUNCT MIDDLE "<->" #17->2
+			"1805" Num Arab Sg Nom "<1805>" #17->2
+"<)>"
+	")" PUNCT RIGHT #18->19
+: 
+"<gudi>"
+	"guhti" Pron Rel Pl Nom @SUBJ> #19->21
+: 
+"<dási>"
+	"dát" Pron Dem Sg Ill @ADVL> #20->21
+: 
+"<årrujga>"
+	"årrut" <mv> V IV Ind Prt Du3 @FS-N< #21->15
+"<.>"
+	"." CLB #22->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Nilsa>"
+	"Nils" N Prop Sem/Mal Sg Gen @>N #1->4
+	"Nilssa" N Prop Sem/Mal Sg Gen @>N #1->4
+	"Nilsa" N Prop Sem/Mal Sg Gen @>N #1->4
+: 
+"<ja>"
+	"ja" CC @CNP #2->1
+: 
+"<Berita>"
+	"Berit" N Prop Sem/Fem Sg Gen @>N #3->1
+: 
+"<máná>"
+	"mánná" N Sem/Hum Pl Nom @HNOUN #4->0
+: 
+"<¶>"
+	"¶" CLB #5->4
+:\n
+"<Nilssa>"
+	"Nilssa" N Prop Sem/Mal Sg Nom @SUBJ> #1->4
+: 
+"<ja>"
+	"ja" CC @CNP #2->1
+: 
+"<Berit>"
+	"Berit" N Prop Sem/Fem Sg Nom @SUBJ> #3->1
+: 
+"<oattjojga>"
+	"oadtjot" <mv> V TV Ind Prt Du3 @FMV #4->0
+: 
+"<guhtta>"
+	"guhtta" Num Sg Nom @<SUBJ #5->4
+: 
+"<máná>"
+	"mánná" N Sem/Hum Sg Gen @Num< #6->5
+"<,>"
+	"," CLB #7->6
+: 
+"<dåssju>"
+	"dåssju" Adv @ADVL> #8->4
+	"dåssjåt" <mv> V IV ImprtII Sg2 @FMV #8->4
+: 
+"<John>"
+	"John" N Prop Sem/Mal Attr @>N #9->10
+: 
+"<Mikal>"
+	"Mikal" N Prop Sem/Mal Attr @>N #10->11
+: 
+"<Nilsen>"
+	"Nilse" N Prop Sem/Mal Sg Ine @<ADVL #11->15
+	"Nilsen" N Prop Sem/Sur Sg Nom @SUBJ> #11->15
+: 
+"<(>"
+	"(" PUNCT LEFT #12->13
+"<1847-1914>"
+	"1914" Num Arab Sem/Year Pl Nom "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/ID "<1847>" #13->15
+	"1914" Num Arab Sem/Year Pl Nom "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Pl Nom "<1847>" #13->15
+	"1914" Num Arab Sem/Year Pl Nom "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Gen "<1847>" #13->15
+	"1914" Num Arab Sem/Year Pl Nom "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Ill Attr "<1847>" #13->15
+	"1914" Num Arab Sem/Year Pl Nom "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Ine Attr "<1847>" #13->15
+	"1914" Num Arab Sem/Year Pl Nom "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Nom "<1847>" #13->15
+	"1914" Num Arab Sem/Year Pl Nom "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sg Nom "<1847>" #13->15
+	"1914" Num Arab Sem/Year Pl Nom "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab TEL "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Gen "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/ID "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Gen "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Pl Nom "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Gen "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Gen "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Gen "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Ill Attr "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Gen "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Ine Attr "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Gen "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Nom "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Gen "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sg Nom "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Gen "<1914>" @<ADVL #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab TEL "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Nom "<1914>" @SUBJ> #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/ID "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Nom "<1914>" @SUBJ> #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Pl Nom "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Nom "<1914>" @SUBJ> #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Gen "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Nom "<1914>" @SUBJ> #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Ill Attr "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Nom "<1914>" @SUBJ> #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Ine Attr "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Nom "<1914>" @SUBJ> #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sem/Year Sg Nom "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Nom "<1914>" @SUBJ> #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab Sg Nom "<1847>" #13->15
+	"1914" Num Arab Sem/Year Sg Nom "<1914>" @SUBJ> #13->15
+		"-" PUNCT MIDDLE "<->" #13->15
+			"1847" Num Arab TEL "<1847>" #13->15
+"<)>"
+	")" PUNCT RIGHT #14->15
+: 
+"<bajássjattaj>"
+	"bajássjaddat" <mv> V Err/Cmp IV Ind Prt Sg3 @FMV #15->4
+"<.>"
+	"." CLB #16->4
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<John>"
+	"John" N Prop Sem/Mal Attr @>N #1->2
+: 
+"<Mikal>"
+	"Mikal" N Prop Sem/Mal Sg Nom @SUBJ> #2->3
+: 
+"<lij>"
+	"liehket" <mv> V IV Ind Prt Sg3 @FMV #3->0
+: 
+"<gietjav>"
+	"giehtja" Num Sg Nom @<SUBJ #4->3
+: 
+"<jagák>"
+	"jagák" A Sg Nom @<SPRED #5->3
+: 
+"<gå>"
+	"gå" CS @CVP #6->8
+: 
+"<ieddnes>"
+	"ieddne" N Sem/Hum Sg Nom PxSg3 @SUBJ> #7->8
+: 
+"<jámij>"
+	"jábmet" <mv> V IV Ind Prt Sg3 @FS-<ADVL #8->3
+"<.>"
+	"." CLB #9->3
+: 
+"<Árvvedahtte>"
+	"árvvedahtte" Adv @ADVL> #1->2
+	"árvvedit" Ex/V TV Der/Caus V PrsPrc @X #1->2
+	"árvvedit" Ex/V TV Der/Caus Ex/V Der/NomAg N Sg Nom @SUBJ> #1->2
+: 
+"<jådij>"
+	"jåhtet" <mv> V IV Ind Prt Sg3 @FMV #2->0
+: 
+"<sån>"
+	"sån" Pron Pers Sg3 Nom @<SUBJ #3->2
+: 
+"<Lánttedievváj>"
+	"Lánttedievvá" N Prop Sem/Plc Sg Ill @<ADVL #4->2
+: 
+"<gånnå>"
+	"gånnå" Adv @<ADVL #5->2
+: 
+"<guovtes>"
+	"guokta" Num Sg Ela @<ADVL #6->11
+	"guovtes" N Coll Sg Nom Sem/Hum @SUBJ> #6->11
+: 
+"<suv>"
+	"sån" Pron Pers Sg3 Acc @<OBJ #7->8
+	"sån" Pron Pers Sg3 Gen @>N #7->8
+: 
+"<æddnujs>"
+	"ænoj" N Sem/Hum Pl Ela @<ADVL #8->2
+: 
+"<jali>"
+	"jali" CC @CNP #9->8
+: 
+"<tjietjijs>"
+	"tjiehtje" N Sem/Hum Pl Ela @<ADVL #10->8
+: 
+"<årojga>"
+	"årrot" <mv> V IV Ind Prt Du3 @FS-<ADVL #11->2
+: 
+"<¶>"
+	"¶" CLB #12->2
+:\n
+"<John>"
+	"John" N Prop Sem/Mal Sg Nom @SUBJ> #1->3
+: 
+"<Mikalla>"
+	"Mikalla" ? @X #2->0
+: 
+"<vállduj>"
+	"válldut" <mv> V IV Ind Prt Sg3 @FMV #3->0
+: 
+"<vuostak>"
+	"vuostak" Adv @<ADVL #4->3
+: 
+"<Sigrid>"
+	"Sigrid" N Prop Sem/Fem Attr @>N #5->6
+: 
+"<Birgitte>"
+	"Birgitte" N Prop Sem/Fem Sg Nom @<SUBJ #6->3
+: 
+"<Henriksdatterijn>"
+	"Henriksdatterijn" ? @X #7->0
+: 
+"<(>"
+	"(" PUNCT LEFT #8->9
+"<1854-1879>"
+	"1879" Num Arab Sem/Year Pl Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/ID "<1854>" #9->3
+	"1879" Num Arab Sem/Year Pl Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Pl Nom "<1854>" #9->3
+	"1879" Num Arab Sem/Year Pl Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Gen "<1854>" #9->3
+	"1879" Num Arab Sem/Year Pl Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Ill Attr "<1854>" #9->3
+	"1879" Num Arab Sem/Year Pl Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Ine Attr "<1854>" #9->3
+	"1879" Num Arab Sem/Year Pl Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Nom "<1854>" #9->3
+	"1879" Num Arab Sem/Year Pl Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sg Nom "<1854>" #9->3
+	"1879" Num Arab Sem/Year Pl Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab TEL "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Gen "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/ID "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Gen "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Pl Nom "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Gen "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Gen "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Gen "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Ill Attr "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Gen "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Ine Attr "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Gen "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Nom "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Gen "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sg Nom "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Gen "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab TEL "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/ID "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Pl Nom "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Gen "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Ill Attr "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Ine Attr "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sem/Year Sg Nom "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab Sg Nom "<1854>" #9->3
+	"1879" Num Arab Sem/Year Sg Nom "<1879>" @<ADVL #9->3
+		"-" PUNCT MIDDLE "<->" #9->3
+			"1854" Num Arab TEL "<1854>" #9->3
+"<)>"
+	")" PUNCT RIGHT #10->11
+: 
+"<ja>"
+	"ja" CC @CVP #11->3
+: 
+"<jådijga>"
+	"jåhtet" <mv> V IV Ind Prt Du3 @FMV #12->3
+: 
+"<Sáttojvuobmáj>"
+	"vuobme" N Sem/Plc Sg Ill @<ADVL #13->12
+		"sáttoj" N Sem/Dummytag Cmp/SgNom Cmp #13->12
+: 
+"<(>"
+	"(" PUNCT LEFT #14->15
+"<norm>"
+	"norm" ? @X #15->0
+"<.>"
+	"." CLB #16->3
+: 
+"<Sáttidvuopmi>"
+	"Sáttidvuopmi" ? @X #1->0
+"<)>"
+	")" PUNCT RIGHT #2->1
+"<.>"
+	"." CLB #3->3
+: 
+"<Sån>"
+	"sån" Pron Pers Sg3 Nom @SUBJ> #1->2
+: 
+"<vállduj>"
+	"válldut" <mv> V IV Ind Prt Sg3 @FMV #2->0
+: 
+"<maŋŋela>"
+	"maŋŋel" N Sem/Dummytag Sg Gen @>N #3->4
+	"maŋŋela" Adv @<ADVL #3->4
+: 
+"<Karen>"
+	"Karen" N Prop Sem/Fem Attr @>N #4->5
+: 
+"<Anna>"
+	"Anna" N Prop Sem/Fem Attr @>N #5->6
+: 
+"<Johnsdatterijn>"
+	"Johnsdatter" N Prop Sem/Sur Sg Com @<ADVL #6->2
+: 
+"<(>"
+	"(" PUNCT LEFT #7->8
+"<1857>"
+	"1857" Num Arab Sem/Year Pl Nom @<ADVL #8->2
+	"1857" Num Arab Sem/Year Sg Gen @<ADVL #8->2
+	"1857" Num Arab Sem/Year Sg Nom @<ADVL #8->2
+"<)>"
+	")" PUNCT RIGHT #9->8
+"<.>"
+	"." CLB #10->2
+: 
+"<Gállasjguojmitja>"
+	"gállasjguojmitja" N Sem/Rel Pl Nom @SUBJ> #1->2
+: 
+"<jådijga>"
+	"jåhtet" <mv> V IV Ind Prt Du3 @FMV #2->0
+: 
+"<Vielggisvárráj>"
+	"várre" N Sem/Plc-elevate Sg Ill @<ADVL #3->2
+		"vielggat" A Cmp/Attr Cmp #3->2
+: 
+"<(>"
+	"(" PUNCT LEFT #4->5
+"<norm>"
+	"norm" ? @X #5->0
+"<.>"
+	"." CLB #6->2
+: 
+"<Vilgesvárri>"
+	"Vilgesvárri" ? @X #1->0
+"<)>"
+	")" PUNCT RIGHT #2->1
+"<,>"
+	"," CLB #3->4
+: 
+"<ja>"
+	"ja" CC @CVP #4->5
+: 
+"<sjattajga>"
+	"sjaddat" <mv> V IV Ind Prt Du3 @FMV #5->0
+: 
+"<vuostasj>"
+	"vuostasj" A Ord Attr @>N #6->7
+: 
+"<ednamlájggijiddjen>"
+	"lájggijiddje" N Sem/Hum Gram/NomAg Ess @<SPRED #7->5
+		"ednam" N Sem/Plc Cmp/SgNom Cmp #7->5
+	"lájggijiddje" N Sem/Hum Gram/NomAg Sg Ine @<ADVL #7->5
+		"ednam" N Sem/Plc Cmp/SgNom Cmp #7->5
+: 
+"<danna>"
+	"dat" Pron Dem Sg Ine @<ADVL #8->5
+"<.>"
+	"." CLB #9->5
+: 
+"<1900-lågå>"
+	"låhko" N Err/Orth Sem/Amount Pl Nom @SUBJ> #1->4
+		"1900" Num Arab Cmp/Hyph Cmp #1->4
+	"låhko" N Err/Orth Sem/Amount Sg Gen @>N #1->4
+		"1900" Num Arab Cmp/Hyph Cmp #1->4
+	"låhko" N Err/Orth Sem/Amount Pl Nom @SUBJ> #1->4
+		"1900" Num Arab Cmp/OblHyph Cmp #1->4
+	"låhko" N Err/Orth Sem/Amount Sg Gen @>N #1->4
+		"1900" Num Arab Cmp/OblHyph Cmp #1->4
+	"låhko" N Err/Orth Sem/Amount Pl Nom @SUBJ> #1->4
+		"1900" Num Arab Sem/ID Cmp/Cit Cmp/Hyph Cmp #1->4
+	"låhko" N Err/Orth Sem/Amount Sg Gen @>N #1->4
+		"1900" Num Arab Sem/ID Cmp/Cit Cmp/Hyph Cmp #1->4
+: 
+"<álgon>"
+	"álggo" N Sem/Time Sg Ine @ADVL> #2->4
+: 
+"<famillja>"
+	"famillja" N Sem/Group_Hum Sg Nom @SUBJ> #3->4
+: 
+"<jådij>"
+	"jåhtet" <mv> V IV Ind Prt Sg3 @FMV #4->0
+: 
+"<vas>"
+	"vas" Adv @<ADVL #5->4
+: 
+"<Vassbakkenij>"
+	"Vassbakkenij" ? @X #6->0
+: 
+"<Sáttojvuomen>"
+	"vuobme" N Sem/Plc Sg Ine @<ADVL #7->4
+		"sáttoj" N Sem/Dummytag Cmp/SgNom Cmp #7->4
+"<.>"
+	"." CLB #8->4
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Dimbarskåvllå>"
+	"skåvllå" N Sem/Edu_Org Sg Nom @HNOUN #1->0
+		"dimbar" N Sem/Mat Cmp/SgNom Cmp #1->0
+: 
+"<Oainnusin>"
+	"Oainnusin" ? @X #2->0
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Henrik>"
+	"Henrik" N Prop Sem/Mal Attr @>N #1->2
+: 
+"<Henriksenan>"
+	"Henriksen" N Prop Sem/Sur Sg Ine Err/Orth @ADVL> #2->13
+: 
+"<(>"
+	"(" PUNCT LEFT #3->4
+"<1832-1902>"
+	"1902" Num Arab Sem/Year Pl Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/ID "<1832>" #4->13
+	"1902" Num Arab Sem/Year Pl Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/Year Pl Nom "<1832>" #4->13
+	"1902" Num Arab Sem/Year Pl Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/Year Sg Gen "<1832>" #4->13
+	"1902" Num Arab Sem/Year Pl Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/Year Sg Ill Attr "<1832>" #4->13
+	"1902" Num Arab Sem/Year Pl Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/Year Sg Ine Attr "<1832>" #4->13
+	"1902" Num Arab Sem/Year Pl Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/Year Sg Nom "<1832>" #4->13
+	"1902" Num Arab Sem/Year Pl Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sg Nom "<1832>" #4->13
+	"1902" Num Arab Sem/Year Pl Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab TEL "<1832>" #4->13
+	"1902" Num Arab Sem/Year Sg Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/ID "<1832>" #4->13
+	"1902" Num Arab Sem/Year Sg Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/Year Pl Nom "<1832>" #4->13
+	"1902" Num Arab Sem/Year Sg Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/Year Sg Gen "<1832>" #4->13
+	"1902" Num Arab Sem/Year Sg Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/Year Sg Ill Attr "<1832>" #4->13
+	"1902" Num Arab Sem/Year Sg Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/Year Sg Ine Attr "<1832>" #4->13
+	"1902" Num Arab Sem/Year Sg Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sem/Year Sg Nom "<1832>" #4->13
+	"1902" Num Arab Sem/Year Sg Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab Sg Nom "<1832>" #4->13
+	"1902" Num Arab Sem/Year Sg Nom "<1902>" @SUBJ> #4->13
+		"-" PUNCT MIDDLE "<->" #4->13
+			"1832" Num Arab TEL "<1832>" #4->13
+"<)>"
+	")" PUNCT RIGHT #5->6
+: 
+"<ja>"
+	"ja" CC @CNP #6->4
+: 
+"<bárnenis>"
+	"bárnne" N Sem/Hum Sg Ine PxSg3 @ADVL> #7->13
+: 
+"<Olaus>"
+	"Olaus" N Prop Sem/Mal Attr @>N #8->9
+: 
+"<Henriksenan>"
+	"Henriksen" N Prop Sem/Sur Sg Ine Err/Orth @ADVL> #9->13
+: 
+"<(>"
+	"(" PUNCT LEFT #10->11
+"<1868-1956>"
+	"1956" Num Arab Sem/Year Pl Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/ID "<1868>" #11->13
+	"1956" Num Arab Sem/Year Pl Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/Year Pl Nom "<1868>" #11->13
+	"1956" Num Arab Sem/Year Pl Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/Year Sg Gen "<1868>" #11->13
+	"1956" Num Arab Sem/Year Pl Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/Year Sg Ill Attr "<1868>" #11->13
+	"1956" Num Arab Sem/Year Pl Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/Year Sg Ine Attr "<1868>" #11->13
+	"1956" Num Arab Sem/Year Pl Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/Year Sg Nom "<1868>" #11->13
+	"1956" Num Arab Sem/Year Pl Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sg Nom "<1868>" #11->13
+	"1956" Num Arab Sem/Year Pl Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab TEL "<1868>" #11->13
+	"1956" Num Arab Sem/Year Sg Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/ID "<1868>" #11->13
+	"1956" Num Arab Sem/Year Sg Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/Year Pl Nom "<1868>" #11->13
+	"1956" Num Arab Sem/Year Sg Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/Year Sg Gen "<1868>" #11->13
+	"1956" Num Arab Sem/Year Sg Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/Year Sg Ill Attr "<1868>" #11->13
+	"1956" Num Arab Sem/Year Sg Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/Year Sg Ine Attr "<1868>" #11->13
+	"1956" Num Arab Sem/Year Sg Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sem/Year Sg Nom "<1868>" #11->13
+	"1956" Num Arab Sem/Year Sg Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab Sg Nom "<1868>" #11->13
+	"1956" Num Arab Sem/Year Sg Nom "<1956>" @SUBJ> #11->13
+		"-" PUNCT MIDDLE "<->" #11->13
+			"1868" Num Arab TEL "<1868>" #11->13
+"<)>"
+	")" PUNCT RIGHT #12->13
+: 
+"<lij>"
+	"liehket" <mv> V IV Ind Prt Sg3 @FMV #13->0
+: 
+"<dimbarskåvllå>"
+	"skåvllå" N Sem/Edu_Org Sg Nom <ext> @<SUBJ #14->13
+		"dimbar" N Sem/Mat Cmp/SgNom Cmp #14->13
+: 
+"<Oainnusin>"
+	"Oainnusin" ? @X #15->0
+"<.>"
+	"." CLB #16->13
+: 
+"<Såj>"
+	"sån" Pron Pers Du3 Nom @SUBJ> #1->2
+: 
+"<skåvllijga>"
+	"skåvllit" <mv> V TV Ind Prt Du3 @FMV #2->0
+: 
+"<ietjasa>"
+	"iesj" Pron Refl Sg Acc PxPl3 @<OBJ #3->2
+: 
+"<oahppijt>"
+	"oahppe" N Sem/Hum Gram/NomAg Pl Acc @<OBJ #4->2
+: 
+"<dimbarjallama>"
+	"jallat" Ex/V TV Der/NomAct N Sg Gen @>P #5->6
+		"dimbar" N Sem/Mat Cmp/SgNom Cmp #5->6
+: 
+"<rájes>"
+	"rájes" Po @<ADVL #6->2
+"<,>"
+	"," CLB #7->8
+: 
+"<gåktu>"
+	"gåktu" Adv @ADVL> #8->10
+: 
+"<tjåskåjt>"
+	"tjåsskå" N Sem/Mat Pl Acc @<OBJ #9->9
+: 
+"<hábbmidit>"
+	"hábbmit" Ex/V TV Der/d <mv> V Gram/3syll Imprt Pl2 Sh @FS-<ADVL #10->2
+"<,>"
+	"," CLB #11->10
+: 
+"<gitta>"
+	"gitta" Adv @>N #12->13
+	"gitta" N Sem/Dummytag Sg Nom @>N #12->13
+: 
+"<dimbardibmáj>"
+	"dimbardit" Ex/V TV Gram/3syll Der/NomAct N Sg Ill @<ADVL #13->10
+: 
+"<ja>"
+	"ja" CC @CNP #14->13
+: 
+"<goahtetsieggimij>"
+	"goahtetsieggim" N Sem/Dummytag Gram/NomAct Pl Com @<ADVL #15->13
+	"goahtetsieggim" N Sem/Dummytag Gram/NomAct Sg Ill @<ADVL #15->13
+"<.>"
+	"." CLB #16->2
+: 
+"<Dåjmadahka>"
+	"dåjmadahka" N Sem/Org_Plc Sg Nom @SUBJ> #1->2
+: 
+"<stuoroj>"
+	"stuorrot" <mv> V IV Ind Prt Sg3 @FMV #2->0
+: 
+"<dasik>"
+	"dasik" CS @CVP #3->7
+: 
+"<divna>"
+	"divna" Pron Indef Attr @>N #4->5
+: 
+"<biehtsevuovdde>"
+	"biehtsevuovdde" N Sem/Plc Sg Nom @SUBJ> #5->7
+: 
+"<Duorgan>"
+	"Duorga" N Prop Sem/Plc Sg Ine @ADVL> #6->7
+: 
+"<tjuoladuváj>"
+	"tjuoladit" Ex/V Ex/TV Der/PassL <mv> V IV Ind Prt Sg3 @FS-<ADVL #7->2
+	"tjuollat" Ex/V Ex/TV Der/PassL <mv> V IV Ind Prt Sg3 @FS-<ADVL #7->2
+: 
+"<materiállan>"
+	"materiálla" N Sem/Mat Ess @<SPRED #8->7
+	"materiælla" A Err/Orth Ess @<SPRED #8->7
+"<.>"
+	"." CLB #9->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

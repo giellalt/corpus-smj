@@ -1,0 +1,211 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>53</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/same-basadiskafea.5637440-99245.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Tysfjord>"
+	"Tysfjord" N Prop Sem/Plc Sg Nom @HNOUN #1->0
+: 
+"<kommune>"
+	"kommune" ? @X #2->0
+: 
+"<:>"
+	":" CLB #3->1
+: 
+"<Sáme>"
+	"sáme" A Attr @>N #4->5
+: 
+"<basádiskafea>"
+	"kafiedja" N Sem/Plc Err/Orth Pl Nom @HNOUN #5->1
+		"basádis" N Sem/Time Cmp/SgNom Cmp #5->1
+	"kafiedja" N Sem/Plc Err/Orth Sg Nom @HNOUN #5->1
+		"basádis" N Sem/Time Cmp/SgNom Cmp #5->1
+: 
+"<¶>"
+	"¶" CLB #6->1
+:\n
+"<Sáme>"
+	"sáme" A Attr @>N #1->2
+: 
+"<basádiskafea>"
+	"kafiedja" N Sem/Plc Err/Orth Pl Nom @HNOUN #2->0
+		"basádis" N Sem/Time Cmp/SgNom Cmp #2->0
+	"kafiedja" N Sem/Plc Err/Orth Sg Nom @HNOUN #2->0
+		"basádis" N Sem/Time Cmp/SgNom Cmp #2->0
+: 
+"<¶>"
+	"¶" CLB #3->2
+:\n
+"<Sáme>"
+	"sáme" A Attr @>N #1->2
+: 
+"<basádiskafea>"
+	"kafiedja" N Sem/Plc Err/Orth Pl Nom @SUBJ> #2->10
+		"basádis" N Sem/Time Cmp/SgNom Cmp #2->10
+	"kafiedja" N Sem/Plc Err/Orth Sg Nom @SUBJ> #2->10
+		"basádis" N Sem/Time Cmp/SgNom Cmp #2->10
+: 
+"<gasskavahko>"
+	"gasskavahkko" N Sem/Time Pl Nom @SUBJ> #3->10
+: 
+"<javllamáno>"
+	"javllamánno" N Sem/Time Pl Nom @SUBJ> #4->10
+: 
+"<10.>"
+	"10" A Arab Ord Attr @>N #5->6
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Pl Nom @SUBJ> #6->10
+: 
+"<kl.>"
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Gen @ADVL> #7->10
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Nom @SUBJ> #7->10
+: 
+"<17:30>"
+	"17:30" Num Arab Sem/Time-clock Sg Nom @SUBJ> #8->10
+: 
+"<- 21:30>"
+	"- 21:30" Num Arab Sem/ID @X #9->0
+: 
+"<Árranin>"
+	"árranit" <mv> V IV Gram/3syll Ind Prt Pl3 @FMV #10->0
+"<.>"
+	"." CLB #11->10
+: 
+"<Javllagárvedibme>"
+	"gárvedibme" N Sem/Process Gram/NomAct Sg Nom @HNOUN #1->0
+		"javlla" N Sem/Time Cmp/SgNom Cmp #1->0
+: 
+"<unnebujda>"
+	"unne" Ex/A Der/Comp A Pl Ill @<ADVL #2->1
+: 
+"<ja>"
+	"ja" CC @CNP #3->2
+: 
+"<ållessjattugijda>"
+	"ållessjattuk" A Pl Ill @<ADVL #4->2
+	"ållessjattuk" N Sem/Hum Pl Ill @<ADVL #4->2
+"<.>"
+	"." CLB #5->1
+: 
+"<Gudi>"
+	"guhti" Pron Rel Pl Nom @SUBJ> #1->2
+: 
+"<sihti>"
+	"sihtat" <mv> V TV Ind Prs Pl3 @FS-N< #2->0
+"<,>"
+	"," CLB #3->2
+: 
+"<ietjasa>"
+	"iesj" Pron Refl Sg Acc PxPl3 @OBJ> #4->6
+: 
+"<duojev>"
+	"duodje" N Sem/Domain Sg Acc @<OBJ #5->2
+: 
+"<bukti>"
+	"buktet" <mv> V TV Ind Prs Pl3 @FMV #6->0
+"<.>"
+	"." CLB #7->2
+: 
+"<Dålusj>"
+	"dålusj" A Attr @>N #1->2
+: 
+"<subttsasa>"
+	"subtsas" N Sem/Prod-ling Pl Nom @HNOUN #2->3
+	"subtsas" N Sem/Prod-ling Sg Gen @>N #2->3
+: 
+"<javlladábij>"
+	"dáhpe" N Sem/Rule Pl Gen @>P #3->4
+		"javlla" N Sem/Time Cmp/SgNom Cmp #3->4
+: 
+"<birra>"
+	"birra" Po @ADVL> #4->6
+"<,>"
+	"," CLB #5->4
+: 
+"<javllalávllaga>"
+	"lávla" N Sem/Prod-audio_Txt Pl Nom @HNOUN #6->0
+		"javlla" N Sem/Time Cmp/SgNom Cmp #6->0
+"<.>"
+	"." CLB #7->6
+: 
+"<Javllaráktsa>"
+	"ráktsa" N Sem/Dummytag Sg Nom @HNOUN #1->0
+		"javlla" N Sem/Time Cmp/SgNom Cmp #1->0
+: 
+"<mandelijn>"
+	"mandelijn" ? @X #2->0
+"<.>"
+	"." CLB #3->1
+: 
+"<Káffa>"
+	"káffa" N Sem/Drink_Plant Err/Orth Pl Nom @HNOUN #1->0
+: 
+"<ja>"
+	"ja" CC @CNP #2->1
+: 
+"<gáhko>"
+	"gáhkko" N Sem/Food Pl Nom @HNOUN #3->1
+: 
+"<oasen>"
+	"oasse" N Sem/Part Sg Ine @<ADVL #4->3
+"<.>"
+	"." CLB #5->1
+: 
+"<Gájka>"
+	"gájkka" Pron Indef Pl Nom @SUBJ> #1->2
+: 
+"<li>"
+	"liehket" <mv> V IV Ind Prs Pl3 @FMV #2->0
+: 
+"<buorisboathem>"
+	"buorisboahtem" N Err/Orth Sem/Dummytag Gram/NomAct Sg Nom @<SPRED #3->2
+: 
+"<sámegielav>"
+	"sámegiella" N Sem/Lang Sg Acc @OBJ> #4->5
+: 
+"<ságastittjat>"
+	"ságastit" <mv> V TV Gram/3syll Sup @IMV #5->2
+: 
+"<ja>"
+	"ja" CC @CNP #6->5
+: 
+"<gulladalittjat>"
+	"gulladalittjat" ? @X #7->0
+"<!>"
+	"!" CLB #8->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Ásadiddje>"
+	"ásadiddje" N Sem/Hum Gram/NomAg Pl Nom @HNOUN #1->3
+	"ásadiddje" N Sem/Hum Gram/NomAg Sg Nom @HNOUN #1->3
+	"ásadit" V TV Gram/3syll PrsPrc @X #1->3
+"<:>"
+	":" CLB #2->3
+: 
+"<Árran>"
+	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #3->0
+"<,>"
+	"," CLB #4->3
+: 
+"<Divatsvuona>"
+	"Divatsvuona" ? @X #5->0
+: 
+"<suohkan>"
+	"suohkan" N Sem/Org Sg Nom @<SUBJ #6->3
+: 
+"<ja>"
+	"ja" CC @CNP #7->6
+: 
+"<Divtasvuona>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Gen @<ADVL #8->3
+: 
+"<demænnsasiebrre>"
+	"demænnsasiebrre" ? @X #9->0
+"<.>"
+	"." CLB #10->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

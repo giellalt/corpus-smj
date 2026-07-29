@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>42</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/nuorttaguovloj-industrija-perspektijva.4497712-70805.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Nuorttaguovloj>"
+	"nuorttaguovllo" N Sem/Plc Pl Gen @>N #1->2
+: 
+"<industrija>"
+	"industrijja" N Sem/Org Err/Orth Sg Gen @>N #2->3
+: 
+"<perspektijva>"
+	"perspektijvva" N Sem/Semcon Pl Nom @SUBJ> #3->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #4->5
+: 
+"<Árran>"
+	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #5->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #6->7
+: 
+"<julevsáme>"
+	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #7->8
+: 
+"<guovdásj>"
+	"guovdásj" N Sem/Plc Sg Nom @X #8->0
+"</>"
+	"/" PUNCT MIDDLE #9->10
+"<lulesamisk>"
+	"lulesamisk" ? @X #10->0
+: 
+"<senter>"
+	"senter" ? @X #11->0
+: 
+"<¶>"
+	"¶" CLB #12->3
+:\n
+"<Nuorttaguovloj>"
+	"nuorttaguovllo" N Sem/Plc Pl Com @ADVL> #1->2
+	"nuorttaguovllo" N Sem/Plc Pl Gen @>N #1->2
+: 
+"<industrija>"
+	"industrijja" N Sem/Org Err/Orth Pl Nom @HNOUN #2->0
+	"industrijja" N Sem/Org Err/Orth Sg Nom @HNOUN #2->0
+: 
+"<perspektijva>"
+	"perspektijvva" N Sem/Semcon Pl Nom @HNOUN #3->2
+: 
+"<¶>"
+	"¶" CLB #4->2
+:\n
+"<Stivrrajådediddje>"
+	"stivrrajådediddje" N Sem/Hum Gram/NomAg Sg Nom @>N #1->2
+	"stivrrajådediddje" N Sem/Hum Gram/NomAg Pl Nom @SUBJ> #1->2
+	"stivrrajådediddje" N Sem/Hum Gram/NomAg Sg Gen @>N #1->2
+: 
+"<Johan>"
+	"Johan" N Prop Sem/Mal Attr @>N #2->3
+: 
+"<Petter>"
+	"Petter" N Prop Sem/Mal Attr @>N #3->4
+: 
+"<Barlindhaug>"
+	"Barlindhaug" N Prop Sem/Sur Sg Nom @SUBJ> #4->9
+"<,>"
+	"," CLB #5->4
+: 
+"<Barlindhaug>"
+	"Barlindhaug" N Prop Sem/Sur Sg Nom @SUBJ> #6->4
+: 
+"<ASan>"
+	"AS" N Prop Sem/Org ACR Err/Orth Sg Ine @N< #7->6
+"<,>"
+	"," CLB #8->7
+: 
+"<hålaj>"
+	"hållat" <mv> V TV Ind Prt Sg3 @FMV #9->0
+: 
+"<Nuorttarijkaj>"
+	"Nuorttarijkka" N Prop Sem/Plc Pl Gen @>N #10->11
+: 
+"<ráde>"
+	"ráde" N Sem/Org_Prod-cogn Pl Nom @<SUBJ #11->9
+	"ráde" N Sem/Org_Prod-cogn Sg Nom @<SUBJ #11->9
+: 
+"<presidijaj>"
+	"presidijaj" ? @X #12->0
+: 
+"<25.06.>"
+	"25.06." Num Arab Sem/Date Sg Nom @<ADVL #13->9
+: 
+"<2007>"
+	"2007" Num Arab Sem/Year Sg Gen @<ADVL #14->9
+: 
+"<Råmsan>"
+	"Råmsan" ? @X #15->0
+"<.>"
+	"." CLB #16->9
+: 
+"<Barlindhauga>"
+	"Barlindhaug" N Prop Sem/Sur Sg Gen @>N #1->2
+: 
+"<låbijn>"
+	"loahpe" N Sem/Time Pl Ine @ADVL> #2->3
+	"loahpe" N Sem/Time Sg Com @ADVL> #2->3
+: 
+"<almmudip>"
+	"almmudit" <mv> V IV Gram/3syll Imprt Pl1 @FMV #3->0
+	"almmudit" <mv> V IV Gram/3syll Ind Prs Pl1 @FMV #3->0
+: 
+"<lågådallamav>"
+	"lågådallam" N Sem/Dummytag Gram/NomAct Sg Acc @<OBJ #4->3
+: 
+"<">"
+	""" PUNCT #5->6
+"<Nuorttaguovlo>"
+	"nuorttaguovllo" N Sem/Plc Pl Nom @<SUBJ #6->7
+	"nuorttaguovllo" N Sem/Plc Sg Gen @>N #6->7
+: 
+"<industrija>"
+	"industrijja" N Sem/Org Err/Orth Pl Nom @<SUBJ #7->8
+	"industrijja" N Sem/Org Err/Orth Sg Gen @>N #7->8
+	"industrijja" N Sem/Org Err/Orth Sg Nom @<SUBJ #7->8
+: 
+"<perspektijvaj>"
+	"perspektijvva" N Sem/Semcon Pl Gen @>P #8->9
+: 
+"<birra>"
+	"birra" Po @<ADVL #9->3
+"<">"
+	""" PUNCT #10->9
+"<.>"
+	"." CLB #11->3
+: 
+"<majt>"
+	"mij" Pron Rel Pl Acc @OBJ> #1->5
+: 
+"<iennglis>"
+	"ieŋŋils" N Err/Orth Sem/Lang Sg Nom @SUBJ> #2->5
+: 
+"<giellaj>"
+	"giella" N Sem/Lang_Tool-catch Sg Ill @ADVL> #3->5
+: 
+"<dánna>"
+	"dánna" Adv @ADVL> #4->5
+	"dát" Pron Dem Sg Ine @ADVL> #4->5
+: 
+"<gávna>"
+	"gávnnat" <mv> V TV Ind Prs Sg2 @FS-N< #5->0
+"<.>"
+	"." CLB #6->5
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>44</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/jage-2013-budsjaehtta.5133570-99245.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Tysfjord>"
+	"Tysfjord" N Prop Sem/Plc Sg Nom @HNOUN #1->0
+: 
+"<kommune>"
+	"kommune" ? @X #2->0
+: 
+"<:>"
+	":" CLB #3->1
+: 
+"<Jage>"
+	"jahke" N Sem/Time Pl Nom @HNOUN #4->1
+: 
+"<2013>"
+	"2013" Num Arab Sem/Year Pl Nom @N< #5->4
+	"2013" Num Arab Sem/Year Sg Nom @N< #5->4
+: 
+"<budsjæhtta>"
+	"budsjæhtta" N Sem/Money Sg Nom @HNOUN #6->4
+: 
+"<¶>"
+	"¶" CLB #7->1
+:\n
+"<Jage>"
+	"jahke" N Sem/Time Pl Nom @HNOUN #1->0
+: 
+"<2013>"
+	"2013" Num Arab Sem/Year Pl Nom @N< #2->1
+	"2013" Num Arab Sem/Year Sg Nom @N< #2->1
+: 
+"<budsjæhtta>"
+	"budsjæhtta" N Sem/Money Sg Nom @HNOUN #3->1
+: 
+"<¶>"
+	"¶" CLB #4->1
+:\n
+"<Åvddånammadusá>"
+	"åvddånammadus" N Sem/Org Sg Gen @>N #1->2
+: 
+"<oajvvadus>"
+	"oajvvadus" N Sem/Prod-ling Sg Nom @SUBJ> #2->7
+: 
+"<jage>"
+	"jahke" N Sem/Time Pl Nom @SUBJ> #3->7
+	"jahke" N Sem/Time Sg Gen @ADVL> #3->7
+: 
+"<2013>"
+	"2013" Num Arab Sem/Year Sg Gen @X #4->0
+: 
+"<budsjæhttaj>"
+	"budsjæhtta" N Sem/Money Sg Ill @ADVL> #5->7
+"<,>"
+	"," CLB #6->5
+: 
+"<biejaduvvá>"
+	"biejaduvvat" <mv> V IV Ind Prs Sg3 @FMV #7->0
+: 
+"<almulasj>"
+	"almulasj" A Attr @>N #8->9
+: 
+"<gehtjadibmáj>"
+	"gehtjadit" Ex/V TV Gram/3syll Der/NomAct N Sg Ill @<ADVL #9->7
+	"gæhttjat" Ex/V TV Der/d Ex/V Gram/3syll Der/NomAct N Sg Ill @<ADVL #9->7
+	"gæhttjat" Ex/V TV Der/u/a/åd Ex/V Gram/3syll Der/NomAct N Sg Ill @<ADVL #9->7
+: 
+"<gitta>"
+	"gitta" Adv @>N #10->11
+	"gitta" N Sem/Dummytag Sg Nom @>N #10->11
+: 
+"<suohkanstivra>"
+	"suohkanstivrra" N Sem/Org Pl Nom @<SUBJ #11->12
+	"suohkanstivrra" N Sem/Org Sg Gen @>N #11->12
+: 
+"<giehtadallamij>"
+	"giehtadallam" N Sem/Act Gram/NomAct Pl Gen @>N #12->13
+: 
+"<javllamáno>"
+	"javllamánno" N Sem/Time Pl Nom @<ADVL #13->7
+	"javllamánno" N Sem/Time Sg Gen @>A #13->7
+: 
+"<18.>"
+	"18" A Arab Ord Attr @>N #14->15
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Pl Nom @<ADVL #15->7
+	"biejvve" N Sem/Plc_Time Sg Gen @>N #15->7
+: 
+"<jagen>"
+	"jahke" N Sem/Time Sg Ine @<ADVL #16->7
+: 
+"<2012>"
+	"2012" Num Arab Sem/Year Pl Nom @N< #17->7
+	"2012" Num Arab Sem/Year Sg Gen @<ADVL #17->7
+	"2012" Num Arab Sem/Year Sg Nom @N< #17->7
+"<.>"
+	"." CLB #18->7
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Budsjæhttaoajvvadus>"
+	"oajvvadus" N Sem/Prod-ling Sg Nom @SUBJ> #1->2
+		"budsjæhtta" N Sem/Money Cmp/SgNom Cmp #1->2
+: 
+"<gávnnu>"
+	"gávnnut" <mv> V IV Ind Prs Sg3 @FMV #2->0
+: 
+"<dájn>"
+	"dát" Pron Dem Pl Ine Attr @>N #3->4
+: 
+"<bájkijn>"
+	"bájkke" N Sem/Plc Pl Ine @<ADVL #4->2
+	"bájkke" N Sem/Plc Sg Com @<ADVL #4->2
+"<:>"
+	":" CLB #5->2
+: 
+"<¶>"
+	"¶" CLB #6->2
+:\n
+"<->"
+	"-" PUNCT MIDDLE #1->2
+: 
+"<Divtasvouna>"
+	"Divtasvouna" ? @X #2->0
+: 
+"<rádevieson>"
+	"viesso" N Sem/Plc Sg Ine @HNOUN #3->0
+		"ráde" N Sem/Org_Prod-cogn Cmp/SgGen Cmp #3->0
+	"viesso" N Sem/Plc Sg Ine @HNOUN #3->0
+		"ráde" N Sem/Org_Prod-cogn Cmp/SgNom Cmp #3->0
+: 
+"<¶>"
+	"¶" CLB #4->3
+:\n
+"<->"
+	"-" PUNCT MIDDLE #1->2
+: 
+"<Drag>"
+	"Drag" N Prop Sem/Plc Sg Nom @HNOUN #2->0
+	"Drag" N Prop Sem/Sur Sg Nom @HNOUN #2->0
+: 
+"<snarkjøpan>"
+	"snarkjøpan" ? @X #3->0
+: 
+"<¶>"
+	"¶" CLB #4->2
+:\n
+"<->"
+	"-" PUNCT MIDDLE #1->2
+: 
+"<Storjord>"
+	"Storjord" N Prop Sem/Plc Sg Nom @HNOUN #2->0
+	"Storjord" N Prop Sem/Sur Sg Nom @HNOUN #2->0
+: 
+"<Turistsenter>"
+	"Turistsenter" ? @X #3->0
+"<,>"
+	"," CLB #4->3
+: 
+"<oassásin>"
+	"oases" N Sem/Plc Sg Ine @X #5->0
+: 
+"<¶>"
+	"¶" CLB #6->2
+:\n
+"<suohkanoajvve>"
+	"suohkanoajvve" N Sem/Hum Sg Nom @HNOUN #1->0
+:  
+"<¶>"
+	"¶" CLB #2->1
+:\n
+
+]]></dependency></body></document>

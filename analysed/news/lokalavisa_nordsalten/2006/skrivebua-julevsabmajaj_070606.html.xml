@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Skrivebua julevsábmáj aj</title><genre code="news"/><author><person firstname="Sander" lastname="Andersen" sex="m" born="" nationality="NO"/></author><year>2006</year><publChannel><publication><publisher>Lokalavisa Nordsalten</publisher></publication></publChannel><wordcount>60</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Inga Mikkelsen" email="inga.l.mikkelsen@uit.no"/><multilingual><language xml:lang="nob"/></multilingual><origFileName>http://www.nord-salten.no/no/nyheter/samisk/skrivebua-julevs-bm-j-aj.4140</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 64438 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Skrivebua>"
+	"Skrivebua" ? @X #1->0
+: 
+"<julevsábmáj>"
+	"julevsábme" N Sem/Hum_Lang Sg Ill @<ADVL #2->2
+: 
+"<aj>"
+	"aj" Pcle @PCLE #3->2
+: 
+"<¶>"
+	"¶" CLB #4->4
+:\n
+"<http://lul.skrivebua.no>"
+	"http://lul.skrivebua.no" URL #1->1
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg2 @FMV #2->0
+	"liehket" <mv> V IV Ind Prs Sg3 @FMV #2->0
+: 
+"<næhttabájke>"
+	"næhttabájkke" N Sem/Dummytag Sg Gen @>N #3->4
+: 
+"<adræssa>"
+	"adræssa" N Sem/Plc-abstr Sg Nom <ext> @<SUBJ #4->2
+: 
+"<jus>"
+	"jus" CS @CVP #5->6
+: 
+"<sidá>"
+	"sihtat" <aux> V TV Ind Prs Sg2 @FS-<ADVL #6->2
+: 
+"<julevsámegiellaj>"
+	"julevsámegiella" N Sem/Lang Sg Ill @ADVL> #7->8
+: 
+"<tjállet>"
+	"tjállet" <mv> V TV Inf @FS-IMV #8->6
+: 
+"<Nordlánda>"
+	"Nordlánnda" N Prop Sem/Plc Sg Gen @>N #9->10
+: 
+"<fylkkagirjjevuorká>"
+	"fylkkagirjjevuorkká" N Sem/Plc Sg Gen @>N #10->11
+: 
+"<fálaldagán>"
+	"fálaldahka" N Sem/Prod-cogn Sg Ine @<ADVL #11->8
+: 
+"<nuorajda>"
+	"nuorra" N Sem/Hum Pl Ill @<ADVL #12->8
+"<.>"
+	"." CLB #13->2
+: 
+"<Næhttabielle>"
+	"næhttabielle" N Sem/Dummytag Sg Nom @SUBJ> #1->2
+: 
+"<l>"
+	"liehket" <mv> V IV Ind Prs Sg3 Clt @FMV #2->0
+: 
+"<dåssju>"
+	"dåssju" Adv @<ADVL #3->2
+	"dåssjåt" <mv> V IV ImprtII Sg2 @FMV #3->2
+: 
+"<dárogiellaj>"
+	"dárogiella" N Sem/Lang Sg Ill @<ADVL #4->3
+: 
+"<dálátjij>"
+	"dálásj" A Pl Com @ADVL> #5->6
+	"dálásj" A Sg Ill @ADVL> #5->6
+	"dálátjij" Adv @ADVL> #5->6
+: 
+"<doajmmam>"
+	"doajmmat" V IV Actio Nom @X #6->3
+	"doajmmat" <mv> V IV PrfPrc @IMV #6->3
+"<,>"
+	"," CLB #7->8
+: 
+"<valla>"
+	"valla" CC @CVP #8->3
+: 
+"<dálla>"
+	"dálla" Adv @ADVL> #9->11
+: 
+"<de>"
+	"de" CC @CVP #10->3
+: 
+"<dåhkki>"
+	"dåhkkit" <mv> V TV Ind Prs Sg2 @FMV #11->3
+	"dåhkkit" <mv> V TV Ind Prs Sg3 @FMV #11->3
+: 
+"<julevsámegiellaj>"
+	"julevsámegiella" N Sem/Lang Sg Ill @<ADVL #12->11
+: 
+"<aj>"
+	"aj" Adv @<ADVL #13->11
+	"aj" Pcle @PCLE #13->11
+: 
+"<dan>"
+	"dat" Pron Dem Sg Gen @>P #14->15
+: 
+"<bielen>"
+	"bielen" Po @ADVL> #15->16
+: 
+"<tjállet>"
+	"tjállet" <mv> V TV Inf @IMV #16->11
+"<.>"
+	"." CLB #17->2
+: 
+"<Gasskavahko>"
+	"gasskavahkko" N Sem/Time Pl Nom @SUBJ> #1->2
+: 
+"<rabáduváj>"
+	"rabádit" Ex/V Ex/TV Der/PassL <mv> V IV Ind Prt Sg3 @FMV #2->0
+	"rahpat" Ex/V Ex/TV Der/PassL <mv> V IV Ind Prt Sg3 @FMV #2->0
+: 
+"<Skrivebua>"
+	"Skrivebua" ? @X #3->0
+: 
+"<oarjjel->"
+	"oarjjel" N Sem/Plc Cmp/SgNom Cmp/SplitR Cmp @>N #4->6
+"<,>"
+	"," CLB #5->4
+: 
+"<nuortak->"
+	"nuortak" N Sem/Dummytag Cmp/SgNom Cmp/SplitR Cmp @>N #6->8
+: 
+"<ja>"
+	"ja" CC @CNP #7->6
+: 
+"<julevsábmáj>"
+	"julevsábme" N Sem/Hum_Lang Sg Ill @<ADVL #8->2
+"<,>"
+	"," CLB #9->10
+: 
+"<ja>"
+	"ja" CC @CVP #10->2
+: 
+"<dajna>"
+	"dat" Pron Dem Sg Com @ADVL> #11->12
+: 
+"<l>"
+	"liehket" <mv> V IV Ind Prs Sg3 Clt @FMV #12->2
+: 
+"<aj>"
+	"aj" Adv @<ADVL #13->12
+: 
+"<sámegielagijda>"
+	"sámegielak" A Sem/Hum Pl Ill @<ADVL #14->12
+: 
+"<máhttelis>"
+	"máhttelis" A Sg Nom @<SPRED #15->12
+	"máhttelis" N Sem/Dummytag Sg Nom @<SPRED #15->12
+	"máhttet" Ex/V TV Der/l <aux> V Gram/3syll Imprt Sg3 @FAUX #15->12
+: 
+"<ietjasa>"
+	"iesj" Pron Refl Sg Acc PxPl3 @OBJ> #16->18
+: 
+"<giellaj>"
+	"giella" N Sem/Lang_Tool-catch Sg Ill @ADVL> #17->18
+: 
+"<tjállet>"
+	"tjállet" <mv> V TV Inf @IMV #18->15
+"<.>"
+	"." CLB #19->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

@@ -1,0 +1,422 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Sámedikkeráde - Sámedigge</title><genre code="admin"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="nob"/><year>2021</year><wordcount>90</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>https://sametinget.no/politihkka/politihkalas-organiseren-ja-jodiheapmi/samediggeraddi/?sprak=15</origFileName><parallel_text xml:lang="nob" location="sametingsradet.html"/><parallel_text xml:lang="sma" location="saemiedigkieraerie.html"/><parallel_text xml:lang="sme" location="samediggeraddi.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Sámedikkeráde>"
+	"Sámedikkeráde" N Prop Sem/Org Sg Nom @HNOUN #1->0
+	"sámedikkeráde" N Sem/Hum_Org Sg Nom @HNOUN #1->0
+	"sámedikkeráde" N Sem/Hum_Org Pl Nom @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Sámedikkeráde>"
+	"Sámedikkeráde" N Prop Sem/Org Sg Nom @SUBJ> #1->2
+: 
+"<doajmmá>"
+	"doajmmat" <mv> V IV Ind Prs Sg3 @FMV #2->0
+: 
+"<Sámedikke>"
+	"Sámedigge" N Prop Sem/Org Sg Gen @>N #3->4
+: 
+"<ráddidussan>"
+	"ráddidus" N Sem/Org Ess @<SPRED #4->2
+"<,>"
+	"," CLB #5->6
+: 
+"<ja>"
+	"ja" CC @CVP #6->2
+: 
+"<vásstet>"
+	"vásstedit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #7->2
+: 
+"<bæjválasj>"
+	"bæjválasj" A Sg Nom @SUBJ> #8->10
+: 
+"<politihkalasj>"
+	"politihkalasj" A Sg Nom @SUBJ> #9->10
+: 
+"<dåjmas>"
+	"doajmma" N Sem/Act Sg Acc PxSg3 @<OBJ #10->2
+	"doajmma" N Sem/Act Sg Ela @<ADVL #10->2
+	"doajmmat" Ex/V IV Der/st <mv> V Gram/3syll Ind Prs Sg3 @FMV #10->2
+"<.>"
+	"." CLB #11->2
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Sámedikkeráde>"
+	"Sámedikkeráde" N Prop Sem/Org Sg Nom @SUBJ> #1->2
+: 
+"<åvdet>"
+	"åvdedit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #2->0
+: 
+"<mærrádusárvvalusájt>"
+	"mærrádusárvvalus" N Sem/Prod-cogn Pl Acc @<OBJ #3->2
+: 
+"<ållestjåhkanibmáj>"
+	"ållestjåhkanibme" N Sem/Event Gram/NomAct Sg Ill @<ADVL #4->2
+: 
+"<ássjijn>"
+	"ássje" N Sem/Semcon Pl Ine @<ADVL #5->2
+: 
+"<ma>"
+	"mij" Pron Rel Pl Nom @SUBJ> #6->7
+: 
+"<guosski>"
+	"guosskat" <mv> V IV Ind Prs Pl3 @FS-N< #7->5
+: 
+"<Sámedikke>"
+	"Sámedigge" N Prop Sem/Org Sg Gen @>N #8->9
+: 
+"<budsjehta>"
+	"budsjæhtta" N Sem/Money Sg Gen @>N #9->10
+: 
+"<juogadibmáj>"
+	"juogadibme" N Sem/Dummytag Gram/NomAct Sg Ill @<ADVL #10->7
+"<,>"
+	"," CLB #11->10
+: 
+"<árvval>"
+	"árvvalit" <mv> V TV Gram/3syll Ind Prs Sg3 @FS-VFIN< #12->7
+: 
+"<dåjmajt>"
+	"doajmma" N Sem/Act Pl Acc @<OBJ #13->12
+: 
+"<tjuodtjelij>"
+	"tjuodtjelij" Adv @<ADVL #14->12
+	"tjuodtjelit" <mv> V IV Gram/3syll Ind Prt Sg3 @FMV #14->12
+: 
+"<jage>"
+	"jahke" N Sem/Time Pl Nom @<SUBJ #15->14
+	"jahke" N Sem/Time Sg Gen @<ADVL #15->14
+: 
+"<stáhtabudsjæhttaj>"
+	"stáhtabudsjæhtta" N Sem/Money Sg Ill @<ADVL #16->14
+"<,>"
+	"," CLB #17->16
+: 
+"<Sámedikke>"
+	"Sámedigge" N Prop Sem/Org Sg Gen @>N #18->19
+: 
+"<jahkediedádusáv>"
+	"jahkediedádus" N Sem/Prod-ling Sg Acc @<OBJ #19->14
+"<,>"
+	"," CLB #20->19
+: 
+"<Sámedikke>"
+	"Sámedigge" N Prop Sem/Org Sg Gen @>N #21->22
+: 
+"<doarjjaårnigij>"
+	"årdnik" N Sem/Rule Pl Com @<ADVL #22->14
+		"doarjja" N Sem/Money Cmp/SgNom Cmp #22->14
+	"årdnik" N Sem/Rule Sg Ill @<ADVL #22->14
+		"doarjja" N Sem/Money Cmp/SgNom Cmp #22->14
+: 
+"<oajvvenjuolggadusájt>"
+	"oajvvenjuolggadusájt" ? @X #23->0
+: 
+"<ja>"
+	"ja" CC @CNP #24->23
+: 
+"<ietjá>"
+	"ietjá" Pron Indef Attr @>N #25->26
+: 
+"<ássjijt>"
+	"ássje" N Sem/Semcon Pl Acc @<OBJ #26->14
+: 
+"<majt>"
+	"mij" Pron Rel Pl Acc @OBJ> #27->33
+: 
+"<Sámedikkeráde>"
+	"Sámedikkeráde" N Prop Sem/Org Sg Nom @SUBJ> #28->32
+: 
+"<iesrádálasj>"
+	"iesrádálasj" ? @X #29->0
+: 
+"<árvustallamij>"
+	"árvustallam" N Sem/Act Gram/NomAct Pl Gen @>P #30->31
+: 
+"<milta>"
+	"milta" Po @ADVL> #31->33
+: 
+"<lulun>"
+	"liehket" <aux> V IV Cond Pl3 @FS-N< #32->26
+: 
+"<åvdedit>"
+	"åvdedit" <mv> V TV Gram/3syll Inf @FS-N<IMV #33->32
+"<.>"
+	"." CLB #34->2
+: 
+"<Dájda>"
+	"dájda" N Sem/Dummytag Sg Nom @SUBJ> #1->9
+	"dájdda" N Sem/Prod-vis Pl Nom @SUBJ> #1->9
+	"dájdda" N Sem/Prod-vis Sg Gen @>N #1->9
+	"dát" Pron Dem Pl Ill @ADVL> #1->9
+: 
+"<duodden>"
+	"duodde" N Sem/Dummytag Ess @ADVL> #2->9
+: 
+"<Sámedikkeráde>"
+	"Sámedikkeráde" N Prop Sem/Org Sg Gen @>N #3->9
+	"Sámedikkeráde" N Prop Sem/Org Sg Nom @SUBJ> #3->9
+: 
+"<dárboj>"
+	"dárbbo" N Sem/Perc-phys Pl Gen @>P #4->5
+: 
+"<milta>"
+	"milta" Po @ADVL> #5->9
+: 
+"<diedádusájt>"
+	"diedádus" N Sem/Prod-ling Pl Acc @OBJ> #6->9
+: 
+"<sierra>"
+	"sierra" A Attr @>N #7->8
+: 
+"<politihkkasuorgijn>"
+	"suorgge" N Sem/Plc-abstr Pl Ine @ADVL> #8->9
+		"politihkka" N Sem/Domain Cmp/SgNom Cmp #8->9
+	"suorgge" N Sem/Plc-abstr Sg Com @ADVL> #8->9
+		"politihkka" N Sem/Domain Cmp/SgNom Cmp #8->9
+: 
+"<åvdet>"
+	"åvdedit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #9->0
+"<,>"
+	"," CLB #10->11
+: 
+"<ja>"
+	"ja" CC @CVP #11->9
+: 
+"<moatten>"
+	"moadda" Pron Indef Sg Ine Attr @>N #12->13
+: 
+"<suorgen>"
+	"suorgge" N Sem/Plc-abstr Sg Ine @ADVL> #13->14
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FMV #14->9
+: 
+"<aj>"
+	"aj" Adv @<ADVL #15->14
+	"aj" Pcle @PCLE #15->14
+: 
+"<máhttelisvuohta>"
+	"máhttelisvuohta" N Sem/State Sg Nom <ext> @<SUBJ #16->14
+: 
+"<ássjijt>"
+	"ássje" N Sem/Semcon Pl Acc @OBJ> #17->19
+: 
+"<låhpalattjat>"
+	"loahppa" Ex/N Sem/Time Der/lasj Ex/A Der/AAdv Adv @ADVL> #18->19
+	"låhpalasj" Ex/A Der/AAdv Adv @ADVL> #18->19
+: 
+"<mierredit>"
+	"mierredit" <mv> V TV Gram/3syll Inf @IMV #19->14
+"<.>"
+	"." CLB #20->9
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Dát>"
+	"dát" Pron Dem Sg Ela Attr @>N #1->2
+: 
+"<sámedikkeráde>"
+	"sámedikkeráde" N Sem/Hum_Org Sg Nom @SUBJ> #2->3
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FMV #3->0
+: 
+"<ieneplåhkoráde>"
+	"ráde" N Sem/Org_Prod-cogn Pl Nom @<SPRED #4->3
+		"ieneplåhko" N Sem/Cat_Group_Hum Cmp/SgNom Cmp #4->3
+: 
+"<majt>"
+	"mij" Pron Rel Pl Acc @SPRED<OBJ #5->4
+: 
+"<NSR>"
+	"NSR" N Prop Sem/Org ACR Sg Nom @SUBJ> #6->3
+"<,>"
+	"," CLB #7->6
+: 
+"<Guovdásjbelludahka>"
+	"Guovdásjbelludahka" N Prop Sem/Org Sg Nom @SUBJ> #8->6
+: 
+"<ja>"
+	"ja" CC @CNP #9->8
+: 
+"<Ávjovárre>"
+	"Ávjovárre" N Prop Sem/Plc Sg Nom @SUBJ> #10->6
+: 
+"<jåhttesábmelattjaj>"
+	"jåhttesábme" Ex/N Sem/Hum Der/lasj A Pl Com @ADVL> #11->14
+	"jåhttesábme" Ex/N Sem/Hum Der/lasj A Pl Gen @>N #11->14
+	"jåhttesábme" Ex/N Sem/Hum Der/lasj A Sg Ill @ADVL> #11->14
+: 
+"<lissta>"
+	"lissta" N Sem/Txt Sg Nom @SUBJ> #12->13
+: 
+"<li>"
+	"liehket" <aux> V IV Ind Prs Pl3 @FS-N< #13->6
+: 
+"<ásadam>"
+	"ásadit" <mv> V TV Gram/3syll PrfPrc @IMV #14->13
+"<.>"
+	"." CLB #15->3
+: 
+"<Biejveálggo-tjielggidus>"
+	"tjielggidus" N Sem/Prod-ling Sg Nom @SUBJ> #1->2
+		"álggo" N Sem/Time Cmp/SgNom Cmp/Hyph Cmp #1->2
+			"biejvve" N Sem/Plc_Time Cmp/SgGen Cmp #1->2
+	"tjielggidus" N Sem/Prod-ling Sg Nom @SUBJ> #1->2
+		"álggo" N Sem/Time Sg Nom Cmp/Cit Cmp/Hyph Cmp #1->2
+			"biejvve" N Sem/Plc_Time Cmp/SgGen Cmp #1->2
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FMV #2->0
+: 
+"<aktisasjbargo>"
+	"aktisasjbarggo" N Sem/Act Pl Nom @<SUBJ #3->5
+	"aktisasjbarggo" N Sem/Act Sg Gen @>N #3->5
+: 
+"<politihkalasj>"
+	"politihkalasj" A Attr @>N #4->5
+: 
+"<vuodo>"
+	"vuodo" N Sem/Cat_Plantpart_Semcon Pl Nom @<SPRED #5->2
+	"vuodo" N Sem/Cat_Plantpart_Semcon Sg Gen @>N #5->2
+	"vuodo" N Sem/Cat_Plantpart_Semcon Sg Nom @<SPRED #5->2
+: 
+"<sámediggegávddaj>"
+	"gávdda" N Sem/Time Sg Ill @<ADVL #6->2
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #6->2
+: 
+"<2021-2025>"
+	"2025" Num Arab Sem/Year Pl Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/ID "<2021>" #7->2
+	"2025" Num Arab Sem/Year Pl Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Pl Nom "<2021>" #7->2
+	"2025" Num Arab Sem/Year Pl Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Gen "<2021>" #7->2
+	"2025" Num Arab Sem/Year Pl Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Ill Attr "<2021>" #7->2
+	"2025" Num Arab Sem/Year Pl Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Ine Attr "<2021>" #7->2
+	"2025" Num Arab Sem/Year Pl Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Nom "<2021>" #7->2
+	"2025" Num Arab Sem/Year Pl Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sg Nom "<2021>" #7->2
+	"2025" Num Arab Sem/Year Pl Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab TEL "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Gen "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/ID "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Gen "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Pl Nom "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Gen "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Gen "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Gen "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Ill Attr "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Gen "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Ine Attr "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Gen "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Nom "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Gen "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sg Nom "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Gen "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab TEL "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/ID "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Pl Nom "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Gen "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Ill Attr "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Ine Attr "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sem/Year Sg Nom "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab Sg Nom "<2021>" #7->2
+	"2025" Num Arab Sem/Year Sg Nom "<2025>" @<ADVL #7->2
+		"-" PUNCT MIDDLE "<->" #7->2
+			"2021" Num Arab TEL "<2021>" #7->2
+"<.>"
+	"." CLB #8->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Lågå>"
+	"låhkåt" <mv> V TV Imprt Sg2 @FMV #1->0
+: 
+"<Biejvveálggo>"
+	"álggo" N Sem/Time Sg Nom @<SUBJ #2->1
+		"biejvve" N Sem/Plc_Time Cmp/SgNom Cmp #2->1
+: 
+"<->"
+	"-" PUNCT MIDDLE #3->4
+: 
+"<Sámediggerádi>"
+	"Sámediggerádi" ? @X #4->0
+: 
+"<álgadimtjielggidus>"
+	"tjielggidus" N Sem/Prod-ling Sg Nom @X #5->0
+		"álgadibme" N Sem/Act Gram/NomAct Cmp/SgNom Cmp #5->0
+: 
+"<¶>"
+	"¶" CLB #6->1
+:\n
+"<Gåvå>"
+	"gåvvå" N Sem/Prod-vis Sg Gen @>N #1->2
+: 
+"<sámedikkerádes>"
+	"sámedikkeráde" N Sem/Hum_Org Sg Ela @HNOUN #2->0
+: 
+"<¶>"
+	"¶" CLB #3->2
+:\n
+:​​ 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+:​​​​ 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+:​​​ 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+:​​ 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+:​​ 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

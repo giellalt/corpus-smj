@@ -1,0 +1,344 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>93</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/index.php?id=5087303&amp;showtipform=1&amp;cat=96267&amp;gb=</origFileName><parallel_text xml:lang="nob" location="turistinformasjon.96267.no.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Tysfjord>"
+	"Tysfjord" N Prop Sem/Plc Sg Nom @HNOUN #1->0
+: 
+"<kommune>"
+	"kommune" ? @X #2->0
+: 
+"<:>"
+	":" CLB #3->1
+: 
+"<Buorisboahtem>"
+	"buorisboahtem" N Sem/Dummytag Gram/NomAct Sg Nom @HNOUN #4->1
+: 
+"<Divtasvuodnaj>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Ill @<ADVL #5->4
+"<!>"
+	"!" CLB #6->1
+: 
+"<->"
+	"-" PUNCT MIDDLE #1->2
+: 
+"<Tips>"
+	"Tips" ? @X #2->0
+: 
+"<en>"
+	"ij" <aux> V IV Neg Ind Prs Du1 @FAUX #3->0
+: 
+"<venn>"
+	"venn" ? @X #4->0
+: 
+"<¶>"
+	"¶" CLB #5->3
+:\n
+"<Buorisboahtem>"
+	"buorisboahtem" N Sem/Dummytag Gram/NomAct Sg Nom @HNOUN #1->0
+: 
+"<Divtasvuodnaj>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Ill @<ADVL #2->1
+"<!>"
+	"!" CLB #3->1
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Sávvap>"
+	"sávvat" <mv> V TV Ind Prs Pl1 @FMV #1->0
+: 
+"<gájkajda>"
+	"gájkka" Pron Indef Pl Ill @<ADVL #2->1
+: 
+"<buorisboahtem>"
+	"buorisboahtem" N Sem/Dummytag Gram/NomAct Sg Nom @<SUBJ #3->1
+: 
+"<Divtasvuodnaj>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Ill @<ADVL #4->1
+"<!>"
+	"!" CLB #5->1
+: 
+"<Suohkanin>"
+	"suohkan" N Sem/Org Sg Ine <hab> @ADVL> #1->2
+: 
+"<le>"
+	"liehket" <mv> V IV Ind Prs Pl3 SentInit @FMV #2->0
+	"liehket" <mv> V IV Ind Prs Sg2 SentInit @FMV #2->0
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit @FMV #2->0
+: 
+"<oavdos>"
+	"oavdos" A Attr @>N #3->4
+: 
+"<luonndo>"
+	"luonndo" N Sem/Cat_Feat-psych_Plc Sg Nom <ext> @<SUBJ #4->2
+: 
+"<ja>"
+	"ja" CC @CNP #5->4
+: 
+"<sierralágásj>"
+	"sierralágásj" A Attr @>N #6->7
+: 
+"<muossádime>"
+	"muossádit" Ex/V TV Gram/3syll Der/NomAct N Pl Nom <ext> @<SUBJ #7->4
+"<.>"
+	"." CLB #8->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Divtasvuodna>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Nom @SUBJ> #1->2
+: 
+"<le>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit @FMV #2->0
+: 
+"<guovllo>"
+	"guovllo" N Sem/Plc Sg Nom @<SPRED #3->2
+	"guovllot" V IV PrsPrc @X #3->2
+: 
+"<Divtasvuona>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Gen @>P #4->5
+: 
+"<birra>"
+	"birra" Po @<ADVL #5->2
+"<.>"
+	"." CLB #6->2
+: 
+"<Dát>"
+	"dát" Pron Dem Sg Ela Attr @>N #1->2
+: 
+"<vuodna>"
+	"vuodna" N Sem/Plc Sg Nom @SUBJ> #2->9
+: 
+"<suorggot>"
+	"suorggot" <mv> V IV Inf @IMV #3->0
+: 
+"<sisŋálasj>"
+	"sissŋálasj" A Err/Orth Attr @>N #4->5
+: 
+"<åsijs>"
+	"oasse" N Sem/Part Pl Ela @<ADVL #5->3
+: 
+"<vestasjjiehkkes>"
+	"jiehket" Ex/V TV Der/NomAg N Sg Acc PxSg3 @OBJ> #6->3
+		"væssta" Ex/N Sem/Clth Der/Dimin N Cmp/SgNom Cmp #6->3
+	"jiehket" Ex/V TV Der/NomAg N Sg Ela @<ADVL #6->3
+		"væssta" Ex/N Sem/Clth Der/Dimin N Cmp/SgNom Cmp #6->3
+	"jiehket" Ex/V TV Der/NomAg N Sg Gen PxSg3 @>N #6->3
+		"væssta" Ex/N Sem/Clth Der/Dimin N Cmp/SgNom Cmp #6->3
+"<,>"
+	"," CLB #7->6
+: 
+"<sisgietjij>"
+	"sisgiehtje" N Sem/Dummytag Pl Com @ADVL> #8->9
+: 
+"<ållu>"
+	"oallot" <mv> V TV ImprtII Sg2 @FMV #9->3
+	"oallot" <mv> V TV Ind Prs Pl3 @FMV #9->3
+	"oallot" <mv> V TV Ind Prs Sg3 @FMV #9->3
+	"oallot" <mv> V TV Ind Prt Sg2 @FMV #9->3
+	"ållet" <mv> V IV ImprtII Sg2 @FMV #9->3
+	"ållu" Adv @<ADVL #9->3
+: 
+"<svieriga>"
+	"svieriga" A Attr @>N #10->11
+: 
+"<rájá>"
+	"rádjá" N Sem/Plc-line Sg Gen @>P #11->12
+: 
+"<vuossti>"
+	"vuosstij" Err/Orth Po @<ADVL #12->9
+"<.>"
+	"." CLB #13->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Le>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit @FMV #1->0
+	"liehket" <mv> V IV Ind Prs Pl3 SentInit @FMV #1->0
+	"liehket" <mv> V IV Ind Prs Sg2 SentInit @FMV #1->0
+: 
+"<stuorra>"
+	"stuorak" A Attr @>N #2->3
+: 
+"<variasjåvnnå>"
+	"variasjåvnnå" N Sem/Dummytag Sg Nom @<SPRED #3->1
+: 
+"<duobddágij>"
+	"duobddák" N Sem/Plc Pl Gen @>N #4->5
+	"duobdá" N Sem/Plc Pl Gen @>N #4->5
+: 
+"<suohkanin>"
+	"suohkan" N Sem/Org Ess @<SPRED #5->1
+	"suohkan" N Sem/Org Sg Ine @<ADVL #5->1
+"<.>"
+	"." CLB #6->1
+: 
+"<Alla>"
+	"allak" A Attr @>N #1->2
+	"aluk" A Attr @>N #1->2
+: 
+"<vuovdijs>"
+	"vuovdde" N Sem/Plc Pl Ela @HNOUN #2->0
+: 
+"<tjáppa>"
+	"tjábbe" A Attr @>N #3->4
+: 
+"<stráttujda>"
+	"stráttoj" N Err/Orth Sem/Plc Pl Ill @<ADVL #4->2
+: 
+"<ja>"
+	"ja" CC @CNP #5->4
+: 
+"<alvos>"
+	"alvos" A Attr @>N #6->7
+: 
+"<várijda>"
+	"várre" N Sem/Plc-elevate Pl Ill @<ADVL #7->4
+"<.>"
+	"." CLB #8->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Ij>"
+	"ij" <aux> V IV Neg Ind Prs Sg3 @FAUX #1->0
+: 
+"<gávnnu>"
+	"gávnnut" <mv> V IV Ind ConNeg @IMV #2->1
+: 
+"<turisstakontåvrra>"
+	"kontåvrrå" N Sem/Buildpart_Plc Err/Orth Sg Nom @<SUBJ #3->1
+		"turissta" N Sem/Hum Cmp/SgNom Cmp #3->1
+: 
+"<suohkanin>"
+	"suohkan" N Sem/Org Ess @<SPRED #4->2
+	"suohkan" N Sem/Org Sg Ine @<ADVL #4->2
+"<,>"
+	"," CLB #5->6
+: 
+"<valla>"
+	"valla" CC @CVP #6->1
+: 
+"<dánna>"
+	"dánna" Adv @ADVL> #7->10
+	"dát" Pron Dem Sg Ine @>N #7->10
+: 
+"<sijddabielen>"
+	"sijddabielle" N Sem/Dummytag Sg Ine @ADVL> #8->10
+: 
+"<lip>"
+	"liehket" <aux> V IV Ind Prs Pl1 @FAUX #9->1
+: 
+"<tjoahkkim>"
+	"tjoahkkit" <mv> V TV PrfPrc @IMV #10->9
+: 
+"<diedojt>"
+	"diehto" N Sem/Prod-cogn_Txt Pl Acc @<OBJ #11->10
+: 
+"<dan>"
+	"dat" Pron Dem Sg Gen @>P #12->13
+: 
+"<birra>"
+	"birra" Po @<ADVL #13->10
+: 
+"<majt>"
+	"mij" Pron Rel Pl Acc @OBJ> #14->17
+: 
+"<Divtasvuodna>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Nom @SUBJ> #15->16
+: 
+"<máhttá>"
+	"máhttet" <aux> V TV Ind Prs Sg3 @FS-N< #16->12
+: 
+"<fállat>"
+	"fállat" <mv> V TV Inf @FS-N<IMV #17->16
+: 
+"<Luondos>"
+	"luonndo" N Sem/Cat_Feat-psych_Plc Sg Acc PxSg3 @<OBJ #18->17
+	"luonndo" N Sem/Cat_Feat-psych_Plc Sg Ela @<ADVL #18->17
+	"luonndo" N Sem/Cat_Feat-psych_Plc Sg Gen PxSg3 @>N #18->17
+: 
+"<ja>"
+	"ja" CC @CNP #19->18
+: 
+"<doajmmafálaldagájs>"
+	"fálaldahka" N Sem/Prod-cogn Pl Ela @<ADVL #20->18
+		"doajmma" N Sem/Act Cmp/SgNom Cmp #20->18
+"<.>"
+	"." CLB #21->1
+: 
+"<Duodden>"
+	"duodde" N Sem/Dummytag Ess @SPRED> #1->2
+: 
+"<gávnnuji>"
+	"gávnnut" <mv> V IV Ind Prt Sg2 @FMV #2->0
+: 
+"<nágin>"
+	"nágin" Pron Indef Sg Nom @SUBJ> #3->13
+: 
+"<tjálluga>"
+	"tjálluga" ? @X #4->0
+: 
+"<guoskavasj>"
+	"guoskavasj" A Attr @>N #5->6
+: 
+"<diedoj>"
+	"diehto" N Sem/Prod-cogn_Txt Pl Gen @>N #6->7
+: 
+"<turistajda>"
+	"turissta" N Sem/Hum Pl Ill @<ADVL #7->2
+: 
+"<rádevieson>"
+	"viesso" N Sem/Plc Sg Ine @<ADVL #8->2
+		"ráde" N Sem/Org_Prod-cogn Cmp/SgGen Cmp #8->2
+	"viesso" N Sem/Plc Sg Ine @<ADVL #8->2
+		"ráde" N Sem/Org_Prod-cogn Cmp/SgNom Cmp #8->2
+"<,>"
+	"," CLB #9->15
+: 
+"<dájt>"
+	"dát" Pron Dem Pl Acc @OBJ> #10->13
+: 
+"<le>"
+	"liehket" V IV Ind Prs Sg3 SentInit @X #11->0
+: 
+"<máhttelis>"
+	"máhttelis" A Sg Nom @<SUBJ #12->2
+: 
+"<oadtjot>"
+	"oadtjot" <mv> V TV Inf @IMV #13->11
+: 
+"<jus>"
+	"jus" CS @CVP #14->15
+: 
+"<guládalá>"
+	"guládallat" <mv> V TV Ind Prs Sg2 @FS-<ADVL #15->13
+: 
+"<suohkanijn>"
+	"suohkan" N Sem/Org Pl Ine @<ADVL #16->15
+	"suohkan" N Sem/Org Sg Com @<ADVL #16->15
+: 
+"<telefåvnåjn>"
+	"telefåvnnå" N Sem/Obj-el Pl Ine @<ADVL #17->15
+	"telefåvnnå" N Sem/Obj-el Sg Com @<ADVL #17->15
+: 
+"<75 77 55 00>"
+	"75 77 55 00" Num Arab TEL @<ADVL #18->15
+: 
+"<jali>"
+	"jali" CC @CNP #19->18
+: 
+"<¶>"
+	"¶" CLB #20->2
+:\n
+"<baktu>"
+	"baktu" Po @ADVL #1->0
+"<.>"
+	"." CLB #2->1
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

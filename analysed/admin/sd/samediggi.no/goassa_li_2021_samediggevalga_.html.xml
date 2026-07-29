@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Goassa li 2021 sámediggeválga? - Sámedigge</title><genre code="admin"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="nob"/><year>2021</year><wordcount>43</wordcount><conversion_status type="standard"/><availability><free/></availability><multilingual/><origFileName>https://sametinget.no/politikk/valg/for-deg-som-skal-stemme/nar-er-sametingsvalget-i-2021/?sprak=15</origFileName><parallel_text xml:lang="nob" location="nar_er_sametingsvalget_i_2021.html"/><parallel_text xml:lang="sma" location="gaessie_saemiedigkieveeljeme_jaepien_2021_.html"/><parallel_text xml:lang="sme" location="goas_leat_2021_samediggevalggat_.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Goassa>"
+	"goassa" Adv @ADVL> #1->2
+: 
+"<li>"
+	"liehket" <mv> V IV Ind Prs Pl3 @FMV #2->0
+: 
+"<2021>"
+	"2021" Num Arab Sem/Year Pl Nom @<SUBJ #3->4
+	"2021" Num Arab Sem/Year Sg Gen @>N #3->4
+	"2021" Num Arab Sem/Year Sg Nom @<SUBJ #3->4
+: 
+"<sámediggeválga>"
+	"válgga" N Sem/Event Sg Gen @Num< #4->4
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #4->4
+"<?>"
+	"?" CLB #5->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Sámediggeválga>"
+	"válgga" N Sem/Event Pl Nom @SUBJ> #1->2
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #1->2
+: 
+"<li>"
+	"liehket" <mv> V IV Ind Prs Pl3 @FMV #2->0
+: 
+"<sæmmi bále>"
+	"sæmmi bále" CS @CVP #3->0
+: 
+"<gå>"
+	"gå" CS @CVP #4->0
+: 
+"<stuorradiggeválga>"
+	"válgga" N Sem/Event Pl Nom @COMP-CS< #5->4
+		"stuorradigge" N Sem/Build_Org Cmp/SgNom Cmp #5->4
+"<.>"
+	"." CLB #6->2
+: 
+"<Jagen>"
+	"jahke" N Sem/Time Sg Ine @ADVL> #1->3
+: 
+"<2021>"
+	"2021" Num Arab Sem/Year Pl Nom @N< #2->1
+	"2021" Num Arab Sem/Year Sg Nom @N< #2->1
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FMV #3->0
+: 
+"<jienastimbiejvve>"
+	"jienastimbiejvve" N Sem/Time Sg Nom @<SUBJ #4->3
+: 
+"<mánnodagá>"
+	"mánnodahka" N Sem/Time Pl Nom @<SPRED #5->3
+	"mánnodahka" N Sem/Time Sg Gen @>N #5->3
+: 
+"<ragátmáno>"
+	"ragátmánno" N Sem/Time Pl Nom @<ADVL #6->3
+	"ragátmánno" N Sem/Time Sg Gen @>A #6->3
+: 
+"<13.>"
+	"13" A Arab Ord Attr @>N #7->8
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Pl Nom @<ADVL #8->3
+	"biejvve" N Sem/Plc_Time Sg Gen @<ADVL #8->3
+"<.>"
+	"." CLB #9->3
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Duv>"
+	"dån" Pron Pers Sg2 Gen @>N #1->2
+: 
+"<suohkana>"
+	"suohkan" N Sem/Org Sg Gen @>N #2->3
+: 
+"<suohkanstivrra>"
+	"suohkanstivrra" N Sem/Org Sg Nom @SUBJ> #3->4
+: 
+"<máhttá>"
+	"máhttet" <aux> V TV Ind Prs Sg3 @FAUX #4->0
+: 
+"<mierredit>"
+	"mierredit" <mv> V TV Gram/3syll Inf @IMV #5->4
+: 
+"<ásadit>"
+	"ásadit" <mv> V TV Gram/3syll Inf @IMV #6->5
+: 
+"<válgajt>"
+	"válgga" N Sem/Event Pl Acc @<OBJ #7->6
+: 
+"<aj>"
+	"aj" Adv @<ADVL #8->6
+	"aj" Pcle @PCLE #8->6
+: 
+"<sådnåbiejve>"
+	"sådnåbiejvve" N Sem/Time Pl Nom @<ADVL #9->6
+	"sådnåbiejvve" N Sem/Time Sg Gen @>N #9->6
+: 
+"<ragátmáno>"
+	"ragátmánno" N Sem/Time Pl Nom @<ADVL #10->6
+	"ragátmánno" N Sem/Time Sg Gen @>A #10->6
+: 
+"<12.>"
+	"12" A Arab Ord Attr @>N #11->12
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Pl Nom @<ADVL #12->6
+	"biejvve" N Sem/Plc_Time Sg Gen @<ADVL #12->6
+"<.>"
+	"." CLB #13->4
+: 
+"<Dáv>"
+	"dát" Pron Dem Sg Acc @OBJ> #1->5
+: 
+"<hæhttu>"
+	"hæhttut" <aux> V IV Ind Prs Sg3 @FAUX #2->0
+: 
+"<ietjat>"
+	"iesj" Pron Refl Sg Acc PxSg2 @OBJ> #3->5
+: 
+"<suohkanijn>"
+	"suohkan" N Sem/Org Pl Ine @ADVL> #4->5
+	"suohkan" N Sem/Org Sg Com @ADVL> #4->5
+: 
+"<guláskuddat>"
+	"guláskuddat" <mv> V TV Inf @IMV #5->2
+"<.>"
+	"." CLB #6->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

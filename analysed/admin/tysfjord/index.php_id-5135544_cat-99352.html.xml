@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>20</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/index.php?id=5135544&amp;cat=99352</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Ruobesruohkeduobbmidus>"
+	"Ruobesruohkeduobbmidus" ? @X #1->0
+: 
+"<¶>"
+	"¶" CLB #2->2
+:\n
+"<Dat>"
+	"dat" Pron Dem Sg Nom @SUBJ> #1->2
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FMV #2->0
+: 
+"<ruobesruohkeduobbmidus>"
+	"ruobesruohkeduobbmidus" ? @X #3->0
+: 
+"<suohkanvieso>"
+	"viesso" N Sem/Plc Sg Gen @>P #4->5
+		"suohkan" N Sem/Org Cmp/SgNom Cmp #4->5
+: 
+"<guoran>"
+	"guoran" Po @<ADVL #5->2
+: 
+"<Gásluovtan>"
+	"Gásluokta" N Prop Sem/Plc Sg Ine @<ADVL #6->2
+"<,>"
+	"," CLB #7->6
+: 
+"<gasskavahko>"
+	"gasskavahkko" N Sem/Time Pl Nom @<ADVL #8->2
+	"gasskavahkko" N Sem/Time Sg Gen @<ADVL #8->2
+: 
+"<12>"
+	"12" Num Arab Sem/ID @>N #9->10
+	"12" Num Arab Sem/Time-clock Sg Gen @>N #9->10
+: 
+"<b.>"
+	"b" N ABBR Gram/IAbbr Sg Gen @>N #10->11
+: 
+"<javllamánon>"
+	"javllamánno" N Sem/Time Sg Ine @<ADVL #11->2
+: 
+"<kl.>"
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Gen @<ADVL #12->2
+	"kl" N Sem/Time ABBR Gram/TAbbr Sg Nom @<SUBJ #12->2
+: 
+"<13:00>"
+	"13:00" Num Arab Sem/Time-clock Sg Nom @<SUBJ #13->2
+: 
+"<- 18:00>"
+	"- 18:00" Num Arab Sem/ID @<ADVL #14->2
+"<.>"
+	"." CLB #15->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

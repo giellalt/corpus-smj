@@ -1,0 +1,218 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Mijá ednama | </title><genre code="blogs"/><author><unknown/></author><wordcount>165</wordcount><conversion_status type="standard"/><availability><license type="standard"/></availability><multilingual/><origFileName>https://samasblogg.wordpress.com/2014/10/08/mija-ednama/</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<by>"
+	"by" ? @X #1->0
+:  
+"<Sámás>"
+	"sámástit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #2->0
+: 
+"<Muinna>"
+	"Muinna" ? @X #3->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #4->5
+: 
+"<Sámásta>"
+	"sámástit" <mv> V IV Gram/3syll Ind Prs Sg2 @FMV #5->2
+: 
+"<Mujna>"
+	"mån" Pron Pers Sg1 Com @<ADVL #6->5
+	"mån" Pron Pers Sg1 Ine @<ADVL #6->5
+: 
+"<->"
+	"-" PUNCT MIDDLE #7->8
+: 
+"<Saemesth>"
+	"Saemesth" ? @X #8->0
+: 
+"<Munnjien>"
+	"Munnjien" ? @X #9->0
+: 
+"<¶>"
+	"¶" CLB #10->2
+:\n
+"<Mijá>"
+	"Mijá" N Prop Sem/Fem Sg Gen @>N #1->2
+: 
+"<ednama>"
+	"ednam" N Sem/Plc Pl Nom @HNOUN #2->0
+: 
+"<¶>"
+	"¶" CLB #3->2
+:\n
+"<gasskavahkkko>"
+	"gasskavahkkko" ? @X #1->0
+"<,>"
+	"," CLB #2->1
+: 
+"<gavtsát>"
+	"gavtsát" ? @X #3->0
+: 
+"<biejvve>"
+	"biejvve" N Sem/Plc_Time Sg Nom @HNOUN #4->0
+: 
+"<gålgådismánon>"
+	"gålgådismánno" N Sem/Time Sg Ine @<ADVL #5->4
+:  
+"<¶>"
+	"¶" CLB #6->4
+:\n
+"<Dánna>"
+	"dát" Pron Dem Sg Ine @ADVL> #1->2
+: 
+"<l>"
+	"liehket" <mv> V IV Ind Prs Sg3 Clt @FMV #2->0
+: 
+"<filmma>"
+	"filmma" N Sem/Prod-vis Sg Nom @<SPRED #3->2
+: 
+"<gruvvodåjmådime>"
+	"gruvvodåjmådime" ? @X #4->0
+: 
+"<birra>"
+	"birra" Po @<ADVL #5->2
+: 
+"<mij>"
+	"mij" Pron Rel Sg Nom @SUBJ> #6->7
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FS-N< #7->3
+: 
+"<ájggeguovddelis>"
+	"ájggeguovddelis" A Attr @>ADVL #8->9
+: 
+"<dálla>"
+	"dálla" Adv @<ADVL #9->7
+"<.>"
+	"." CLB #10->2
+: 
+"<Akta>"
+	"akta" Num Sg Nom @SUBJ> #1->0
+: 
+"<ájn>"
+	"ájn" Adv @ADVL> #2->10
+: 
+"<filmma>"
+	"filmma" N Sem/Prod-vis Sg Nom @SUBJ> #3->0
+: 
+"<gånnå>"
+	"gånnå" Adv @ADVL> #4->6
+: 
+"<vájmmo>"
+	"vájmmo" N Sem/Body-abstr Sg Nom @SUBJ> #5->6
+: 
+"<tjierosj>"
+	"tjierrot" <mv> V IV Pot Sg3 @FS-ADVL> #6->10
+"<,>"
+	"," CLB #7->14
+: 
+"<muv>"
+	"mån" Pron Pers Sg1 Gen @>N #8->9
+: 
+"<doajvvo>"
+	"doajvvo" N Sem/Perc-emo Sg Nom @SUBJ> #9->10
+	"doajvvot" V TV PrsPrc @X #9->10
+: 
+"<l>"
+	"liehket" <mv> V IV Ind Prs Sg3 Clt @FS-ADVL> #10->14
+: 
+"<vaj>"
+	"vaj" CS @CVP #11->14
+: 
+"<mijá>"
+	"mån" Pron Pers Pl1 Gen @>N #12->13
+: 
+"<ednama>"
+	"ednam" N Sem/Plc Pl Nom @SUBJ> #13->14
+: 
+"<bissu>"
+	"bissot" <mv> V IV Ind Prs Pl3 @FS-<ADVL #14->0
+: 
+"<rájnnasa>"
+	"rájnas" A Pl Nom @X #15->0
+	"rájnas" A Sg Gen @X #15->0
+"<.>"
+	"." CLB #16->1
+: 
+"<Galggá>"
+	"galggat" <aux> V IV Ind Prs Sg3 @FAUX #1->0
+: 
+"<dav>"
+	"dat" Pron Dem Sg Acc @OBJ> #2->3
+: 
+"<mujttet>"
+	"mujttet" <mv> V TV Inf @IMV #3->1
+: 
+"<vaj>"
+	"vaj" CS @CVP #4->7
+: 
+"<mijá>"
+	"mån" Pron Pers Pl1 Gen @>P #5->6
+: 
+"<maŋŋel>"
+	"maŋŋel" Po @ADVL> #6->11
+: 
+"<galggi>"
+	"galggat" <aux> V IV Ind Prs Pl3 @FS-<ADVL #7->3
+: 
+"<moadda>"
+	"moadda" Pron Indef Sg Acc @<OBJ #8->7
+	"moadda" Pron Indef Sg Nom @<SUBJ #8->7
+: 
+"<boalva>"
+	"boalva" ? @X #9->0
+: 
+"<aj>"
+	"aj" Adv @ADVL> #10->11
+: 
+"<viessot>"
+	"viessot" <mv> V IV Inf @FS-IMV #11->7
+: 
+"<ja>"
+	"ja" CC @CVP #12->7
+: 
+"<dimnan>"
+	"dimnan" ? @X #13->0
+: 
+"<li>"
+	"liehket" V IV Ind Prs Pl3 @X #14->0
+: 
+"<rievtesvuoda>"
+	"rievtesvuohta" N Sem/Rule Pl Nom @<SUBJ #15->7
+: 
+"<viessot>"
+	"viessot" <mv> V IV Inf @FS-IMV #16->11
+: 
+"<rájnna>"
+	"rájnas" A Attr @>N #17->18
+: 
+"<väráldin>"
+	"værált" N Sem/Plc Sg Ine @<ADVL #18->16
+"<.>"
+	"." CLB #19->1
+: 
+"<Aktan>"
+	"aktan" Adv @ADVL> #1->4
+: 
+"<mij>"
+	"mån" Pron Pers Pl1 Nom @SUBJ> #2->3
+: 
+"<máhttep>"
+	"máhttet" <aux> V TV Ind Prs Pl1 @FAUX #3->0
+: 
+"<vuosteldit>"
+	"vuosteldit" <mv> V TV Gram/3syll Inf @IMV #4->3
+: 
+"<dájt>"
+	"dát" Pron Dem Pl Acc @<OBJ #5->4
+: 
+"<dahpamijt>"
+	"dahpamijt" ? @X #6->0
+"<!>"
+	"!" CLB #7->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

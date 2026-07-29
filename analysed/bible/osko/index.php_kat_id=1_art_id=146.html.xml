@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>JAHKKO</title><genre code="bible"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="nob"/><publChannel><publication><publisher>Samisk Kirkeråd</publisher></publication></publChannel><wordcount>59</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://www.osko.no/index.php?kat_id=1&amp;art_id=146</origFileName><parallel_text xml:lang="nob" location="index.php_kat_id=1_art_id=146.html"/><parallel_text xml:lang="sma" location="index.php_kat_id=1_art_id=146.html"/><parallel_text xml:lang="sme" location="index.php_kat_id=1_art_id=146.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Duv>"
+	"dån" Pron Pers Sg2 Gen @>N #1->2
+: 
+"<ájádusá>"
+	"ájádus" N Sem/Prod-cogn Pl Nom @HNOUN #2->0
+: 
+"<¶>"
+	"¶" CLB #3->2
+:\n
+"<Konfirmasjåvnnådábe>"
+	"dáhpe" N Sem/Rule Pl Nom @HNOUN #1->0
+		"konfirmasjåvnnå" N Sem/Event Cmp/SgNom Cmp #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Vuogas>"
+	"vuogas" A Sg Nom @SUBJ> #1->6
+: 
+"<ja>"
+	"ja" CC @CNP #2->1
+: 
+"<hæjos>"
+	"hædjo" A Attr @>N #3->4
+: 
+"<dábe>"
+	"dáhpe" N Sem/Rule Pl Nom @SUBJ> #4->1
+: 
+"<konfirmasjåvnnåj>"
+	"konfirmasjåvnnå" N Sem/Event Sg Ill @ADVL> #5->6
+: 
+"<gulluji>"
+	"gullut" <mv> V IV Ind Prs Pl3 @FMV #6->0
+"<.>"
+	"." CLB #7->6
+: 
+"<Muhtemij>"
+	"muhtem" Pron Indef Pl Com @ADVL> #1->5
+	"muhtem" Pron Indef Pl Gen @>N #1->5
+	"muhtem" Pron Indef Sg Ill @ADVL> #1->5
+: 
+"<mielas>"
+	"miella" N Sem/Perc-emo Sg Ela @ADVL> #2->5
+: 
+"<le>"
+	"liehket" V IV Ind Prs Sg3 SentInit @X #3->0
+: 
+"<vuogas>"
+	"vuogas" A Sg Nom @<SUBJ #4->0
+: 
+"<konfirmerit>"
+	"konfirmierit" <mv> V TV Inf @IMV #5->3
+: 
+"<danen gå>"
+	"danen gå" CS @CVP #6->10
+: 
+"<ålles>"
+	"ålles" A Attr @>N #7->8
+: 
+"<jagev>"
+	"jahke" N Sem/Time Sg Acc @ADVL> #8->11
+: 
+"<tjadá>"
+	"tjadá" Adv @ADVL> #9->10
+	"tjahta" N Sem/Dummytag Pl Nom @SUBJ> #9->10
+: 
+"<besa>"
+	"bessat" <aux> V IV Ind Prs Sg2 @FS-VFIN< #10->3
+: 
+"<vásedit>"
+	"vásedit" <mv> V TV Gram/3syll Inf @FS-IMV #11->10
+: 
+"<Jubmelav>"
+	"Jubmel" N Prop Sem/Ani Sg Acc @<OBJ #12->11
+"<,>"
+	"," CLB #13->6
+: 
+"<girkkov>"
+	"girkko" N Sem/Build_Org Sg Acc @<OBJ #14->12
+: 
+"<ja>"
+	"ja" CC @CNP #15->14
+: 
+"<jáhkov>"
+	"jáhkko" N Sem/Domain Sg Acc @<OBJ #16->12
+"<.>"
+	"." CLB #17->4
+: 
+"<Iehtjádij>"
+	"ietjá" Pron Indef Pl Com @ADVL> #1->6
+	"ietjá" Pron Indef Pl Gen @>N #1->6
+	"ietjá" Pron Indef Sg Ill @ADVL> #1->6
+: 
+"<mielas>"
+	"miella" N Sem/Perc-emo Sg Ela @ADVL> #2->6
+: 
+"<le>"
+	"liehket" V IV Ind Prs Sg3 SentInit @X #3->0
+: 
+"<ilá>"
+	"ilá" Adv @ADVL> #4->6
+: 
+"<divras>"
+	"divras" A Sg Nom @<SUBJ #5->0
+: 
+"<konfirmerit>"
+	"konfirmierit" <mv> V TV Inf @IMV #6->3
+: 
+"<ja>"
+	"ja" CC @CVP #7->11
+: 
+"<sisadno>"
+	"adno" N Sem/Act Sg Nom @SUBJ> #8->11
+		"sis" N Sem/Dummytag Cmp/Unass Cmp #8->11
+: 
+"<ilá>"
+	"ilá" Adv @ADVL> #9->11
+: 
+"<binnáv>"
+	"binná" A Sg Acc @<OBJ #10->10
+: 
+"<dættoduvvá>"
+	"dættodit" Ex/V Ex/TV Der/PassL <mv> V IV Ind Prs Sg3 @FMV #11->0
+"<.>"
+	"." CLB #12->5
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Sidá>"
+	"sihtat" <aux> V TV Imprt Sg2 @FAUX #1->0
+: 
+"<gus>"
+	"gus" Pcle Qst @PCLE #2->1
+: 
+"<oassálasstet>"
+	"oassálasstet" <mv> V IV Inf @IMV #3->1
+: 
+"<ietjada>"
+	"iesj" Pron Refl Sg Acc PxDu2 @OBJ> #4->6
+	"iesj" Pron Refl Sg Acc PxPl2 @OBJ> #4->6
+: 
+"<dábijt>"
+	"dáhpe" N Sem/Rule Pl Acc @OBJ> #5->6
+: 
+"<árvustallat>"
+	"árvustallat" <mv> V TV Inf @IMV #6->3
+"<?>"
+	"?" CLB #7->1
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Subtsasta>"
+	"subtsastit" <mv> V TV Gram/3syll Imprt Sg2 @FMV #1->0
+: 
+"<makkir>"
+	"makkir" Pron Rel Attr @>N #2->3
+: 
+"<dábe>"
+	"dáhpe" N Sem/Rule Pl Nom @SUBJ> #3->4
+: 
+"<li>"
+	"liehket" <mv> V IV Ind Prs Pl3 @FS-N< #4->1
+: 
+"<vuohkasa>"
+	"vuogas" A Pl Nom @<SPRED #5->4
+: 
+"<ja>"
+	"ja" CC @CVP #6->4
+: 
+"<ma>"
+	"mij" Pron Rel Pl Nom @SUBJ> #7->8
+: 
+"<ælla>"
+	"liehket" <aux> V IV Neg Ind Prs Pl3 @FS-N< #8->5
+"<?>"
+	"?" CLB #9->1
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

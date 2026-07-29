@@ -1,0 +1,239 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>75</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/ajluovta-varresvuodastasjaavnnaa.5497680-99245.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Tysfjord>"
+	"Tysfjord" N Prop Sem/Plc Sg Nom @HNOUN #1->0
+: 
+"<kommune>"
+	"kommune" ? @X #2->0
+: 
+"<:>"
+	":" CLB #3->1
+: 
+"<Ájluovta>"
+	"Ájluokta" N Prop Sem/Plc Sg Gen @>N #4->5
+: 
+"<varresvuodastasjåvnnå>"
+	"varresvuodastasjåvnnå" N Sem/Plc Sg Nom @HNOUN #5->1
+: 
+"<¶>"
+	"¶" CLB #6->1
+:\n
+"<Ájluovta>"
+	"Ájluokta" N Prop Sem/Plc Sg Gen @>N #1->2
+: 
+"<varresvuodastasjåvnnå>"
+	"varresvuodastasjåvnnå" N Sem/Plc Sg Nom @HNOUN #2->0
+: 
+"<¶>"
+	"¶" CLB #3->2
+:\n
+"<Ájluovta>"
+	"Ájluokta" N Prop Sem/Plc Sg Gen @>N #1->2
+: 
+"<varresvuodastasjåvnnå>"
+	"varresvuodastasjåvnnå" N Sem/Plc Sg Nom @SUBJ> #2->3
+: 
+"<l>"
+	"liehket" <mv> V IV Ind Prs Sg3 Clt @FMV #3->0
+: 
+"<dahppasin>"
+	"dahpas" A Sg Ine @<ADVL #4->3
+	"dahppasin" Adv @<ADVL #4->3
+	"dahppasit" <mv> V IV Gram/3syll Ind Prt Pl3 @FMV #4->3
+: 
+"<gå>"
+	"gå" CS @CVP #5->7
+: 
+"<miján>"
+	"mån" Pron Pers Pl1 Ine <hab> @ADVL> #6->7
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FS-<ADVL #7->4
+: 
+"<giesseloahpe>"
+	"giesseloahpe" N Sem/Time Sg Nom <ext> @<SUBJ #8->7
+: 
+"<moarmesmáno>"
+	"moarmesmánno" N Sem/Time Pl Nom @<SPRED #9->7
+	"moarmesmánno" N Sem/Time Sg Gen @>A #9->7
+: 
+"<28.>"
+	"28" A Arab Ord Attr @>N #10->11
+: 
+"<biejves>"
+	"biejvve" N Sem/Plc_Time Sg Ela @<ADVL #11->7
+	"biejvve" N Sem/Plc_Time Sg Gen PxSg3 @>N #11->7
+: 
+"<biehtsemáno>"
+	"biehtsemánno" N Sem/Time Pl Nom @<ADVL #12->7
+	"biehtsemánno" N Sem/Time Sg Gen @>A #12->7
+: 
+"<10.>"
+	"10" A Arab Ord Attr @>N #13->14
+: 
+"<bæjvváj>"
+	"biejvve" N Sem/Plc_Time Sg Ill @<ADVL #14->7
+"<.>"
+	"." CLB #15->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Jus>"
+	"jus" CS @CVP #1->2
+: 
+"<sidá>"
+	"sihtat" <mv> V TV Ind Prs Sg2 @FS-ADVL> #2->9
+: 
+"<varresvuodasujttárijn>"
+	"varresvuodasujttár" N Sem/Hum Gram/r Pl Ine @<ADVL #3->2
+	"varresvuodasujttár" N Sem/Hum Gram/r Sg Com @<ADVL #3->2
+: 
+"<ságastijt>"
+	"ságastijt" ? @X #4->0
+: 
+"<máhtá>"
+	"máhttet" <aux> V TV Ind Prs Sg2 @FAUX #5->0
+: 
+"<aktijvuodav>"
+	"aktijvuohta" N Sem/Plc-abstr_Rel_State Sg Acc @<OBJ #6->2
+: 
+"<Gásluovta>"
+	"Gásluokta" N Prop Sem/Plc Sg Gen @>N #7->8
+: 
+"<varresvuodastasjåvnåjn>"
+	"varresvuodastasjåvnnå" N Sem/Plc Pl Ine @ADVL> #8->9
+	"varresvuodastasjåvnnå" N Sem/Plc Sg Com @ADVL> #8->9
+: 
+"<válldet>"
+	"válldet" <mv> V TV Inf @IMV #9->5
+: 
+"<telefåvnån>"
+	"telefåvnnå" N Sem/Obj-el Sg Ine @<ADVL #10->9
+: 
+"<75 77 56 50>"
+	"75 77 56 50" Num Arab TEL @<ADVL #11->9
+"</>"
+	"/" PUNCT MIDDLE #12->13
+: 
+"<907 31 813>"
+	"907 31 813" Num Arab TEL @<ADVL #13->9
+"<.>"
+	"." CLB #14->5
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Jus>"
+	"jus" CS @CVP #1->2
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg2 @FS-ADVL> #2->8
+	"liehket" <mv> V IV Ind Prs Sg3 @FS-ADVL> #2->8
+: 
+"<iesselissan>"
+	"iesselis" A Ess @<SPRED #3->2
+: 
+"<máhtá>"
+	"máhttet" <aux> V TV Ind Prs Sg2 @FAUX #4->0
+: 
+"<aktijvuodav>"
+	"aktijvuohta" N Sem/Plc-abstr_Rel_State Sg Acc @OBJ> #5->8
+: 
+"<Gásluovta>"
+	"Gásluokta" N Prop Sem/Plc Sg Gen @>N #6->7
+: 
+"<dálkudiddjekåntåvråjn>"
+	"kontåvrrå" N Err/Orth Sem/Buildpart_Plc Pl Ine @ADVL> #7->8
+		"dálkudiddje" N Sem/Hum Gram/NomAg Cmp/SgGen Cmp #7->8
+	"kontåvrrå" N Err/Orth Sem/Buildpart_Plc Sg Com @ADVL> #7->8
+		"dálkudiddje" N Sem/Hum Gram/NomAg Cmp/SgGen Cmp #7->8
+	"kontåvrrå" N Err/Orth Sem/Buildpart_Plc Pl Ine @ADVL> #7->8
+		"dálkudiddje" N Sem/Hum Gram/NomAg Cmp/SgNom Cmp #7->8
+	"kontåvrrå" N Err/Orth Sem/Buildpart_Plc Sg Com @ADVL> #7->8
+		"dálkudiddje" N Sem/Hum Gram/NomAg Cmp/SgNom Cmp #7->8
+: 
+"<válldet>"
+	"válldet" <mv> V TV Inf @IMV #8->4
+: 
+"<telefåvnån>"
+	"telefåvnnå" N Sem/Obj-el Sg Ine @<ADVL #9->8
+: 
+"<75 77 56 40>"
+	"75 77 56 40" Num Arab TEL @<ADVL #10->8
+: 
+"<jali>"
+	"jali" CC @CNP #11->10
+: 
+"<Ájluovta>"
+	"Ájluokta" N Prop Sem/Plc Sg Gen @>N #12->13
+: 
+"<dálkudiddjekåntåvråjn>"
+	"kontåvrrå" N Err/Orth Sem/Buildpart_Plc Pl Ine @<ADVL #13->10
+		"dálkudiddje" N Sem/Hum Gram/NomAg Cmp/SgGen Cmp #13->10
+	"kontåvrrå" N Err/Orth Sem/Buildpart_Plc Sg Com @<ADVL #13->10
+		"dálkudiddje" N Sem/Hum Gram/NomAg Cmp/SgGen Cmp #13->10
+	"kontåvrrå" N Err/Orth Sem/Buildpart_Plc Pl Ine @<ADVL #13->10
+		"dálkudiddje" N Sem/Hum Gram/NomAg Cmp/SgNom Cmp #13->10
+	"kontåvrrå" N Err/Orth Sem/Buildpart_Plc Sg Com @<ADVL #13->10
+		"dálkudiddje" N Sem/Hum Gram/NomAg Cmp/SgNom Cmp #13->10
+: 
+"<telefåvnån>"
+	"telefåvnnå" N Sem/Obj-el Sg Ine @<ADVL #14->8
+: 
+"<75 78 57 70>"
+	"75 78 57 70" Num Arab TEL @<ADVL #15->8
+"<.>"
+	"." CLB #16->4
+: 
+"<Tsaggeiedne>"
+	"tsaggeieddne" N Sem/Hum Sg Gen @>N #1->3
+	"tsaggeieddne" N Sem/Hum Pl Nom @SUBJ> #1->3
+: 
+"<viehkev>"
+	"viehkke" N Sem/Dummytag Sg Acc @OBJ> #2->3
+: 
+"<jåvså>"
+	"jåksåt" <mv> V TV Imprt Sg2 @FMV #3->0
+	"jåksåt" <mv> V TV Ind Prs Sg2 @FMV #3->0
+: 
+"<idja->"
+	"idja" N Sem/Time Cmp/SgNom Cmp/SplitR Cmp @>N #4->5
+: 
+"<biejvve>"
+	"biejvve" N Sem/Plc_Time Sg Nom @<SUBJ #5->3
+"<,>"
+	"," CLB #6->5
+: 
+"<máhta>"
+	"máhtta" N Sem/Dummytag Pl Nom @<SUBJ #7->5
+: 
+"<sujna>"
+	"sån" Pron Pers Sg3 Com @<ADVL #8->7
+	"sån" Pron Pers Sg3 Ine @<ADVL #8->7
+: 
+"<aktijvuodav>"
+	"aktijvuohta" N Sem/Plc-abstr_Rel_State Sg Acc @OBJ> #9->10
+: 
+"<válldet>"
+	"válldet" <mv> V TV Inf @IMV #10->3
+: 
+"<dálkudiddjeváktan>"
+	"vákta" N Sem/Hum Ess @<OPRED #11->9
+		"dálkudiddje" N Sem/Hum Gram/NomAg Cmp/SgGen Cmp #11->9
+	"vákta" N Sem/Hum Ess @<OPRED #11->9
+		"dálkudiddje" N Sem/Hum Gram/NomAg Cmp/SgNom Cmp #11->9
+: 
+"<telefåvnån>"
+	"telefåvnnå" N Sem/Obj-el Sg Ine @<ADVL #12->10
+: 
+"<75 77 02 02>"
+	"75 77 02 02" Num Arab TEL @<ADVL #13->10
+"<.>"
+	"." CLB #14->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

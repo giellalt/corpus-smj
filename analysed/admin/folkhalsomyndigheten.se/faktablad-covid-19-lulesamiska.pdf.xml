@@ -1,0 +1,975 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="swe"/><wordcount>285</wordcount><conversion_status type="standard"/><availability><license type="standard"/></availability><multilingual/><origFileName>https://www.folkhalsomyndigheten.se/contentassets/a3ef104aac204dac8370b26574a8d543/faktablad-covid-19-lulesamiska.pdf</origFileName><parallel_text xml:lang="fin" location="faktablad-covid-19-finska.pdf"/><parallel_text xml:lang="fit" location="faktablad-covid-19-mienkali.pdf"/><parallel_text xml:lang="sma" location="faktablad-covid-19-sydsamiska.pdf"/><parallel_text xml:lang="sme" location="faktablad-covid-19-nordsamiska.pdf"/><parallel_text xml:lang="swe" location="allmant-om-covid-19.pdf"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Åda>"
+	"ådå" A Err/Orth Attr @>N #1->3
+: 
+"<coronavirusa>"
+	"coronavirusa" ? @X #2->0
+: 
+"<hárráj>"
+	"hárre" N G3 Sem/Ani-fish Sg Ill @<ADVL #3->2
+	"hárre" N Sem/Ani-fish Sg Ill @<ADVL #3->2
+	"hárráj" Po @ADVL #3->2
+: 
+"<ja>"
+	"ja" CC @CNP #4->3
+: 
+"<covid-19>"
+	"covid-19" N Sem/State-sick ACR Pl Nom @HNOUN #5->3
+	"covid-19" N Sem/State-sick ACR Sg Nom @HNOUN #5->3
+: 
+"<skibádahka>"
+	"skibádahka" N Sem/Dummytag Sg Nom @HNOUN #6->5
+: 
+"<¶>"
+	"¶" CLB #7->3
+:\n
+"<Javllamáno>"
+	"javllamánno" N Sem/Time Pl Nom @HNOUN #1->3
+	"javllamánno" N Sem/Time Sg Gen @>P #1->3
+: 
+"<2019>"
+	"2019" Num Arab Sem/Year Sg Gen @>P #2->3
+: 
+"<rájes>"
+	"rájes" Po @ADVL #3->4
+: 
+"<oabblu>"
+	"oabblu" ? @X #4->0
+: 
+"<ådå>"
+	"ådå" N Sem/Time ABBR Gram/IAbbr Pl Nom @<ADVL #5->1
+: 
+"<coronavirus>"
+	"coronavirus" ? @X #6->0
+: 
+"<väráldin>"
+	"værált" N Sem/Plc Sg Ine @<ADVL #7->1
+"<.>"
+	"." CLB #8->3
+: 
+"<Skibádahka>"
+	"skibádahka" N Sem/Dummytag Sg Nom @SUBJ> #1->5
+: 
+"<majt>"
+	"mij" Pron Rel Pl Acc @OBJ> #2->4
+: 
+"<virus>"
+	"virus" N Sem/Dummytag Sg Nom @SUBJ> #3->4
+: 
+"<dahká>"
+	"dahkat" <mv> V TV Ind Prs Sg3 @FS-N< #4->1
+: 
+"<l>"
+	"liehket" <aux> V IV Ind Prs Sg3 Clt @FAUX #5->0
+: 
+"<oadtjum>"
+	"oadtjot" <mv> V TV PrfPrc @IMV #6->5
+: 
+"<namáv>"
+	"namma" N Sem/Cat Sg Acc @<OBJ #7->6
+: 
+"<covid-19>"
+	"covid-19" N Sem/State-sick ACR Pl Nom @<SUBJ #8->5
+	"covid-19" N Sem/State-sick ACR Sg Nom @<SUBJ #8->5
+"<.>"
+	"." CLB #9->5
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Ienemusá>"
+	"ienep" Ex/A Der/Superl A Pl Nom @X #1->0
+: 
+"<gähppadit>"
+	"gæhppadit" Adv @<ADVL #2->2
+: 
+"<skihppaji>"
+	"skihppaji" ? @X #3->0
+:  
+"<¶>"
+	"¶" CLB #4->4
+:\n
+"<Ienemusá>"
+	"ienep" Ex/A Der/Superl A Pl Nom @X #1->0
+	"ienep" Ex/A Der/Superl A Sg Gen @X #1->0
+: 
+"<gähppadit>"
+	"gæhppadit" Adv @ADVL> #2->8
+: 
+"<skihppaji>"
+	"skihppaji" ? @X #3->0
+: 
+"<gåssåsijn>"
+	"gåsås" N Sem/State-sick Pl Ine @X #4->0
+	"gåsås" N Sem/State-sick Sg Com @X #4->0
+: 
+"<ja>"
+	"ja" CC @CNP #5->4
+: 
+"<feberijn>"
+	"fiebar" N Err/Orth Sem/State-sick Sg Com @<ADVL #6->6
+: 
+"<mij>"
+	"mij" Pron Rel Sg Nom @SUBJ> #7->8
+: 
+"<vássá>"
+	"vásset" <mv> V IV Ind Prs Sg3 @FS-N< #8->6
+: 
+"<ietjastis>"
+	"iesj" Pron Refl Sg Ela PxSg3 @<ADVL #9->8
+"<,>"
+	"," CLB #10->11
+: 
+"<valla>"
+	"valla" CC @CVP #11->8
+: 
+"<muhtema>"
+	"muhtem" Pron Indef Pl Nom @X #12->0
+	"muhtem" Pron Indef Sg Gen @X #12->0
+: 
+"<tjavgga>"
+	"tjavgga" Adv @<ADVL #13->8
+: 
+"<skihppaji>"
+	"skihppaji" ? @X #14->0
+: 
+"<vuojŋŋamvájvij>"
+	"vájvve" N Sem/State Pl Com @<ADVL #15->8
+		"vuojŋŋat" Ex/V TV Der/NomAct N Cmp/SgNom Cmp #15->8
+	"vájvve" N Sem/State Pl Gen @>N #15->8
+		"vuojŋŋat" Ex/V TV Der/NomAct N Cmp/SgNom Cmp #15->8
+: 
+"<ja>"
+	"ja" CC @CNP #16->15
+: 
+"<giehpesvuolsjijn>"
+	"giehpesvuolssje" N Sem/State-sick Sg Com @<ADVL #17->15
+"<.>"
+	"." CLB #18->18
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Virus>"
+	"virus" N Sem/Dummytag Sg Nom @SUBJ> #1->2
+: 
+"<såhpu>"
+	"soahpot" <mv> V TV Ind Prs Sg3 @FMV #2->0
+: 
+"<lahka>"
+	"lahka" Adv @<ADVL #3->2
+: 
+"<aktavuodajn>"
+	"aktavuohta" N Sem/Plc-abstr Pl Ine @<ADVL #4->2
+	"aktavuohta" N Sem/Plc-abstr Sg Com @<ADVL #4->2
+: 
+"<skihpa>"
+	"skibás" A Attr @>N #5->6
+: 
+"<ulmutjijn>"
+	"ulmusj" N Sem/Hum Pl Ine @<ADVL #6->2
+	"ulmusj" N Sem/Hum Sg Com @<ADVL #6->2
+: 
+"<jali>"
+	"jali" CC @CVP #7->8
+: 
+"<gå>"
+	"gå" CS @CVP #8->9
+: 
+"<gåsså>"
+	"gåssåt" <mv> V IV Ind Prs Sg3 @FS-<ADVL #9->2
+: 
+"<jali>"
+	"jali" CC @CVP #10->9
+: 
+"<gassná>"
+	"gassnet" <mv> V IV Ind Prs Sg3 @FS-<ADVL #11->9
+"<,>"
+	"," CLB #12->10
+: 
+"<nåv>"
+	"nåvti" Adv Sh @ADVL> #13->14
+: 
+"<gåhtjodum>"
+	"gåhttjot" Ex/V Ex/TV Der/PassL <mv> V IV PrfPrc Sh @IMV #14->11
+: 
+"<gåjgudissoahpom>"
+	"gåjgudissoahpom" ? @X #15->0
+"<.>"
+	"." CLB #16->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Symtoma>"
+	"symptåvmmå" N Err/Orth Sem/State-sick Pl Nom @SUBJ> #1->2
+: 
+"<li>"
+	"liehket" <mv> V IV Ind Prs Pl3 @FMV #2->0
+: 
+"<álu>"
+	"álu" Adv @<ADVL #3->2
+: 
+"<gähppada>"
+	"gæhppat" A Pl Nom @<SPRED #4->2
+: 
+"<ja>"
+	"ja" CC @CVP #5->2
+: 
+"<båhti>"
+	"boahtet" <mv> V IV Ind Prs Pl3 @FMV #6->2
+: 
+"<dábálattjat>"
+	"dábálattjat" Adv @<ADVL #7->6
+: 
+"<bájkoj>"
+	"bájkoj" Adv @<ADVL #8->6
+: 
+"<vihtta>"
+	"vihtta" Num Sg Nom @SUBJ> #9->14
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Sg Gen @>P #10->11
+: 
+"<maŋŋel>"
+	"maŋŋel" Po @<ADVL #11->6
+: 
+"<gå>"
+	"gå" CS @CNP #12->11
+: 
+"<ulmusj>"
+	"ulmusj" N Sem/Hum Sg Nom @SUBJ> #13->14
+: 
+"<la>"
+	"liehket" <aux> V IV Ind Prs Sg3 @FS-<ADVL #14->6
+: 
+"<såhpum>"
+	"soahpot" <mv> V TV PrfPrc @FS-IMV #15->14
+"<.>"
+	"." CLB #16->2
+: 
+"<Valla>"
+	"valla" CC @CVP #1->3
+: 
+"<symtoma>"
+	"symptåvmmå" N Err/Orth Sem/State-sick Pl Nom @SUBJ> #2->3
+: 
+"<máhtti>"
+	"máhttet" <aux> V TV Ind Prs Pl3 @FAUX #3->0
+: 
+"<aj>"
+	"aj" Adv @ADVL> #4->5
+: 
+"<badjánit>"
+	"badjánit" <mv> V IV Gram/3syll Inf @IMV #5->3
+: 
+"<åvdebut>"
+	"åvdebut" Adv @<ADVL #6->5
+: 
+"<jali>"
+	"jali" CC @CNP #7->6
+: 
+"<maŋebut>"
+	"maŋebut" Adv @<ADVL #8->6
+: 
+"<gå>"
+	"gå" CS @CNP #9->9
+: 
+"<vihtta>"
+	"vihtta" Num Sg Nom @<SUBJ #10->3
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Sg Gen @COMP-CS< #11->9
+"<.>"
+	"." CLB #12->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Covid-19>"
+	"covid-19" N Sem/State-sick ACR Sg Nom @SUBJ> #1->2
+: 
+"<vaddá>"
+	"vaddet" <mv> V TV Ind Prs Sg3 @FMV #2->0
+: 
+"<gájkkásasj>"
+	"gájkkásasj" A Attr @>N #3->4
+: 
+"<skibádakdåbdov>"
+	"dåbddo" N Sem/Perc-emo Sg Acc @<OBJ #4->2
+		"skibádahka" N Sem/Dummytag Cmp/SgNom Cmp #4->2
+: 
+"<avtajn>"
+	"akta" Num Pl Ine @<ADVL #5->2
+	"akta" Num Sg Com @<ADVL #5->2
+: 
+"<jali>"
+	"jali" CC @CNP #6->5
+: 
+"<måttijn>"
+	"moadda" Pron Indef Pl Ine @<ADVL #7->5
+	"moadda" Pron Indef Sg Com @<ADVL #7->5
+: 
+"<symtomajs>"
+	"symptåvmmå" N Err/Orth Sem/State-sick Pl Ela @<ADVL #8->2
+: 
+"<vuollelin>"
+	"vuollelin" Adv @<ADVL #9->2
+"<:>"
+	":" CLB #10->2
+: 
+"<>"
+	"" ? @X #11->0
+: 
+"<gåsos>"
+	"gåsås" N Err/Orth Sem/State-sick Sg Nom @SUBJ> #12->29
+: 
+"<>"
+	"" ? @X #13->0
+: 
+"<feber>"
+	"fiebar" N Err/Orth Sem/State-sick Sg Nom @SUBJ> #14->29
+: 
+"<>"
+	"" ? @X #15->0
+: 
+"<vuojŋŋamvájve>"
+	"vájvve" N Sem/State Pl Nom @SUBJ> #16->29
+		"vuojŋŋat" Ex/V TV Der/NomAct N Cmp/SgNom Cmp #16->29
+: 
+"<>"
+	"" ? @X #17->0
+: 
+"<snuohpa>"
+	"snuohpa" N Sem/Dummytag Sg Nom @SUBJ> #18->29
+: 
+"<>"
+	"" ? @X #19->0
+: 
+"<baktjasa>"
+	"baktjasa" ? @X #20->0
+: 
+"<tjiebedin>"
+	"tjiebet" N Sem/Body Ess @ADVL> #21->29
+	"tjiebet" N Sem/Body Sg Ine @ADVL> #21->29
+: 
+"<>"
+	"" ? @X #22->0
+: 
+"<oajvveluottudak>"
+	"oajvveluottudahka" N Sem/Dummytag Sg Nom @SUBJ> #23->29
+: 
+"<>"
+	"" ? @X #24->0
+: 
+"<diehkko->"
+	"diehkko" N Sem/Body Cmp/SgNom Cmp/SplitR Cmp @>N #25->27
+: 
+"<ja>"
+	"ja" CC @CNP #26->25
+: 
+"<ladásluottudak>"
+	"luottudahka" N Sem/Dummytag Sg Nom @SUBJ> #27->29
+		"ladás" N Sem/Body Cmp/SgNom Cmp #27->29
+: 
+"<>"
+	"" ? @X #28->0
+: 
+"<måjdås>"
+	"måjddåt" Ex/V IV Der/st <mv> V Gram/3syll Ind Prs Sg3 @FMV #29->2
+:  
+"<¶>"
+	"¶" CLB #30->2
+:\n
+"<Vuorrasa>"
+	"vuoras" A Sem/Hum Pl Nom @SUBJ> #1->3
+: 
+"<dávk>"
+	"dávk" Adv @ADVL> #2->3
+: 
+"<oattjotji>"
+	"oadtjot" <mv> V TV Pot Pl3 @FMV #3->0
+: 
+"<tjavgap>"
+	"tjavgap" A Gram/Comp Attr @>N #4->5
+: 
+"<skibádagáv>"
+	"skibádahka" N Sem/Dummytag Sg Acc @<OBJ #5->3
+:  
+"<¶>"
+	"¶" CLB #6->3
+:\n
+"<Muhtem>"
+	"muhtem" Pron Indef Attr @>N #1->2
+: 
+"<ulmutja>"
+	"ulmusj" N Sem/Hum Pl Nom @SUBJ> #2->3
+: 
+"<oadtju>"
+	"oadtjot" <mv> V TV Ind Prs Sg3 @FMV #3->0
+: 
+"<tjavgap>"
+	"tjavgap" A Gram/Comp Attr @>A #4->5
+: 
+"<vájvijt>"
+	"vájvve" A Pl Acc @<OBJ #5->3
+	"vájvve" N Sem/State Pl Acc @<OBJ #5->3
+"<,>"
+	"," CLB #6->7
+: 
+"<nåv gåk>"
+	"nåv gåk" CS @CVP #7->0
+: 
+"<vuojŋŋamvájvijt>"
+	"vájvve" N Sem/State Pl Acc @<OBJ #8->8
+		"vuojŋŋat" Ex/V TV Der/NomAct N Cmp/SgNom Cmp #8->8
+: 
+"<ja>"
+	"ja" CC @CNP #9->8
+: 
+"<giehpesvuolsjev>"
+	"giehpesvuolssje" N Sem/State-sick Sg Acc @<OBJ #10->10
+"<.>"
+	"." CLB #11->3
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Ienemusá>"
+	"ienep" Ex/A Der/Superl A Pl Nom @SUBJ> #1->6
+: 
+"<gejs>"
+	"guhti" Pron Rel Pl Ela @ADVL> #2->3
+: 
+"<oadtju>"
+	"oadtjot" <mv> V TV ImprtII Sg2 @FS-N< #3->1
+	"oadtjot" <mv> V TV Ind Prs Pl3 @FS-N< #3->1
+	"oadtjot" <mv> V TV Ind Prs Sg3 @FS-N< #3->1
+	"oadtjot" <mv> V TV Ind Prt Sg2 @FS-N< #3->1
+: 
+"<tjavgap>"
+	"tjavgap" A Gram/Comp Attr @>N #4->5
+: 
+"<skibádagáv>"
+	"skibádahka" N Sem/Dummytag Sg Acc @<OBJ #5->3
+: 
+"<li>"
+	"liehket" <mv> V IV Ind Prs Pl3 @FMV #6->0
+: 
+"<vuorrasap>"
+	"vuoras" Ex/A Sem/Hum Der/Comp A Attr @>N #7->8
+: 
+"<ulmutja>"
+	"ulmusj" N Sem/Hum Sg Gen @X #8->0
+: 
+"<badjel>"
+	"badjel" Adv @>Num #9->10
+	"badjel" Po @>Num #9->10
+	"badjel" Pr @>Num #9->10
+: 
+"<80>"
+	"80" Num Arab Sg Nom @<SPRED #10->6
+: 
+"<jage>"
+	"jahke" N Sem/Time Sg Gen @P< #11->9
+"<.>"
+	"." CLB #12->6
+: 
+"<Ulmutja>"
+	"ulmusj" N Sem/Hum Pl Nom @SUBJ> #1->10
+: 
+"<aj>"
+	"aj" Adv @ADVL> #2->13
+	"aj" Pcle @PCLE #2->13
+: 
+"<guhkesájggásasj>"
+	"guhkesájggásasj" A Attr @>N #3->4
+: 
+"<tsåhke->"
+	"tsåhke" N Sem/Body Cmp/SgNom Cmp/SplitR Cmp @>N #4->8
+: 
+"<ja>"
+	"ja" CC @CNP #5->4
+: 
+"<giehpesskibádagáj>"
+	"skibádahka" N Sem/Dummytag Pl Gen @>N #6->4
+		"giehpes" N Sem/Body Cmp/SgNom Cmp #6->4
+: 
+"<jali>"
+	"jali" CC @CVP #7->10
+: 
+"<ulmutja>"
+	"ulmusj" N Sem/Hum Pl Nom @SUBJ> #8->10
+: 
+"<bårredávdajn>"
+	"bårredávdda" N Sem/State-sick Pl Ine @ADVL> #9->13
+	"bårredávdda" N Sem/State-sick Sg Com @ADVL> #9->13
+: 
+"<máhtti>"
+	"máhttet" <aux> V TV Ind Prs Pl3 @FAUX #10->0
+: 
+"<tjavgap>"
+	"tjavgap" A Gram/Comp Attr @>N #11->12
+: 
+"<skibádagáv>"
+	"skibádahka" N Sem/Dummytag Sg Acc @OBJ> #12->13
+: 
+"<oadtjot>"
+	"oadtjot" <mv> V TV Inf @IMV #13->10
+:  
+"<¶>"
+	"¶" CLB #14->10
+:\n
+"<Ájnas>"
+	"ájnas" A Attr @>N #1->2
+: 
+"<telefåvnnånummara>"
+	"nummar" N Sem/Sign Pl Nom @SUBJ> #2->4
+		"telefåvnnå" N Sem/Obj-el Cmp/SgNom Cmp #2->4
+: 
+"<>"
+	"" ? @X #3->0
+: 
+"<Riŋŋgi>"
+	"riŋŋgit" <mv> V TV Ind Prs Sg3 @FMV #4->0
+: 
+"<113 13>"
+	"113 13" Num Arab TEL @<ADVL #5->4
+: 
+"<gájkkásasj>"
+	"gájkkásasj" A Attr @>N #6->8
+: 
+"<gátjálvisájda>"
+	"gátjálvisájda" ? @X #7->0
+: 
+"<covid-19hárráj>"
+	"hárre" N G3 Sem/Ani-fish Sg Ill @<ADVL #8->4
+		"covid-19" N Sem/State-sick ACR Err/Orth Cmp #8->4
+	"hárre" N Sem/Ani-fish Sg Ill @<ADVL #8->4
+		"covid-19" N Sem/State-sick ACR Err/Orth Cmp #8->4
+"<.>"
+	"." CLB #9->4
+"<>"
+	"" ? @X #1->0
+: 
+"<Jus>"
+	"jus" CS @CVP #2->4
+: 
+"<dån>"
+	"dån" Pron Pers Sg2 Nom @SUBJ> #3->4
+: 
+"<i>"
+	"ij" <aux> V IV Neg Ind Prs Sg2 @FS-ADVL> #4->9
+: 
+"<bierggi>"
+	"bierggit" <mv> V TV Ind ConNeg @FS-IMV #5->4
+: 
+"<ietjassujtujn>"
+	"ietjassujtujn" ? @X #6->0
+: 
+"<hejman>"
+	"hæjmma" N Sem/Plc Sg Ine @<ADVL #7->5
+: 
+"<de>"
+	"de" CC @CVP #8->4
+: 
+"<galga>"
+	"galggat" <mv> V IV Ind Prs Sg2 @FMV #9->0
+: 
+"<riŋŋgittelefåvnnånummarav>"
+	"riŋŋgittelefåvnnånummarav" ? @X #10->0
+: 
+"<1177>"
+	"1177" Num Arab Sem/Year Sg Gen @<ADVL #11->9
+: 
+"<skihpasujttorádevaddemij>"
+	"vaddet" Ex/V TV Der/NomAct N Sg Ill @<ADVL #12->9
+		"ráde" N Sem/Org_Prod-cogn Cmp/SgGen Cmp #12->9
+			"sujtto" N Sem/Act_Domain Cmp/SgNom Cmp #12->9
+				"skibás" A Cmp/Attr Cmp #12->9
+	"vaddet" Ex/V TV Der/NomAct N Sg Ill @<ADVL #12->9
+		"ráde" N Sem/Org_Prod-cogn Cmp/SgNom Cmp #12->9
+			"sujtto" N Sem/Act_Domain Cmp/SgNom Cmp #12->9
+				"skibás" A Cmp/Attr Cmp #12->9
+"<.>"
+	"." CLB #13->9
+"<>"
+	"" ? @X #1->0
+: 
+"<Hägganihtte>"
+	"nihttet" Ex/V TV Der/NomAg N Pl Nom @SUBJ> #2->4
+		"hægga" N Sem/Ani_Body-abstr_Hum Cmp/SgNom Cmp #2->4
+	"nihttet" Ex/V TV Der/NomAg N Sg Gen @>N #2->4
+		"hægga" N Sem/Ani_Body-abstr_Hum Cmp/SgNom Cmp #2->4
+	"nihttet" Ex/V TV Der/NomAg N Sg Nom @SUBJ> #2->4
+		"hægga" N Sem/Ani_Body-abstr_Hum Cmp/SgNom Cmp #2->4
+	"nihttet" V TV PrsPrc @X #2->4
+		"hægga" N Sem/Ani_Body-abstr_Hum Cmp/SgNom Cmp #2->4
+: 
+"<vidjurijn>"
+	"vidjor" N Err/Orth Sem/Dummytag Pl Ine @ADVL> #3->4
+	"vidjor" N Err/Orth Sem/Dummytag Sg Com @ADVL> #3->4
+	"vijor" N Sem/Dummytag Pl Ine @ADVL> #3->4
+	"vijor" N Sem/Dummytag Sg Com @ADVL> #3->4
+: 
+"<riŋŋgi>"
+	"riŋŋgit" <mv> V TV Ind Prs Sg3 @FMV #4->0
+: 
+"<112>"
+	"112" Num Arab Sem/ID @<ADVL #5->4
+"<.>"
+	"." CLB #6->4
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Ájggeguovddelis>"
+	"ájggeguovddelis" A Attr @>N #1->2
+: 
+"<diededibme>"
+	"diededibme" N Sem/Act Gram/NomAct Sg Nom @HNOUN #2->0
+"</>"
+	"/" PUNCT MIDDLE #3->4
+: 
+"<Aktuell>"
+	"Aktuell" ? @X #4->0
+: 
+"<information>"
+	"information" ? @X #5->0
+"</>"
+	"/" PUNCT MIDDLE #6->7
+: 
+"<ja>"
+	"ja" CC @CNP #7->5
+: 
+"<vásstádus>"
+	"vásstádus" N Sem/Prod-ling Sg Nom @HNOUN #8->2
+: 
+"<iemelagásj>"
+	"iemelagásj" ? @X #9->0
+: 
+"<gatjálvisájda>"
+	"gatjálvis" N Sem/Prod-ling Pl Ill @<ADVL #10->8
+: 
+"<www.folkhalsomyndigheten.se/>"
+	"www.folkhalsomyndigheten.se/" URL #11->11
+: 
+"<covid-19>"
+	"covid-19" N Sem/State-sick ACR Pl Nom @HNOUN #12->10
+	"covid-19" N Sem/State-sick ACR Sg Nom @HNOUN #12->10
+:  
+"<¶>"
+	"¶" CLB #13->2
+:\n
+"<Gietjav>"
+	"giehtja" Num Sg Acc @OBJ> #1->3
+	"giehtja" Num Sg Nom @SUBJ> #1->3
+: 
+"<álkkes>"
+	"álkke" A Sg Ela @ADVL> #2->3
+: 
+"<bagádusá>"
+	"bagádit" <mv> V TV Gram/3syll ImprtII Pl3 @FMV #3->0
+: 
+"<suoddjitjit>"
+	"suoddjit" V TV Sup @<ADVL #4->3
+: 
+"<ietjat>"
+	"iesj" Pron Refl Sg Acc PxSg2 @-F<OBJ #5->4
+: 
+"<ja>"
+	"ja" CC @CNP #6->5
+: 
+"<iehtjádijt>"
+	"ietjá" Pron Indef Pl Acc @-F<OBJ #7->5
+"<:>"
+	":" CLB #8->3
+: 
+"<1.>"
+	"1" A Arab Ord Attr @X #9->0
+:  
+"<¶>"
+	"¶" CLB #10->3
+:\n
+"<Åro>"
+	"årrot" <mv> V IV Imprt Sg2 @FMV #1->0
+: 
+"<hejman>"
+	"hæjmma" N Sem/Plc Sg Ine @<ADVL #2->1
+: 
+"<jus>"
+	"jus" CS @CVP #3->4
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg2 @FS-<ADVL #4->1
+	"liehket" <mv> V IV Ind Prs Sg3 @FS-<ADVL #4->1
+: 
+"<skibás>"
+	"skibás" A Sg Nom @<SPRED #5->4
+: 
+"<jali>"
+	"jali" CC @CVP #6->4
+: 
+"<dåbdå>"
+	"dåbddåt" Hom1 <mv> V TV Ind Prs Sg2 @FS-<ADVL #7->4
+: 
+"<giehppis>"
+	"giehppe" A Attr @>N #8->9
+: 
+"<symtomajt>"
+	"symptåvmmå" N Err/Orth Sem/State-sick Pl Acc @<OBJ #9->7
+: 
+"<nåv gåk>"
+	"nåv gåk" CS @CVP #10->0
+: 
+"<tjiebetbáktjasijt>"
+	"bávtjas" N Sem/Perc-phys Pl Acc @<OBJ #11->11
+		"tjiebet" N Sem/Body Cmp/SgNom Cmp #11->11
+"<,>"
+	"," CLB #12->6
+: 
+"<gåssåsav>"
+	"gåsås" N Sem/State-sick Sg Acc @<OBJ #13->11
+: 
+"<jali>"
+	"jali" CC @CNP #14->13
+: 
+"<snuobav>"
+	"snuohpa" N Sem/Dummytag Sg Acc @<OBJ #15->11
+"<.>"
+	"." CLB #16->1
+: 
+"<Åro>"
+	"årrot" <mv> V IV Imprt Sg2 @FMV #1->0
+: 
+"<hejman>"
+	"hæjmma" N Sem/Plc Sg Ine @<ADVL #2->1
+: 
+"<binnemusát>"
+	"binnemusát" Adv @<ADVL #3->1
+: 
+"<48>"
+	"48" Num Arab Sem/ID @>N #4->1
+	"48" Num Arab Sg Nom @<ADVL #4->1
+: 
+"<tijma>"
+	"tijmma" N Sem/Measr_Time Sg Gen @>P #5->6
+: 
+"<maŋŋel>"
+	"maŋŋel" Po @<ADVL #6->1
+: 
+"<gå>"
+	"gå" CS @CVP #7->8
+: 
+"<la>"
+	"liehket" <aux> V IV Ind Prs Sg2 @FS-<ADVL #8->1
+	"liehket" <aux> V IV Ind Prs Sg3 @FS-<ADVL #8->1
+: 
+"<varresin>"
+	"varresin" ? @X #9->0
+: 
+"<sjaddam>"
+	"sjaddat" <mv> V IV PrfPrc @FS-IMV #10->8
+"<.>"
+	"." CLB #11->1
+"<2.>"
+	"2" A Arab Ord Attr @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Basá>"
+	"bassat" <mv> V TV Imprt Sg2 @FMV #1->0
+: 
+"<giedajt>"
+	"giehta" N Sem/Body Pl Acc @<OBJ #2->1
+: 
+"<dájvvalakkoj>"
+	"dájvvalakkoj" Adv @<ADVL #3->1
+: 
+"<sájbujn>"
+	"sájbbo" N Sem/Substnc Sg Com @<ADVL #4->1
+: 
+"<ja>"
+	"ja" CC @CNP #5->4
+: 
+"<liegga>"
+	"liekkas" A Attr @>N #6->7
+: 
+"<tjátjijn>"
+	"tjáhtje" N Sem/Plc_Substnc_Wthr Pl Ine @<ADVL #7->4
+	"tjáhtje" N Sem/Plc_Substnc_Wthr Sg Com @<ADVL #7->4
+: 
+"<binnemusát>"
+	"binnemusát" Adv @<ADVL #8->1
+: 
+"<20>"
+	"20" Num Arab Sem/Time-clock Sg Nom @<ADVL #9->1
+	"20" Num Arab Sem/ID @>N #9->1
+	"20" Num Arab Sem/Time-clock Pl Nom @>N #9->1
+	"20" Num Arab Sem/Time-clock Sg Gen @>N #9->1
+	"20" Num Arab Sg Nom @<ADVL #9->1
+: 
+"<sekunda>"
+	"sekunnda" N Sem/Measr_Time Sg Gen @Num< #10->10
+"<.>"
+	"." CLB #11->1
+"<3.>"
+	"3" A Arab Ord Attr @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Ane>"
+	"adnet" <mv> V TV Imprt Sg2 @FMV #1->0
+: 
+"<giehtasprijtav>"
+	"sprijtta" N Sem/Drink Sg Acc @<OBJ #2->1
+		"giehta" N Sem/Body Cmp/SgNom Cmp #2->1
+: 
+"<gå>"
+	"gå" CS @CVP #3->4
+: 
+"<ij>"
+	"ij" <aux> V IV Neg Ind Prs Sg3 @FS-<ADVL #4->1
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs ConNeg @FS-IMV #5->4
+: 
+"<máhttelis>"
+	"máhttelis" A Attr @>N #6->7
+: 
+"<giedajt>"
+	"giehta" N Sem/Body Pl Acc @<OBJ #7->5
+: 
+"<basssat>"
+	"basssat" ? @X #8->0
+"<.>"
+	"." CLB #9->1
+"<4.>"
+	"4" A Arab Ord Attr @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Várri>"
+	"várrit" <mv> V TV Imprt Sg2 @FMV #1->0
+: 
+"<láhka>"
+	"láhka" N Sem/Rule Sg Nom @<SUBJ #2->3
+	"láhkka" N Sem/Dummytag Pl Nom @<SUBJ #2->3
+	"láhkka" N Sem/Dummytag Sg Gen @>N #2->3
+: 
+"<aktavuodas>"
+	"aktavuohta" N Sem/Plc-abstr Sg Acc PxSg3 @<OBJ #3->1
+	"aktavuohta" N Sem/Plc-abstr Sg Ela @<ADVL #3->1
+	"aktavuohta" N Sem/Plc-abstr Sg Gen PxSg3 @>N #3->1
+: 
+"<skihpa>"
+	"skibás" A Attr @>N #4->5
+: 
+"<ulmutjij>"
+	"ulmusj" N Sem/Hum Pl Com @<ADVL #5->1
+	"ulmusj" N Sem/Hum Sg Ill @<ADVL #5->1
+"<.>"
+	"." CLB #6->1
+"<5.>"
+	"5" A Arab Ord Attr @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Ale>"
+	"ij" <aux> V IV Neg Imprt Sg2 @FAUX #1->0
+: 
+"<duohtada>"
+	"duohtadit" <mv> V TV Gram/3syll Imprt ConNeg @IMV #2->1
+: 
+"<tjalmijt>"
+	"tjalmme" N Sem/Body Pl Acc @<OBJ #3->2
+"<,>"
+	"," CLB #4->3
+: 
+"<njunjev>"
+	"njunnje" N Sem/Body_Plc Sg Acc @<OBJ #5->3
+: 
+"<jali>"
+	"jali" CC @CNP #6->5
+: 
+"<njálmev>"
+	"njálmme" N Sem/Body Sg Acc @<OBJ #7->3
+"<.>"
+	"." CLB #8->1
+"<6.>"
+	"6" A Arab Ord Attr @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Gåså>"
+	"gåssåt" <mv> V IV Imprt Sg2 @FMV #1->0
+: 
+"<ja>"
+	"ja" CC @CVP #2->1
+: 
+"<gasne>"
+	"gassnet" <mv> V IV Imprt Sg2 @FMV #3->1
+: 
+"<giehtagávvaj>"
+	"giehtagávva" N Sem/Body Sg Ill @<ADVL #4->3
+: 
+"<jali>"
+	"jali" CC @CNP #5->4
+: 
+"<páhpernjunnjesigárdan>"
+	"páhpernjunnjesigárdan" ? @X #6->0
+"<.>"
+	"." CLB #7->1
+"<7.>"
+	"7" A Arab Ord Attr @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Ale>"
+	"ij" <aux> V IV Neg Imprt Sg2 @FAUX #1->0
+: 
+"<guossida>"
+	"guossidit" <mv> V TV Gram/3syll Imprt ConNeg @IMV #2->1
+: 
+"<vuorrasijt>"
+	"vuoras" A Sem/Hum Pl Acc @<OBJ #3->2
+: 
+"<jus>"
+	"jus" CS @CVP #4->5
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg2 @FS-<ADVL #5->2
+	"liehket" <mv> V IV Ind Prs Sg3 @FS-<ADVL #5->2
+: 
+"<skibás>"
+	"skibás" A Sg Nom @<SPRED #6->5
+: 
+"<jali>"
+	"jali" CC @CVP #7->5
+: 
+"<dujna>"
+	"dån" Pron Pers Sg2 Ine <hab> @ADVL> #8->9
+: 
+"<li>"
+	"liehket" <mv> V IV Ind Prs Pl3 @FMV #9->1
+: 
+"<skibádaksymtoma>"
+	"symptåvmmå" N Err/Orth Sem/State-sick Pl Nom <ext> @<SUBJ #10->9
+		"skibádahka" N Sem/Dummytag Cmp/SgNom Cmp #10->9
+	"symptåvmmå" N Err/Orth Sem/State-sick Sg Nom <ext> @<SUBJ #10->9
+		"skibádahka" N Sem/Dummytag Cmp/SgNom Cmp #10->9
+"<.>"
+	"." CLB #11->1
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

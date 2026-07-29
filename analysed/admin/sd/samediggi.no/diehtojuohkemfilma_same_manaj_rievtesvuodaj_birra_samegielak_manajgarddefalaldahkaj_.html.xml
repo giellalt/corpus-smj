@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>Diehtojuohkemfilma sáme mánáj rievtesvuodaj birra sámegielak mánájgárddefálaldahkaj  - Sámedigge</title><genre code="admin"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="nob"/><year>2021</year><wordcount>45</wordcount><conversion_status type="standard"/><availability><free/></availability><multilingual/><origFileName>https://sametinget.no/maanagierte/bievnesefilmh-saemien-maanaj-reaktaj-bijre-saemiengieleldh-faalenassese/?sprak=15</origFileName><parallel_text xml:lang="nob" location="informasjonsfilmer_om_samiske_barns_rettigheter_til_samiskspraklig_barnehagetilbud.html"/><parallel_text xml:lang="sme" location="diehtojuohkinfilmmat_sami_manaid_vuoigatvuodaid_birra_samegielat_manaidgardefalaldahkii.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Diehtojuohkemfilma>"
+	"filmma" N Sem/Prod-vis Sg Gen @>N #1->3
+		"diehtojuohkem" N Sem/Txt Gram/NomAct Cmp/SgNom Cmp #1->3
+	"filmma" N Sem/Prod-vis Pl Nom @HNOUN #1->3
+		"diehtojuohkem" N Sem/Txt Gram/NomAct Cmp/SgNom Cmp #1->3
+: 
+"<sáme>"
+	"sáme" A Attr @>N #2->3
+: 
+"<mánáj>"
+	"mánná" N Sem/Hum Pl Com @<ADVL #3->4
+	"mánná" N Sem/Hum Pl Gen @>N #3->4
+: 
+"<rievtesvuodaj>"
+	"rievtesvuohta" N Sem/Rule Pl Gen @>P #4->5
+: 
+"<birra>"
+	"birra" Po @ADVL #5->0
+: 
+"<sámegielak>"
+	"sámegielak" A Sem/Hum Attr @>N #6->7
+: 
+"<mánájgárddefálaldahkaj>"
+	"fálaldahka" N Sem/Prod-cogn Sg Ill @<ADVL #7->1
+		"mánájgárdde" N Sem/Org Cmp/SgNom Cmp #7->1
+: 
+"<¶>"
+	"¶" CLB #8->5
+:\n
+"<Sámedigge>"
+	"Sámedigge" N Prop Sem/Org Sg Nom @SUBJ> #1->2
+: 
+"<l>"
+	"liehket" <aux> V IV Ind Prs Sg3 Clt @FAUX #2->0
+: 
+"<dájt>"
+	"dát" Pron Dem Pl Acc Attr @>N #3->4
+: 
+"<diehtojuohkemfilmajt>"
+	"filmma" N Sem/Prod-vis Pl Acc @OBJ> #4->5
+		"diehtojuohkem" N Sem/Txt Gram/NomAct Cmp/SgNom Cmp #4->5
+: 
+"<dahkam>"
+	"dahkat" <mv> V TV PrfPrc @IMV #5->2
+: 
+"<mij>"
+	"mij" Pron Rel Sg Nom @SUBJ> #6->7
+: 
+"<guosská>"
+	"guosskat" <mv> V IV Ind Prs Sg3 @FS-N< #7->4
+: 
+"<makkir>"
+	"makkir" Pron Rel Sg Nom @SUBJ> #8->12
+: 
+"<rievtesvuoda>"
+	"rievtesvuohta" N Sem/Rule Pl Nom @SUBJ> #9->12
+	"rievtesvuohta" N Sem/Rule Sg Gen @>N #9->12
+: 
+"<sáme>"
+	"sáme" A Attr @>N #10->11
+: 
+"<mánájn>"
+	"mánná" N Sem/Hum Pl Ine @ADVL> #11->12
+: 
+"<la>"
+	"liehket" <mv> V IV Ind Prs Sg3 @FS-N< #12->7
+: 
+"<sámegielak>"
+	"sámegielak" A Sem/Hum Sg Nom @<SPRED #13->12
+: 
+"<fálaldahkaj>"
+	"fálaldahka" N Sem/Prod-cogn Sg Ill @<ADVL #14->12
+"<.>"
+	"." CLB #15->2
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Diehtojuohkem>"
+	"diehtojuohkem" N Sem/Txt Gram/NomAct Sg Nom @SUBJ> #1->0
+: 
+"<sáme>"
+	"sáme" A Attr @>N #2->3
+: 
+"<mánáj>"
+	"mánná" N Sem/Hum Pl Gen @>N #3->4
+: 
+"<rievtesvuodaj>"
+	"rievtesvuohta" N Sem/Rule Pl Gen @>P #4->5
+: 
+"<hárráj>"
+	"hárráj" Po @ADVL> #5->5
+: 
+"<mij>"
+	"mij" Pron Rel Sg Nom @SUBJ> #6->7
+: 
+"<guosská>"
+	"guosskat" <mv> V IV Ind Prs Sg3 @FS-N< #7->4
+: 
+"<sámegielak>"
+	"sámegielak" A Sem/Hum Attr @>N #8->9
+: 
+"<mánájgárddefálaldahkaj>"
+	"fálaldahka" N Sem/Prod-cogn Sg Ill @<ADVL #9->7
+		"mánájgárdde" N Sem/Org Cmp/SgNom Cmp #9->7
+"<,>"
+	"," CLB #10->9
+: 
+"<hiebaduvvam>"
+	"hiebaduvvat" Ex/V IV Der/NomAct N Sg Nom @<SUBJ #11->7
+	"hiebaduvvat" V IV Actio Nom @X #11->7
+	"hiebaduvvat" <mv> V IV PrfPrc @IMV #11->7
+: 
+"<sáme>"
+	"sáme" A Attr @>N #12->13
+: 
+"<mánáj>"
+	"mánná" N Sem/Hum Pl Gen @>N #13->14
+: 
+"<æjgádijda>"
+	"æjgát" N Sem/Hum Pl Ill @<ADVL #14->11
+"<:>"
+	":" CLB #15->1
+: 
+"<¶>"
+	"¶" CLB #16->1
+:\n
+"<Diehtojuohkem>"
+	"diehtojuohkem" N Sem/Txt Gram/NomAct Sg Nom @HNOUN #1->0
+: 
+"<sáme>"
+	"sáme" A Attr @>N #2->3
+: 
+"<mánáj>"
+	"mánná" N Sem/Hum Pl Com @<ADVL #3->1
+	"mánná" N Sem/Hum Pl Gen @>N #3->1
+: 
+"<rievtesvuodaj>"
+	"rievtesvuohta" N Sem/Rule Pl Gen @>P #4->5
+: 
+"<hárráj>"
+	"hárráj" Po @ADVL> #5->5
+: 
+"<mij>"
+	"mij" Pron Rel Sg Nom @SUBJ> #6->7
+: 
+"<guosská>"
+	"guosskat" <mv> V IV Ind Prs Sg3 @FS-N< #7->4
+: 
+"<sámegielak>"
+	"sámegielak" A Sem/Hum Attr @>N #8->9
+: 
+"<mánájgárddefálaldahkaj>"
+	"fálaldahka" N Sem/Prod-cogn Sg Ill @<ADVL #9->7
+		"mánájgárdde" N Sem/Org Cmp/SgNom Cmp #9->7
+"<,>"
+	"," CLB #10->9
+: 
+"<hiebaduvvam>"
+	"hiebaduvvat" Ex/V IV Der/NomAct N Sg Nom @<SUBJ #11->12
+	"hiebaduvvat" V IV Actio Nom @>N #11->12
+: 
+"<mánájgárddeæjgádijda>"
+	"æjgát" N Sem/Hum Pl Ill @<ADVL #12->7
+		"mánájgárdde" N Sem/Org Cmp/SgNom Cmp #12->7
+"</>"
+	"/" PUNCT MIDDLE #13->14
+"<mánájgárdijda>"
+	"mánájgárdde" N Sem/Org Pl Ill @<ADVL #14->11
+"<:>"
+	":" CLB #15->1
+: 
+"<¶>"
+	"¶" CLB #16->1
+:\n
+
+]]></dependency></body></document>

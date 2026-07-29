@@ -1,0 +1,254 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>73</wordcount><conversion_status type="standard"/><availability><free/></availability><multilingual/><origFileName>http://www.samedigge.no/layout/set/print/Valgga-ja-jienastuslaahkuj/Kampanjeside/Belludaga-Valggabarggoguojme/Jaahtotjala-Samediggevalga-njuolgadusaj-rievddama-birra</origFileName><parallel_text xml:lang="nob" location="rundskriv-om-endring-i-forskrift-om-valg-til-sametinget.html"/><parallel_text xml:lang="sma" location="tjaalaldahke-jarkelimmien-bijre-mieriedimmesne-veeljemen-birje-saemiedaegkan.html"/><parallel_text xml:lang="sme" location="johtucalus-samediggevalggaid-lahkaasahusa-rievdadusaid-birra.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Jåhtotjála>"
+	"jåhtotjála" N Sem/Txt Sg Nom @X #1->0
+: 
+"<Sámediggeválga>"
+	"válgga" N Sem/Event Sg Gen @>N #2->3
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #2->3
+: 
+"<njuolgadusáj>"
+	"njuolgadus" N Sem/Rule Pl Com @HNOUN #3->1
+	"njuolgadus" N Sem/Rule Pl Gen @>N #3->1
+: 
+"<rievddama>"
+	"rievddam" N Sem/Dummytag Gram/NomAct Sg Gen @>P #4->5
+	"rievddat" V IV Actio Gen @X #4->5
+: 
+"<birra>"
+	"birra" Po @ADVL> #5->5
+: 
+"</>"
+	"/" PUNCT MIDDLE #6->7
+: 
+"<Belludagá>"
+	"belludahka" N Sem/Org Pl Nom @X #7->0
+: 
+"</>"
+	"/" PUNCT MIDDLE #8->9
+"<Válggabarggoguojme>"
+	"barggoguojmme" N Sem/Hum Pl Nom @X #9->0
+		"válgga" N Sem/Event Cmp/SgNom Cmp #9->0
+: 
+"</>"
+	"/" PUNCT MIDDLE #10->11
+: 
+"<Kampanjeside>"
+	"side" N Sem/Dummytag Pl Nom @X #11->0
+		"kampánnja" N Sem/Act Cmp/Unass Cmp #11->0
+	"side" N Sem/Dummytag Sg Nom @X #11->0
+		"kampánnja" N Sem/Act Cmp/Unass Cmp #11->0
+: 
+"</>"
+	"/" PUNCT MIDDLE #12->13
+: 
+"<Válgga>"
+	"válgga" N Sem/Event Sg Nom @X #13->0
+: 
+"<ja>"
+	"ja" CC @CNP #14->13
+: 
+"<jienastuslåhkuj>"
+	"jienastuslåhko" N Sem/Amount Sg Ill @<ADVL #15->3
+: 
+"</>"
+	"/" PUNCT MIDDLE #16->17
+: 
+"<Sámedigge>"
+	"Sámedigge" N Prop Sem/Org Sg Nom @X #17->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #18->19
+: 
+"<Sametinget>"
+	"Sametinget" N Prop Sem/Org Sg Nom @X #19->0
+: 
+"<¶>"
+	"¶" CLB #20->20
+:\n
+"<Jåhtotjála>"
+	"jåhtotjála" N Sem/Txt Sg Nom @X #1->0
+: 
+"<Sámediggeválga>"
+	"válgga" N Sem/Event Sg Gen @>N #2->3
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #2->3
+: 
+"<njuolgadusáj>"
+	"njuolgadus" N Sem/Rule Pl Com @HNOUN #3->1
+	"njuolgadus" N Sem/Rule Pl Gen @>N #3->1
+: 
+"<rievddama>"
+	"rievddam" N Sem/Dummytag Gram/NomAct Sg Gen @>P #4->5
+	"rievddat" V IV Actio Gen @X #4->5
+: 
+"<birra>"
+	"birra" Po @ADVL #5->1
+: 
+"<¶>"
+	"¶" CLB #6->5
+:\n
+"<Jåhtotjála>"
+	"jåhtotjála" N Sem/Txt Sg Nom @SUBJ> #1->0
+: 
+"<Sámediggeválga>"
+	"válgga" N Sem/Event Sg Gen @>N #2->3
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #2->3
+	"válgga" N Sem/Event Pl Nom @SUBJ> #2->3
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #2->3
+: 
+"<njuolgadusáj>"
+	"njuolgadus" N Sem/Rule Pl Gen @>N #3->4
+: 
+"<rievddama>"
+	"rievddam" N Sem/Dummytag Gram/NomAct Sg Gen @>P #4->5
+	"rievddat" V IV Actio Gen @X #4->5
+: 
+"<birra>"
+	"birra" Po @ADVL> #5->14
+: 
+"<–>"
+	"–" PUNCT MIDDLE #6->7
+: 
+"<Diedo>"
+	"diehto" N Sem/Prod-cogn_Txt Pl Nom @SUBJ> #7->8
+	"diehto" N Sem/Prod-cogn_Txt Sg Gen @>N #7->8
+: 
+"<jienastiddjijda>"
+	"jienastiddje" N Sem/Hum Gram/NomAg Pl Ill @ADVL> #8->8
+: 
+"<gudi>"
+	"guhti" Pron Rel Pl Nom @SUBJ> #9->11
+: 
+"<dåssju>"
+	"dåssju" Adv @ADVL> #10->14
+: 
+"<bessi>"
+	"bessat" <aux> V IV Ind Prs Pl3 @FS-N< #11->8
+: 
+"<åvddågiehtaj>"
+	"giehta" N Sem/Body Sg Ill @ADVL> #12->14
+		"åvddå" N Sem/Part_Plc Cmp/SgNom Cmp #12->14
+: 
+"<sámediggeválgajda>"
+	"válgga" N Sem/Event Pl Ill @ADVL> #13->14
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #13->14
+: 
+"<jienastit>"
+	"jienastit" <mv> V TV Gram/3syll Inf @FS-N<IMV #14->11
+"<.>"
+	"." CLB #15->1
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Ådåstuhttem->"
+	"ådåstuhttem" N Sem/Dummytag Gram/NomAct Cmp/SgNom Cmp/SplitR Cmp @>N #1->3
+"<,>"
+	"," CLB #2->1
+: 
+"<háldadim->"
+	"háldadibme" N Sem/Act_Org Gram/NomAct Cmp/SgNom Cmp/SplitR Cmp @>N #3->10
+: 
+"<ja>"
+	"ja" CC @CNP #4->3
+: 
+"<girkkodepartemennta>"
+	"departemænnta" N Sem/Org Err/Orth Sg Nom @SUBJ> #5->6
+		"girkko" N Sem/Build_Org Cmp/SgGen Cmp #5->6
+	"departemænnta" N Sem/Org Err/Orth Sg Nom @SUBJ> #5->6
+		"girkko" N Sem/Build_Org Cmp/SgNom Cmp #5->6
+: 
+"<le>"
+	"liehket" <aux> V IV Ind Prs Sg3 SentInit @FAUX #6->0
+: 
+"<mierredam>"
+	"mierredit" <mv> V TV Gram/3syll PrfPrc @IMV #7->6
+: 
+"<ådå>"
+	"ådå" A Attr @>A #8->9
+: 
+"<nuppát>"
+	"nuppát" A Ord Attr @>N #9->10
+: 
+"<lahtasav>"
+	"ladás" N Sem/Body Sg Acc @<OBJ #10->7
+: 
+"<§ 39>"
+	"§ 39" Num Arab Sem/ID @>N #11->12
+: 
+"<a>"
+	"a" N Sem/Sign ABBR Gram/TAbbr Sg Gen @>N #12->13
+	"a" N Sem/Sign ABBR Gram/TAbbr Sg Nom @<SUBJ #12->13
+: 
+"<njuolgadusán>"
+	"njuolgadus" N Sem/Rule Sg Ine @<ADVL #13->7
+: 
+"<javllamáno>"
+	"javllamánno" N Sem/Time Pl Nom @<ADVL #14->7
+	"javllamánno" N Sem/Time Sg Gen @>A #14->7
+: 
+"<19.>"
+	"19" A Arab Ord Attr @>N #15->16
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Sg Gen @<ADVL #16->7
+: 
+"<2008>"
+	"2008" Num Arab Sem/Year Pl Nom @<ADVL #17->7
+	"2008" Num Arab Sem/Year Sg Nom @<ADVL #17->7
+: 
+"<nr.>"
+	"nr" N Sem/Sign ABBR Gram/TNumAbbr Sg Gen @>Num #18->19
+: 
+"<1480>"
+	"1480" Num Arab Sem/Year Pl Nom @<ADVL #19->7
+	"1480" Num Arab Sem/Year Sg Gen @>N #19->7
+	"1480" Num Arab Sem/Year Sg Nom @<ADVL #19->7
+: 
+"<Sámediggeválga>"
+	"válgga" N Sem/Event Sg Gen @>P #20->21
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #20->21
+: 
+"<birra>"
+	"birra" Po @<ADVL #21->7
+"<.>"
+	"." CLB #22->6
+: 
+"<Rievddam>"
+	"rievddam" N Sem/Dummytag Gram/NomAct Sg Nom @SUBJ> #1->2
+	"rievddat" V IV Actio Nom @X #1->2
+	"rievddat" <mv> V IV PrfPrc @IMV #1->2
+: 
+"<almoduváj>"
+	"almoduvvat" <mv> V IV Ind Prt Sg3 @FMV #2->0
+: 
+"<ja>"
+	"ja" CC @CVP #3->2
+: 
+"<jåhtuj>"
+	"jåhto" N Sem/Process Sg Ill @ADVL> #4->5
+: 
+"<biejaduváj>"
+	"biejaduvvat" <mv> V IV Ind Prt Sg3 @FMV #5->2
+: 
+"<javllamáno>"
+	"javllamánno" N Sem/Time Pl Nom @<ADVL #6->5
+	"javllamánno" N Sem/Time Sg Gen @>A #6->5
+: 
+"<19.>"
+	"19" A Arab Ord Attr @>N #7->8
+: 
+"<biejve>"
+	"biejvve" N Sem/Plc_Time Sg Gen @<ADVL #8->5
+: 
+"<2012>"
+	"2012" Num Arab Sem/Year Pl Nom @<ADVL #9->5
+	"2012" Num Arab Sem/Year Sg Nom @<ADVL #9->5
+"<.>"
+	"." CLB #10->2
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

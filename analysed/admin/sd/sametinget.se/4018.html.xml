@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="swe"/><wordcount>57</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Børre Gaup" email="borre.gaup@uit.no"/><origFileName>http://www.samediggi.se/4018</origFileName><parallel_text xml:lang="sme" location="3324.html"/><parallel_text xml:lang="swe" location="1032.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Sebrudakplánim>"
+	"plánim" N Sem/Dummytag Gram/NomAct Sg Nom @HNOUN #1->0
+		"sebrudahka" N Sem/Org Cmp/SgNom Cmp #1->0
+: 
+"<->"
+	"-" PUNCT MIDDLE #2->3
+: 
+"<Sametinget>"
+	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #3->1
+: 
+"<¶>"
+	"¶" CLB #4->1
+:\n
+"<Sebrudakplánim>"
+	"plánim" N Sem/Dummytag Gram/NomAct Sg Nom @HNOUN #1->0
+		"sebrudahka" N Sem/Org Cmp/SgNom Cmp #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Sámedikken>"
+	"Sámedigge" N Prop Sem/Org Sg Ine <hab> @ADVL> #1->7
+	"sámedigge" N Sem/Build_Org Sg Ine <hab> @ADVL> #1->7
+: 
+"<le>"
+	"liehket" V IV Ind Prs Pl3 SentInit @X #2->0
+	"liehket" V IV Ind Prs Sg2 SentInit @X #2->0
+	"liehket" V IV Ind Prs Sg3 SentInit @X #2->0
+: 
+"<åvdåsvásstádus>"
+	"åvdåsvásstádus" N Sem/Perc-emo Sg Nom @HNOUN #3->1
+: 
+"<sáme>"
+	"sáme" A Attr @>N #4->5
+: 
+"<ássjijs>"
+	"ássje" N Sem/Semcon Pl Ela @ADVL> #5->7
+: 
+"<sebrudakplánimin>"
+	"plánim" N Sem/Dummytag Gram/NomAct Ess @OPRED> #6->7
+		"sebrudahka" N Sem/Org Cmp/SgNom Cmp #6->7
+	"plánim" N Sem/Dummytag Gram/NomAct Sg Ine @ADVL> #6->7
+		"sebrudahka" N Sem/Org Cmp/SgNom Cmp #6->7
+: 
+"<gáhttit>"
+	"gáhttit" <mv> V TV Inf @IMV #7->2
+"<.>"
+	"." CLB #8->8
+: 
+"<Mierkki>"
+	"mierkkit" <mv> V TV Imprt Sg2 @FMV #1->0
+: 
+"<ietjá>"
+	"ietjá" Pron Indef Attr @>N #2->3
+: 
+"<dåjmadiddje>"
+	"dåjmadiddje" N Sem/Hum Gram/NomAg Pl Nom @SUBJ> #3->4
+: 
+"<e>"
+	"ij" <aux> V IV Neg Ind Prs Pl3 @FAUX #4->1
+: 
+"<dávk>"
+	"dávk" Adv @ADVL> #5->9
+: 
+"<sáme>"
+	"sáme" A Attr @>N #6->7
+: 
+"<vuojnov>"
+	"vuojnno" N Sem/Body-abstr_Feat-psych Sg Acc @OBJ> #7->9
+: 
+"<”>"
+	"”" PUNCT RIGHT #8->9
+"<vajálduhtitja>"
+	"vajálduhttet" <mv> V TV Pot ConNeg @IMV #9->4
+"<”>"
+	"”" PUNCT RIGHT #10->9
+"<.>"
+	"." CLB #11->1
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Riektá>"
+	"riektat" <mv> V IV Ind Prs Sg3 @FMV #1->0
+: 
+"<rádedibmáj>"
+	"rádedit" Ex/V IV Gram/3syll Der/NomAct N Sg Ill @<ADVL #2->1
+: 
+"<¶>"
+	"¶" CLB #3->1
+:\n
+"<Sámediggelága>"
+	"láhka" N Sem/Rule Sg Gen @>P #1->2
+		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #1->2
+: 
+"<milta>"
+	"milta" Po @ADVL> #2->6
+: 
+"<sámedikken>"
+	"sámedigge" N Sem/Build_Org Sg Ine <hab> @ADVL> #3->6
+: 
+"<le>"
+	"liehket" V IV Ind Prs Pl3 SentInit @X #4->0
+	"liehket" V IV Ind Prs Sg2 SentInit @X #4->0
+	"liehket" V IV Ind Prs Sg3 SentInit @X #4->0
+: 
+"<välggogisvuohta>"
+	"vælggogisvuohta" N Sem/Dummytag Sg Nom @SUBJ> #5->6
+: 
+"<gáhttit>"
+	"gáhttit" <mv> V TV Inf @IMV #6->4
+:\r 
+"<sáme>"
+	"sáme" A Attr @>N #7->8
+: 
+"<ássjijt>"
+	"ássje" N Sem/Semcon Pl Acc @<OBJ #8->6
+: 
+"<ma>"
+	"mij" Pron Rel Pl Nom @SUBJ> #9->11
+: 
+"<sebrudakplánimij>"
+	"plánim" N Sem/Dummytag Gram/NomAct Sg Ill @ADVL> #10->11
+		"sebrudahka" N Sem/Org Cmp/SgNom Cmp #10->11
+: 
+"<guosski>"
+	"guosskat" <mv> V IV Ind Prs Pl3 @FS-N< #11->8
+"<.>"
+	"." CLB #12->12
+: 
+"<Äládusåssudahka>"
+	"åssudahka" N Sem/Org Sg Nom @SUBJ> #1->4
+		"æládus" N Sem/Domain Cmp/SgNom Cmp #1->4
+: 
+"<juohkka>"
+	"juohkka" Pron Indef Attr @>N #2->3
+: 
+"<jage>"
+	"jahke" N Sem/Time Pl Nom @SUBJ> #3->4
+	"jahke" N Sem/Time Sg Gen @ADVL> #3->4
+: 
+"<vásstet>"
+	"vásstedit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #4->0
+:\r 
+"<ållo>"
+	"ållo" A Attr @>N #5->6
+: 
+"<remissajt>"
+	"remissa" N Sem/Dummytag Pl Acc @<OBJ #6->4
+: 
+"<ma>"
+	"mij" Pron Rel Pl Nom @SUBJ> #7->13
+: 
+"<äládussáj>"
+	"äládussáj" ? @X #8->0
+"<,>"
+	"," CLB #9->8
+: 
+"<birrásij>"
+	"birrásij" ? @X #10->0
+: 
+"<ja>"
+	"ja" CC @CVP #11->4
+: 
+"<sebrudahkaj>"
+	"sebrudahka" N Sem/Org Sg Ill @ADVL> #12->13
+: 
+"<guosski>"
+	"guosskat" <mv> V IV Ind Prs Pl3 @FMV #13->4
+"<.>"
+	"." CLB #14->4
+: 
+"<Gå>"
+	"gå" CS @CVP #1->3
+:\r 
+"<äládusåssudahka>"
+	"åssudahka" N Sem/Org Sg Nom @SUBJ> #2->3
+		"æládus" N Sem/Domain Cmp/SgNom Cmp #2->3
+: 
+"<åvdeduvvá>"
+	"åvdedit" Ex/V Ex/TV Der/PassL <mv> V IV Ind Prs Sg3 @FS-ADVL> #3->13
+: 
+"<de>"
+	"de" CC @CVP #4->3
+: 
+"<Sámedigge>"
+	"Sámedigge" N Prop Sem/Org Sg Nom @SUBJ> #5->7
+: 
+"<boahtteájgen>"
+	"boahtteájgge" N Sem/Time Sg Ine @ADVL> #6->13
+: 
+"<máhttá>"
+	"máhttet" <aux> V TV Ind Prs Sg3 @FAUX #7->0
+: 
+"<ájn>"
+	"ájn" Adv @ADVL> #8->13
+: 
+"<vil>"
+	"vil" Adv @ADVL> #9->13
+: 
+"<ienep>"
+	"ienep" A Gram/Comp Attr @>N #10->11
+: 
+"<åvdåsvásstádusáv>"
+	"åvdåsvásstádus" N Sem/Perc-emo Sg Acc @OBJ> #11->13
+:\r 
+"<sebrudakplánimássjijs>"
+	"ássje" N Sem/Semcon Pl Ela @ADVL> #12->13
+		"plánim" N Sem/Dummytag Gram/NomAct Cmp/SgNom Cmp #12->13
+			"sebrudahka" N Sem/Org Cmp/SgNom Cmp #12->13
+: 
+"<válldet>"
+	"válldet" <mv> V TV Inf @IMV #13->7
+"<.>"
+	"." CLB #14->7
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

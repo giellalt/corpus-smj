@@ -1,0 +1,285 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>JAHKKO</title><genre code="bible"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="nob"/><publChannel><publication><publisher>Samisk Kirkeråd</publisher></publication></publChannel><wordcount>69</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://www.osko.no/index.php?kat_id=221&amp;art_id=268</origFileName><parallel_text xml:lang="nob" location="index.php_kat_id=221_art_id=268.html"/><parallel_text xml:lang="sma" location="index.php_kat_id=221_art_id=268.html"/><parallel_text xml:lang="sme" location="index.php_kat_id=221_art_id=268.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Åhpav>"
+	"oahppat" <mv> V TV Ind Prs Sg1 @FMV #1->0
+"<:>"
+	":" CLB #2->1
+: 
+"<Tjáhtje>"
+	"tjáhtje" N Sem/Plc_Substnc_Wthr Sg Nom @HNOUN #3->1
+: 
+"<¶>"
+	"¶" CLB #4->1
+:\n
+"<Rájadusgåhttjom>"
+	"rájadusgåhttjom" N Sem/Act Gram/NomAct Sg Nom @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Gulldalup>"
+	"gulldalit" <mv> V TV Gram/3syll ImprtII Pl1 @FMV #1->0
+: 
+"<mijá>"
+	"mån" Pron Pers Pl1 Gen @>N #2->3
+: 
+"<Hærrá>"
+	"Hærrá" N Prop Sem/Mal Attr @>N #3->4
+: 
+"<Jesus>"
+	"Jesus" N Prop Sem/Mal Attr @>N #4->5
+: 
+"<Kristusa>"
+	"Kristus" N Prop Sem/Mal Sg Gen @>N #5->6
+: 
+"<gåhttjomav>"
+	"gåhttjom" N Sem/Act Gram/NomAct Sg Acc @<OBJ #6->1
+: 
+"<ájlis>"
+	"ájlis" A Attr @>N #7->8
+: 
+"<gástadusá>"
+	"gástadus" N Sem/Act Sg Gen @>P #8->9
+: 
+"<birra>"
+	"birra" Po @<ADVL #9->1
+"<:>"
+	":" CLB #10->1
+: 
+"<¶>"
+	"¶" CLB #11->1
+:\n
+"<Munji>"
+	"mån" Pron Pers Sg1 Ill @ADVL> #1->8
+: 
+"<le>"
+	"liehket" <aux> V IV Ind Prs Pl3 SentInit @FAUX #2->0
+	"liehket" <aux> V IV Ind Prs Sg2 SentInit @FAUX #2->0
+	"liehket" <aux> V IV Ind Prs Sg3 SentInit @FAUX #2->0
+: 
+"<gájkka>"
+	"gájkka" Pron Indef Sg Nom @<SUBJ #3->2
+: 
+"<fábmo>"
+	"fábmo" N Sem/Feat-phys Sg Nom @<SUBJ #4->2
+: 
+"<almen>"
+	"almme" N Sem/Plc Sg Ine @ADVL> #5->8
+: 
+"<ja>"
+	"ja" CC @CNP #6->5
+: 
+"<ednamin>"
+	"ednam" N Sem/Plc Sg Ine @ADVL> #7->5
+: 
+"<vatteduvvam>"
+	"vaddet" Ex/V Ex/TV Der/PassL <mv> V IV PrfPrc @IMV #8->2
+"<.>"
+	"." CLB #9->2
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Mannit>"
+	"mannat" <mv> V IV Imprt Pl2 @FMV #1->0
+: 
+"<dan diehti>"
+	"dan diehti" Adv @<ADVL #2->1
+: 
+"<gájkajt>"
+	"gájkka" Pron Indef Pl Acc @OBJ> #3->3
+: 
+"<álmmugijt>"
+	"álmmuk" N Sem/Group_Hum Pl Acc @OBJ> #4->4
+: 
+"<åhpadisålmmån>"
+	"ålmåj" N Sem/Hum Ess @<SPRED #5->1
+		"oahppa" Ex/N Sem/Edu Der/Car A Cmp/Attr Cmp #5->1
+	"ålmåj" N Sem/Hum Sg Ine @<ADVL #5->1
+		"oahppa" Ex/N Sem/Edu Der/Car A Cmp/Attr Cmp #5->1
+: 
+"<dagátjit>"
+	"dahkat" V TV Sup @<ADVL #6->1
+"<:>"
+	":" CLB #7->1
+:  
+"<¶>"
+	"¶" CLB #8->1
+:\n
+"<gástadattijn>"
+	"gástadit" V TV Gram/3syll Ger @X #1->0
+: 
+"<sijáv>"
+	"sån" Pron Pers Pl3 Acc @X #2->0
+: 
+"<Áhtje>"
+	"áhttje" N Sem/Hum Pl Nom @X #3->0
+: 
+"<ja>"
+	"ja" CC @CNP #4->3
+: 
+"<Bárne>"
+	"bárnne" N Sem/Hum Pl Nom @X #5->0
+: 
+"<ja>"
+	"ja" CC @CNP #6->5
+: 
+"<Ájlis>"
+	"ájlis" A Attr @>N #7->8
+: 
+"<Vuojŋŋanisá>"
+	"vuojŋŋanis" N Sem/Dummytag Sg Gen @>N #8->9
+: 
+"<namán>"
+	"namma" N Sem/Cat Sg Ine @X #9->0
+:  
+"<¶>"
+	"¶" CLB #10->10
+:\n
+"<ja>"
+	"ja" CC @CVP #1->2
+: 
+"<åhpadihtit>"
+	"åhpadit" <mv> V TV Gram/3syll Imprt Pl2 @FMV #2->0
+: 
+"<sijáv>"
+	"sån" Pron Pers Pl3 Acc @<OBJ #3->2
+: 
+"<gájkka>"
+	"gájkka" Pron Indef Sg Acc @<OBJ #4->2
+: 
+"<mujsta>"
+	"mån" Pron Pers Sg1 Ela @<ADVL #5->2
+: 
+"<vaddem>"
+	"vaddet" Ex/V TV Der/NomAct N Sg Nom @<SUBJ #6->7
+	"vaddet" V TV Actio Nom @>N #6->7
+: 
+"<budájt>"
+	"budá" N Sem/Prod-audio Pl Acc @OBJ> #7->7
+: 
+"<anodit>"
+	"anodit" <mv> V TV Gram/3syll Inf @IMV #8->6
+"<.>"
+	"." CLB #9->2
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Ja>"
+	"ja" CC @CVP #1->3
+: 
+"<mån>"
+	"mån" Pron Pers Sg1 Nom @SUBJ> #2->3
+: 
+"<lev>"
+	"liehket" <mv> V IV Ind Prs Sg1 SentInit @FMV #3->0
+: 
+"<dijá>"
+	"dån" Pron Pers Pl2 Gen @>P #4->5
+: 
+"<lunna>"
+	"lunna" Po @<ADVL #5->3
+: 
+"<gájkajt>"
+	"gájkka" Pron Indef Pl Acc @<OBJ #6->3
+: 
+"<biejvijt>"
+	"biejvve" N Sem/Plc_Time Pl Acc @<ADVL #7->3
+: 
+"<gitta>"
+	"gitta" Adv @>N #8->9
+	"gitta" N Sem/Dummytag Sg Nom @>N #8->9
+: 
+"<værálda>"
+	"værált" N Sem/Plc Pl Nom @<SUBJ #9->10
+	"værált" N Sem/Plc Sg Gen @>N #9->10
+: 
+"<nåhkåmij>"
+	"nåhkåt" Ex/V IV Der/NomAct N Pl Com @<ADVL #10->3
+	"nåhkåt" Ex/V IV Der/NomAct N Sg Ill @<ADVL #10->3
+"<.>"
+	"." CLB #11->3
+"<Meg>"
+	"Meg" ? @X #1->0
+: 
+"<er>"
+	"er" ? @X #2->0
+: 
+"<gitt>"
+	"gitt" Adv @ADVL> #3->3
+: 
+"<all>"
+	"all" N ABBR Gram/IAbbr Pl Nom @X #4->0
+	"all" N ABBR Gram/IAbbr Sg Nom @X #4->0
+: 
+"<makt>"
+	"makt" ? @X #5->0
+: 
+"<i>"
+	"ij" <aux> V IV Neg Ind Prs Sg2 @FAUX #6->0
+: 
+"<himmel>"
+	"himmel" ? @X #7->0
+: 
+"<og>"
+	"og" ? @X #8->0
+: 
+"<på>"
+	"på" ? @X #9->0
+: 
+"<jord>"
+	"jord" ? @X #10->0
+"<.>"
+	"." CLB #11->6
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<(>"
+	"(" PUNCT LEFT #1->2
+: 
+"<Matt>"
+	"Matt" N Prop Sem/Mal Sg Nom @HNOUN #2->0
+	"Matt" N Prop Sem/Obj ABBR Gram/TAbbr Sg Nom @HNOUN #2->0
+: 
+"<28>"
+	"28" Num Arab Sem/ID @X #3->0
+	"28" Num Arab Sem/Time-clock Sg Gen @X #3->0
+"<,>"
+	"," CLB #4->3
+: 
+"<18-20>"
+	"18-20" Num Arab Sem/Time-clock Span Sg Gen @X #5->0
+	"20" Num Arab Sem/Time-clock Sg Gen "<20>" @X #5->0
+		"-" PUNCT MIDDLE "<->" #5->0
+			"18" A Arab Ord Attr CLBfinal "<18>" #5->0
+	"20" Num Arab Sem/Time-clock Sg Gen "<20>" @X #5->0
+		"-" PUNCT MIDDLE "<->" #5->0
+			"18" Num Arab Sem/ID "<18>" #5->0
+	"20" Num Arab Sem/Time-clock Sg Gen "<20>" @X #5->0
+		"-" PUNCT MIDDLE "<->" #5->0
+			"18" Num Arab Sem/Time-clock Pl Nom "<18>" #5->0
+	"20" Num Arab Sem/Time-clock Sg Gen "<20>" @X #5->0
+		"-" PUNCT MIDDLE "<->" #5->0
+			"18" Num Arab Sem/Time-clock Sg Gen "<18>" #5->0
+	"20" Num Arab Sem/Time-clock Sg Gen "<20>" @X #5->0
+		"-" PUNCT MIDDLE "<->" #5->0
+			"18" Num Arab Sem/Time-clock Sg Ill Attr "<18>" #5->0
+	"20" Num Arab Sem/Time-clock Sg Gen "<20>" @X #5->0
+		"-" PUNCT MIDDLE "<->" #5->0
+			"18" Num Arab Sem/Time-clock Sg Ine Attr "<18>" #5->0
+	"20" Num Arab Sem/Time-clock Sg Gen "<20>" @X #5->0
+		"-" PUNCT MIDDLE "<->" #5->0
+			"18" Num Arab Sem/Time-clock Sg Nom "<18>" #5->0
+	"20" Num Arab Sem/Time-clock Sg Gen "<20>" @X #5->0
+		"-" PUNCT MIDDLE "<->" #5->0
+			"18" Num Arab Sg Nom "<18>" #5->0
+"<)>"
+	")" PUNCT RIGHT #6->5
+:  
+"<¶>"
+	"¶" CLB #7->2
+:\n
+
+]]></dependency></body></document>

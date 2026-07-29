@@ -1,0 +1,249 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>59</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/oajvvesisivalldem-skaavllaaasstoajggedoajmma-sad.5408348-99245.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Tysfjord>"
+	"Tysfjord" N Prop Sem/Plc Sg Nom @HNOUN #1->0
+: 
+"<kommune>"
+	"kommune" ? @X #2->0
+: 
+"<:>"
+	":" CLB #3->1
+: 
+"<Oajvvesisiválldem>"
+	"sisiválldem" N Err/Cmp Sem/Dummytag Gram/NomAct Sg Nom @HNOUN #4->1
+		"oajvve" N Sem/Body_Plc-elevate Cmp/SgNom Cmp #4->1
+: 
+"<skåvllåasstoájggedoajmma>"
+	"asstoájggedoajmma" N Sem/Act Sg Nom @HNOUN #5->4
+		"skåvllå" N Sem/Edu_Org Cmp/SgNom Cmp #5->4
+: 
+"<(>"
+	"(" PUNCT LEFT #6->7
+"<SAD>"
+	"Sad" N Prop Sem/Sur Sg Nom @<SPRED #7->5
+"<)>"
+	")" PUNCT RIGHT #8->7
+: 
+"<¶>"
+	"¶" CLB #9->1
+:\n
+"<Oajvvesisiválldem>"
+	"sisiválldem" N Err/Cmp Sem/Dummytag Gram/NomAct Sg Nom @HNOUN #1->0
+		"oajvve" N Sem/Body_Plc-elevate Cmp/SgNom Cmp #1->0
+: 
+"<skåvllåasstoájggedoajmma>"
+	"asstoájggedoajmma" N Sem/Act Sg Nom @HNOUN #2->1
+		"skåvllå" N Sem/Edu_Org Cmp/SgNom Cmp #2->1
+: 
+"<(>"
+	"(" PUNCT LEFT #3->4
+"<SAD>"
+	"Sad" N Prop Sem/Sur Sg Nom @<SPRED #4->2
+"<)>"
+	")" PUNCT RIGHT #5->4
+: 
+"<¶>"
+	"¶" CLB #6->1
+:\n
+"<Divtasvuona>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Gen @>N #1->2
+: 
+"<suohkana>"
+	"suohkan" N Sem/Org Pl Nom @SUBJ> #2->4
+: 
+"<skåvllåasstoájggedåjma>"
+	"asstoájggedoajmma" N Sem/Act Pl Nom @SUBJ> #3->4
+		"skåvllå" N Sem/Edu_Org Cmp/SgNom Cmp #3->4
+: 
+"<álggi>"
+	"álgget" <mv> V IV Ind Prs Pl3 @FMV #4->0
+: 
+"<18.08.2014>"
+	"18.08.2014" Num Arab Sem/Date Pl Nom @<ADVL #5->7
+	"18.08.2014" Num Arab Sem/Date Sg Nom @SUBJ> #5->7
+: 
+"<dáj>"
+	"dát" Pron Dem Pl Com @<ADVL #6->4
+: 
+"<bajkij>"
+	"bajkket" <mv> V IV Ind Prt Sg3 @FMV #7->4
+"<:>"
+	":" CLB #8->4
+: 
+"<¶>"
+	"¶" CLB #9->4
+:\n
+"<Ájluokta>"
+	"Ájluokta" N Prop Sem/Plc Sg Nom @HNOUN #1->0
+: 
+"<skåvllå>"
+	"skåvllå" N Sem/Edu_Org Sg Nom @HNOUN #2->1
+"<,>"
+	"," CLB #3->2
+: 
+"<Ájluovtan>"
+	"Ájluokta" N Prop Sem/Plc Sg Ine @X #4->0
+: 
+"<¶>"
+	"¶" CLB #5->1
+:\n
+"<Gásluokta>"
+	"Gásluokta" N Prop Sem/Plc Sg Nom @HNOUN #1->0
+: 
+"<skåvllå>"
+	"skåvllå" N Sem/Edu_Org Sg Nom @HNOUN #2->1
+"<,>"
+	"," CLB #3->2
+: 
+"<Gásluovtan>"
+	"Gásluokta" N Prop Sem/Plc Sg Ine @X #4->0
+: 
+"<¶>"
+	"¶" CLB #5->1
+:\n
+"<Stuorgiedde>"
+	"Stuorgiedde" N Prop Sem/Plc Sg Nom @>N #1->2
+: 
+"<bajás-sjaddamguovdásj>"
+	"guovdásj" N Sem/Plc Sg Nom @HNOUN #2->0
+		"bajássjaddat" Ex/V Err/Cmp Err/Orth IV Der/NomAct N Cmp/SgNom Cmp #2->0
+"<,>"
+	"," CLB #3->2
+: 
+"<Stuorgietten>"
+	"Stuorgiedde" N Prop Sem/Plc Sg Ine @X #4->0
+: 
+"<¶>"
+	"¶" CLB #5->2
+:\n
+"<Ienep>"
+	"ienep" A Gram/Comp Attr @>N #1->2
+: 
+"<diedojt>"
+	"diehto" N Sem/Prod-cogn_Txt Pl Acc @OBJ> #2->7
+: 
+"<ja>"
+	"ja" CC @CNP #3->2
+: 
+"<åhtsåmsjiemáv>"
+	"sjiebmá" N Sem/Txt Sg Acc @OBJ> #4->2
+		"åhtsåm" N Sem/Dummytag Gram/NomAct Cmp/SgNom Cmp #4->2
+"</>"
+	"/" PUNCT MIDDLE #5->6
+"<skåvev>"
+	"skåvve" N Sem/Obj Sg Acc @OBJ> #6->7
+: 
+"<oattjo>"
+	"oadtjot" <mv> V TV Imprt Sg2 @FMV #7->0
+	"oadtjot" <mv> V TV Ind Prs Sg2 @FMV #7->0
+: 
+"<SAD:an>"
+	"SAD" N Prop Sem/Org ACR Dyn Sg Ine @<ADVL #8->7
+: 
+"<(>"
+	"(" PUNCT LEFT #9->10
+"<skåvllåasstoájggedåjman>"
+	"asstoájggedoajmma" N Sem/Act Sg Ine @<ADVL #10->7
+		"skåvllå" N Sem/Edu_Org Cmp/SgNom Cmp #10->7
+"<)>"
+	")" PUNCT RIGHT #11->10
+"<,>"
+	"," CLB #12->7
+: 
+"<skåvlån>"
+	"skåvllå" N Sem/Edu_Org Sg Ine @<ADVL #13->7
+"<,>"
+	"," CLB #14->13
+: 
+"<Rádevieson>"
+	"viesso" N Sem/Plc Sg Ine @<ADVL #15->7
+		"ráde" N Sem/Org_Prod-cogn Cmp/SgGen Cmp #15->7
+	"viesso" N Sem/Plc Sg Ine @<ADVL #15->7
+		"ráde" N Sem/Org_Prod-cogn Cmp/SgNom Cmp #15->7
+: 
+"<Gásluovtan>"
+	"Gásluokta" N Prop Sem/Plc Sg Ine @<ADVL #16->7
+: 
+"<ja>"
+	"ja" CC @CVP #17->7
+: 
+"<www.tysfjord.kommune.no>"
+	"www.tysfjord.kommune.no" URL #18->18
+: 
+"<Åhtsåmus>"
+	"åhtsåmus" N Sem/Dummytag Sg Nom @SUBJ> #19->21
+: 
+"<sisiválldemij>"
+	"sisiválldem" N Err/Cmp Sem/Dummytag Gram/NomAct Pl Com @ADVL> #20->23
+	"sisiválldem" N Err/Cmp Sem/Dummytag Gram/NomAct Sg Ill @ADVL> #20->23
+: 
+"<máhttá>"
+	"máhttet" <aux> V TV Ind Prs Sg3 @FAUX #21->7
+: 
+"<elektråvnnålattjat>"
+	"elektronihkalasj" A Err/Orth Err/Der Err/Orth Sg Nom PxSg2 @<SUBJ #22->21
+: 
+"<rájaduvvat>"
+	"rájaduvvat" <mv> V IV Inf @IMV #23->21
+"<:>"
+	":" CLB #24->7
+: 
+"<postmottak@tysfjord.kommune.no>"
+	"postmottak@tysfjord.kommune.no" URL #25->25
+: 
+"<Vaj>"
+	"vaj" CC @CNP #26->23
+: 
+"<de>"
+	"de" Adv @ADVL> #27->33
+: 
+"<påvståjn>"
+	"poassta" N Sem/Org_Txt Pl Ine @X #28->0
+	"poassta" N Sem/Org_Txt Sg Com @X #28->0
+"<:>"
+	":" CLB #29->7
+: 
+"<Divtasvuona>"
+	"Divtasvuodna" N Prop Sem/Plc Sg Gen @>N #30->31
+: 
+"<suohkan>"
+	"suohkan" N Sem/Org Sg Nom @SUBJ> #31->35
+"<,>"
+	"," CLB #32->31
+: 
+"<bajás-sjaddam>"
+	"bajássjaddat" Ex/V Err/Cmp Err/Orth IV Der/NomAct N Sg Nom @SUBJ> #33->23
+	"bajássjaddat" V Err/Cmp Err/Orth IV Actio Nom @X #33->23
+	"bajássjaddat" <mv> V Err/Cmp Err/Orth IV PrfPrc @IMV #33->23
+: 
+"<ja>"
+	"ja" CC @CNP #34->33
+: 
+"<åhpadus>"
+	"åhpadit" <mv> V TV Gram/3syll ImprtII Sg3 @FMV #35->7
+: 
+"<poasstaboaksa>"
+	"poasstaboaksa" N Sem/Ctain Sg Nom @SUBJ> #36->40
+: 
+"<104 8591>"
+	"104 8591" Num Arab TEL @>N #37->38
+: 
+"<Gásluokta>"
+	"Gásluokta" N Prop Sem/Plc Sg Nom @SPRED> #38->40
+: 
+"<Åhtsåmmierre>"
+	"mierre" N Sem/Amount_Semcon Sg Nom @SUBJ> #39->40
+		"åhtsåm" N Sem/Dummytag Gram/NomAct Cmp/SgNom Cmp #39->40
+: 
+"<le>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit @FMV #40->7
+: 
+"<01.03.2014>"
+	"01.03.2014" Num Arab Sem/Date Pl Nom @<SPRED #41->40
+	"01.03.2014" Num Arab Sem/Date Sg Nom @<SPRED #41->40
+:  
+"<¶>"
+	"¶" CLB #42->7
+:\n
+
+]]></dependency></body></document>

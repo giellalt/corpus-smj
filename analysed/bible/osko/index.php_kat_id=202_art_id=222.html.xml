@@ -1,0 +1,340 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>JAHKKO</title><genre code="bible"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="nob"/><publChannel><publication><publisher>Samisk Kirkeråd</publisher></publication></publChannel><wordcount>87</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://www.osko.no/index.php?kat_id=202&amp;art_id=222</origFileName><parallel_text xml:lang="nob" location="index.php_kat_id=202_art_id=222.html"/><parallel_text xml:lang="sma" location="index.php_kat_id=202_art_id=222.html"/><parallel_text xml:lang="sme" location="index.php_kat_id=202_art_id=222.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Doajmma>"
+	"doajmma" N Sem/Act Sg Nom @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Sámi>"
+	"Sámi" ? @X #1->0
+: 
+"<girkkoráde>"
+	"girkkoráde" N Sem/Org Sg Nom @HNOUN #2->0
+	"girkkoráde" N Sem/Org Pl Nom @HNOUN #2->0
+: 
+"<¶>"
+	"¶" CLB #3->2
+:\n
+"<Varrudága>"
+	"varrudahka" N Sem/Prod-ling Err/Orth Pl Nom @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Doajmma>"
+	"doajmma" N Sem/Act Sg Nom @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Kristuskránssa>"
+	"kristuskránssa" N Sem/Obj Sg Nom @HNOUN #1->0
+: 
+"<¶>"
+	"¶" CLB #2->1
+:\n
+"<Majna>"
+	"mij" Pron Interr Pl Ine Long @ADVL> #1->4
+	"mij" Pron Interr Sg Com @ADVL> #1->4
+: 
+"<sáme>"
+	"sáme" A Attr @>N #2->3
+: 
+"<girkkoráde>"
+	"girkkoráde" N Sem/Org Sg Nom @SUBJ> #3->4
+: 
+"<barggá>"
+	"barggat" <mv> V TV Ind Prs Sg3 @FMV #4->0
+	"barggát" <mv> V TV Ind Prs Sg3 @FMV #4->0
+"<?>"
+	"?" CLB #5->4
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Sáme>"
+	"sáme" A Attr @>N #1->2
+: 
+"<girkkoráde>"
+	"girkkoráde" N Sem/Org Sg Nom @SUBJ> #2->3
+	"girkkoráde" N Sem/Org Pl Nom @SUBJ> #2->3
+	"girkkoráde" N Sem/Org Sg Gen @>N #2->3
+: 
+"<Vuona>"
+	"Vuodna" N Prop Sem/Plc Sg Gen @>N #3->4
+: 
+"<girkkon>"
+	"girkko" N Sem/Build_Org Sg Ine @ADVL> #4->5
+: 
+"<le>"
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit @FMV #5->0
+: 
+"<Girkkotjåhkanime>"
+	"girkkotjåhkanibme" N Sem/Event Gram/NomAct Pl Nom @<SPRED #6->5
+: 
+"<sáme>"
+	"sáme" A Attr @>N #7->8
+: 
+"<girkkoiellema>"
+	"iellem" N Sem/Time Gram/NomAct Sg Gen @<ADVL #8->5
+		"girkko" N Sem/Build_Org Cmp/SgGen Cmp #8->5
+	"iellem" N Sem/Time Gram/NomAct Sg Gen @<ADVL #8->5
+		"girkko" N Sem/Build_Org Cmp/SgNom Cmp #8->5
+: 
+"<orgádna>"
+	"orgádna" N Sem/Body_Org Sg Nom @<SUBJ #9->5
+"<.>"
+	"." CLB #10->5
+: 
+"<Ráde>"
+	"ráde" N Sem/Org_Prod-cogn Sg Nom @SUBJ> #1->2
+: 
+"<galggá>"
+	"galggat" <aux> V IV Ind Prs Sg3 @FAUX #2->0
+: 
+"<åvdedit>"
+	"åvdedit" <mv> V TV Gram/3syll Inf @IMV #3->2
+"<,>"
+	"," CLB #4->3
+: 
+"<suoddjit>"
+	"suoddjit" <mv> V TV Inf @IMV #5->3
+: 
+"<ja>"
+	"ja" CC @CVP #6->2
+: 
+"<aktidit>"
+	"aktidit" <mv> V TV Gram/3syll Inf @IMV #7->3
+: 
+"<sáme>"
+	"sáme" A Attr @>N #8->9
+: 
+"<girkkoiellemav>"
+	"iellem" N Sem/Time Gram/NomAct Sg Acc @<ADVL #9->7
+		"girkko" N Sem/Build_Org Cmp/SgGen Cmp #9->7
+	"iellem" N Sem/Time Gram/NomAct Sg Acc @<ADVL #9->7
+		"girkko" N Sem/Build_Org Cmp/SgNom Cmp #9->7
+: 
+"<Vuona>"
+	"Vuodna" N Prop Sem/Plc Sg Gen @>N #10->11
+: 
+"<girkkon>"
+	"girkko" N Sem/Build_Org Ess @<OPRED #11->7
+	"girkko" N Sem/Build_Org Sg Ine @<ADVL #11->7
+"<.>"
+	"." CLB #12->2
+: 
+"<Sáme>"
+	"sáme" A Attr @>N #1->2
+: 
+"<girkkoráde>"
+	"girkkoráde" N Sem/Org Sg Nom @SUBJ> #2->4
+: 
+"<bargguj>"
+	"barggo" N Sem/Act_Plc Sg Ill @ADVL> #3->4
+: 
+"<gullu>"
+	"gullut" <mv> V IV Ind Prs Sg3 @FMV #4->0
+: 
+"<gájkka>"
+	"gájkka" Pron Indef Sg Acc @<OBJ #5->4
+: 
+"<ássje>"
+	"ássje" N Sem/Semcon Pl Nom @<SUBJ #6->4
+: 
+"<ma>"
+	"mij" Pron Rel Pl Nom @SUBJ> #7->12
+: 
+"<ráde>"
+	"ráde" N Sem/Org_Prod-cogn Sg Gen @>P #8->9
+: 
+"<milta>"
+	"milta" Po @ADVL> #9->12
+: 
+"<sáme>"
+	"sábme" N Sem/Hum_Lang Pl Nom @SUBJ> #10->12
+: 
+"<girkkoiellemij>"
+	"iellem" N Sem/Time Gram/NomAct Sg Ill @ADVL> #11->12
+		"girkko" N Sem/Build_Org Cmp/SgGen Cmp #11->12
+	"iellem" N Sem/Time Gram/NomAct Sg Ill @ADVL> #11->12
+		"girkko" N Sem/Build_Org Cmp/SgNom Cmp #11->12
+: 
+"<gulluji>"
+	"gullut" <mv> V IV Ind Prs Pl3 @FS-N< #12->6
+"<.>"
+	"." CLB #13->4
+:  
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<->"
+	"-" PUNCT MIDDLE #1->2
+"<Sáme>"
+	"sáme" A Attr @>N #2->3
+: 
+"<girkkoráde>"
+	"girkkoráde" N Sem/Org Sg Nom @SUBJ> #3->4
+: 
+"<åvddånahttá>"
+	"åvddånahttet" <mv> V TV Ind Prs Sg3 @FMV #4->5
+	"åvddånit" Ex/V IV Der/ahtes A Sg Gen @>N #4->5
+: 
+"<jáhkkoåhpadusá>"
+	"åhpadus" N Sem/Edu Sg Gen @>N #5->6
+		"jáhkko" N Sem/Domain Cmp/SgNom Cmp #5->6
+: 
+"<dárbbagijt>"
+	"dárba" N Sem/Dummytag Pl Acc @<OBJ #6->6
+	"dárbbaga" N Sem/Obj Pl Acc @<OBJ #6->6
+"<,>"
+	"," CLB #7->6
+: 
+"<sáme>"
+	"sáme" A Attr @>N #8->9
+: 
+"<sálmajt>"
+	"sálmma" N Sem/Prod-audio_Txt Pl Acc @<OBJ #9->6
+: 
+"<ællástahttá>"
+	"ællát" Ex/V IV Der/st Ex/V Der/ahtes A Sg Gen @>N #10->4
+	"ællát" Ex/V IV Der/stahtte <mv> V Ind Prs Sg3 @FMV #10->4
+"<,>"
+	"," CLB #11->10
+: 
+"<sáme>"
+	"sáme" A Attr @>N #12->13
+: 
+"<liturgijav>"
+	"liturgijja" N Sem/Dummytag Err/Orth Sg Acc @OBJ> #13->14
+: 
+"<dahká>"
+	"dahkat" <mv> V TV Ind Prs Sg3 @FMV #14->4
+"<.>"
+	"." CLB #15->15
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<->"
+	"-" PUNCT MIDDLE #1->2
+"<Sáme>"
+	"sáme" A Attr @>N #2->3
+: 
+"<girkkoráde>"
+	"girkkoráde" N Sem/Org Sg Nom @SUBJ> #3->4
+: 
+"<sihtá>"
+	"sihtat" <aux> V TV Ind Prs Sg3 @FAUX #4->0
+: 
+"<sáme>"
+	"sáme" A Attr @>A #5->8
+: 
+"<nuorajt>"
+	"nuorra" N Sem/Hum Pl Acc @OBJ> #6->7
+: 
+"<åttjudit>"
+	"åttjudit" <mv> V TV Gram/3syll Inf @IMV #7->4
+: 
+"<girkkolasj>"
+	"girkkolasj" A Attr @>N #8->9
+: 
+"<dievnastussaj>"
+	"dievnastus" N Sem/Act Sg Ill @<ADVL #9->7
+"<.>"
+	"." CLB #10->4
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<->"
+	"-" PUNCT MIDDLE #1->2
+"<Sáme>"
+	"sáme" A Attr @>N #2->3
+: 
+"<girkkoráde>"
+	"girkkoráde" N Sem/Org Sg Nom @SUBJ> #3->4
+: 
+"<sihtá>"
+	"sihtat" <aux> V TV Ind Prs Sg3 @FAUX #4->0
+: 
+"<sáme>"
+	"sáme" A Attr @>N #5->6
+: 
+"<girkkoiellemav>"
+	"iellem" N Sem/Time Gram/NomAct Sg Acc @OBJ> #6->7
+		"girkko" N Sem/Build_Org Cmp/SgGen Cmp #6->7
+	"iellem" N Sem/Time Gram/NomAct Sg Acc @OBJ> #6->7
+		"girkko" N Sem/Build_Org Cmp/SgNom Cmp #6->7
+: 
+"<nannit>"
+	"nannit" <mv> V TV Inf @IMV #7->4
+: 
+"<rájáj>"
+	"rádjá" N Sem/Plc-line Pl Gen @>P #8->9
+: 
+"<rastá>"
+	"rastá" Po @<ADVL #9->7
+: 
+"<nuorttarijkaj>"
+	"nuorttarijka" N Sem/Plc Pl Gen @>N #10->11
+: 
+"<lándajn>"
+	"lánnda" N Sem/Dummytag Pl Ine @<ADVL #11->7
+	"lánnda" N Sem/Dummytag Sg Com @<ADVL #11->7
+: 
+"<ja>"
+	"ja" CC @CNP #12->11
+: 
+"<Ruossjan>"
+	"Ruossja" N Prop Sem/Plc Sg Ine @<ADVL #13->11
+"<.>"
+	"." CLB #14->4
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<->"
+	"-" PUNCT MIDDLE #1->2
+"<Sáme>"
+	"sáme" A Attr @>N #2->3
+: 
+"<girkkoráde>"
+	"girkkoráde" N Sem/Org Sg Nom @SUBJ> #3->4
+: 
+"<barggá>"
+	"barggat" <mv> V TV Ind Prs Sg3 @FMV #4->0
+	"barggát" <mv> V TV Ind Prs Sg3 @FMV #4->0
+: 
+"<Girkko>"
+	"girkko" N Sem/Build_Org Sg Gen @>N #5->6
+: 
+"<væráltráde>"
+	"ráde" N Sem/Org_Prod-cogn Sg Gen @>P #6->7
+		"værált" N Sem/Plc Cmp/SgNom Cmp #6->7
+: 
+"<baktu>"
+	"baktu" Po @<ADVL #7->4
+: 
+"<álggoálmmugij>"
+	"álggoálmmuk" N Sem/Group_Hum Sg Ill @<ADVL #8->4
+	"álggoálmmuk" N Sem/Group_Hum Pl Com @<ADVL #8->4
+	"álggoálmmuk" N Sem/Group_Hum Pl Gen @>N #8->4
+: 
+"<åbbå>"
+	"åbbå" A Attr @>N #9->10
+: 
+"<væráldav>"
+	"værált" N Sem/Plc Sg Acc @<OBJ #10->4
+: 
+"<miehtáj>"
+	"miehtáj" Adv @<ADVL #11->4
+"<.>"
+	"." CLB #12->4
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

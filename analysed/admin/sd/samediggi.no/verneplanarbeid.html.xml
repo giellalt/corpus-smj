@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>53</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Biras-areala-ja-kultursuodjaleapmi/Luonddusladdjivuohta/Verneplanarbeid</origFileName><parallel_text xml:lang="nob" location="verneplanarbeid.html"/><parallel_text xml:lang="sma" location="verneplanarbeid.html"/><parallel_text xml:lang="sme" location="verneplanarbeid.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Verneplanarbeid>"
+	"Verneplanarbeid" ? @X #1->0
+: 
+"</>"
+	"/" PUNCT MIDDLE #2->3
+: 
+"<Luondo>"
+	"luonndo" N Sem/Cat_Feat-psych_Plc Sg Gen @>N #3->4
+: 
+"<moattebelakvuohta>"
+	"moattebelakvuohta" N Sem/Dummytag Sg Nom @SUBJ> #4->6
+: 
+"</>"
+	"/" PUNCT MIDDLE #5->6
+: 
+"<Birás>"
+	"birástit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #6->0
+"<,>"
+	"," CLB #7->6
+: 
+"<areálla>"
+	"areálla" N Sem/Plc Sg Nom @<SUBJ #8->6
+: 
+"<ja>"
+	"ja" CC @CNP #9->8
+: 
+"<kultursuodjalus>"
+	"suodjalus" N Sem/Act Sg Nom @<SUBJ #10->8
+		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #10->8
+	"suodjalus" N Sem/Act Sg Nom @<SUBJ #10->8
+		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #10->8
+: 
+"</>"
+	"/" PUNCT MIDDLE #11->12
+: 
+"<Sámedigge>"
+	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #12->6
+: 
+"<->"
+	"-" PUNCT MIDDLE #13->14
+: 
+"<Sametinget>"
+	"Sametinget" N Prop Sem/Org Sg Nom @X #14->0
+: 
+"<¶>"
+	"¶" CLB #15->6
+:\n
+"<Jagen>"
+	"jahke" N Sem/Time Sg Ine @X #1->0
+: 
+"<2010>"
+	"2010" Num Arab Sem/Year Pl Nom @N< #2->1
+	"2010" Num Arab Sem/Year Sg Nom @N< #2->1
+: 
+"<de>"
+	"de" Adv @ADVL> #3->7
+: 
+"<Sámedigge>"
+	"Sámedigge" N Prop Sem/Org Sg Nom @SUBJ> #4->7
+: 
+"<ja>"
+	"ja" CC @CNP #5->4
+: 
+"<Birássuodjalimdepartemænnta>"
+	"departemænnta" N Sem/Org Sg Nom @SUBJ> #6->4
+		"birássuodjalibme" N Sem/Act Gram/NomAct Cmp/SgNom Cmp #6->4
+: 
+"<guorrasijga>"
+	"guorrasit" <mv> V IV Gram/3syll Ind Prt Du3 @FMV #7->0
+: 
+"<konsulterimij>"
+	"konsultierit" Ex/V TV Der/NomAct N Pl Gen @>P #8->9
+: 
+"<baktu>"
+	"baktu" Po @<ADVL #9->7
+: 
+"<álgget>"
+	"álgget" <mv> V IV Inf @IMV #10->7
+: 
+"<bájkálasj>"
+	"bájkálasj" A Attr @>N #11->12
+: 
+"<suodjalimguovloj>"
+	"suodjalimguovllo" N Sem/Plc Pl Gen @>N #12->13
+: 
+"<stivraj>"
+	"stivrra" N Sem/Org Pl Com @<ADVL #13->10
+	"stivrra" N Sem/Org Pl Gen @<ADVL #13->10
+"<,>"
+	"," CLB #14->15
+: 
+"<ma>"
+	"mij" Pron Rel Pl Nom @SUBJ> #15->17
+: 
+"<aj>"
+	"aj" Adv @ADVL> #16->17
+	"aj" Pcle @PCLE #16->17
+: 
+"<nanniji>"
+	"nannit" <mv> V TV Ind Prs Pl3 @FS-N< #17->13
+: 
+"<sáme>"
+	"sáme" A Attr @>N #18->19
+: 
+"<ájrastahttemav>"
+	"ájrastit" Ex/V TV Der/Caus Ex/V Der/NomAct N Sg Acc @<OBJ #19->17
+"<.>"
+	"." CLB #20->7
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Konsultasjåvnnånjuolgadusá>"
+	"njuolgadus" N Sem/Rule Sg Gen @>N #1->2
+		"konsultasjåvnnå" N Sem/Act Cmp/SgNom Cmp #1->2
+: 
+"<suodjalimpládna>"
+	"suodjalimpládna" N Sem/Prod-cogn Sg Nom @SUBJ> #2->3
+: 
+"<bargguj>"
+	"barggat" Ex/V Ex/TV Der/PassS <mv> V IV Ind Prt Sg3 @FMV #3->0
+: 
+"<¶>"
+	"¶" CLB #4->3
+:\n
+"<Sámedigge>"
+	"Sámedigge" N Prop Sem/Org Sg Nom @SUBJ> #1->4
+	"sámedigge" N Sem/Build_Org Sg Nom @SUBJ> #1->4
+: 
+"<ja>"
+	"ja" CC @CNP #2->1
+: 
+"<Birássuodjalimdepartemænnta>"
+	"departemænnta" N Sem/Org Sg Nom @SUBJ> #3->1
+		"birássuodjalibme" N Sem/Act Gram/NomAct Cmp/SgNom Cmp #3->1
+: 
+"<guorrasijga>"
+	"guorrasit" <mv> V IV Gram/3syll Ind Prt Du3 @FMV #4->0
+: 
+"<sjiehtadussaj>"
+	"sjiehtadus" N Sem/Prod-ling Sg Ill @<ADVL #5->4
+: 
+"<konsulterimij>"
+	"konsultierit" Ex/V TV Der/NomAct N Pl Gen @>P #6->7
+: 
+"<baktu>"
+	"baktu" Po @<ADVL #7->4
+: 
+"<suodjalimpládna>"
+	"suodjalimpládna" N Sem/Prod-cogn Sg Nom @<SUBJ #8->4
+: 
+"<bargo>"
+	"barggo" N Sem/Act_Plc Pl Nom @<SUBJ #9->10
+	"barggo" N Sem/Act_Plc Sg Gen @>N #9->10
+: 
+"<njuolgadusájda>"
+	"njuolgadus" N Sem/Rule Pl Ill @<ADVL #10->4
+: 
+"<sáme>"
+	"sáme" A Attr @>N #11->12
+: 
+"<guovlojn>"
+	"guovllo" N Sem/Plc Pl Ine @<ADVL #12->4
+: 
+"<jagen>"
+	"jahke" N Sem/Time Sg Ine @<ADVL #13->4
+: 
+"<2007>"
+	"2007" Num Arab Sem/Year Pl Nom @N< #14->4
+	"2007" Num Arab Sem/Year Sg Gen @<ADVL #14->4
+	"2007" Num Arab Sem/Year Sg Nom @N< #14->4
+"<.>"
+	"." CLB #15->4
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+
+]]></dependency></body></document>

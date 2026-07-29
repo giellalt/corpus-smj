@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf8'?>
+<document xml:lang="smj" id="no_id"><header><title>JAHKKO</title><genre code="bible"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="nob"/><publChannel><publication><publisher>Samisk Kirkeråd</publisher></publication></publChannel><wordcount>76</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://www.osko.no/index.php?kat_id=1&amp;art_id=147</origFileName><parallel_text xml:lang="nob" location="index.php_kat_id=1_art_id=147.html"/><parallel_text xml:lang="sma" location="index.php_kat_id=1_art_id=147.html"/><parallel_text xml:lang="sme" location="index.php_kat_id=1_art_id=147.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Duv>"
+	"dån" Pron Pers Sg2 Gen @>N #1->2
+: 
+"<ájádusá>"
+	"ájádus" N Sem/Prod-cogn Pl Nom @HNOUN #2->0
+: 
+"<¶>"
+	"¶" CLB #3->2
+:\n
+"<Manen>"
+	"mij" Pron Interr Ess @HNOUN #1->0
+: 
+"<konfirmánntan>"
+	"konfirmánnta" N Sem/Hum Ess @X #2->0
+"<?>"
+	"?" CLB #3->1
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Månnå>"
+	"mån" Pron Pers Sg1 Nom Long @SUBJ> #1->3
+: 
+"<dav>"
+	"dat" Pron Dem Sg Acc @OBJ> #2->3
+: 
+"<dagáv>"
+	"dahkat" <mv> V TV Ind Prs Sg1 @FMV #3->0
+: 
+"<danen gå>"
+	"danen gå" CS @CVP #4->5
+: 
+"<le>"
+	"liehket" <mv> V IV Ind Prs Pl3 SentInit @FS-<ADVL #5->3
+	"liehket" <mv> V IV Ind Prs Sg2 SentInit @FS-<ADVL #5->3
+	"liehket" <mv> V IV Ind Prs Sg3 SentInit @FS-<ADVL #5->3
+: 
+"<buorre>"
+	"buorre" A Attr @>N #6->7
+: 
+"<dáhpe>"
+	"dáhpe" N Sem/Rule Sg Nom <ext> @<SUBJ #7->5
+"<.>"
+	"." CLB #8->3
+: 
+"<Ietjam>"
+	"iesj" Pron Refl Sg Acc PxSg1 @OBJ> #1->3
+: 
+"<gáptev>"
+	"gáppte" N Sem/Clth Sg Acc @OBJ> #2->3
+: 
+"<oattjov>"
+	"oadtjot" <mv> V TV Ind Prs Sg1 @FMV #3->0
+"<.>"
+	"." CLB #4->3
+: 
+"<Ja>"
+	"ja" CC @CVP #1->4
+: 
+"<ållo>"
+	"ållo" A Attr @>N #2->3
+: 
+"<fuolkke>"
+	"fuolkke" N Sem/Group_Hum Sg Nom @SUBJ> #3->4
+: 
+"<tjåhkani>"
+	"tjåhkanit" <mv> V IV Gram/3syll Ind Prs Pl3 @FMV #4->0
+: 
+"<konfirmasjåvnnåj>"
+	"konfirmasjåvnnå" N Sem/Event Sg Ill @<ADVL #5->4
+"<.>"
+	"." CLB #6->4
+: 
+"<¶>"
+	"¶" CLB #1->1
+:\n
+"<Karanne>"
+	"Karanne" ? @X #1->0
+: 
+"<14>"
+	"14" Num Arab Sem/ID @>N #2->3
+	"14" Num Arab Sem/Time-clock Pl Nom @>N #2->3
+	"14" Num Arab Sem/Time-clock Sg Gen @>N #2->3
+	"14" Num Arab Sem/Time-clock Sg Nom @HNOUN #2->3
+	"14" Num Arab Sg Nom @HNOUN #2->3
+: 
+"<jage>"
+	"jahke" N Sem/Time Sg Gen @Num< #3->3
+: 
+"<¶>"
+	"¶" CLB #4->4
+:\n
+
+]]></dependency></body></document>
