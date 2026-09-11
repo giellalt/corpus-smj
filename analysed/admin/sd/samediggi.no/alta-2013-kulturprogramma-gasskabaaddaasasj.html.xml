@@ -1,60 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>106</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Rijkajgasskasasj-barggo/Alta-2013/Alta-2013-kulturprogramma-gasskabaaddaasasj</origFileName><parallel_text xml:lang="sma" location="alta-2013-kultuvreprogramme-annjebodts.html"/><parallel_text xml:lang="sme" location="kulturprogramma.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Áltá 2013 kulturprográmma (gasskabåddåsasj) / Áltá 2013 / Rijkajgasskasasj barggo  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>92</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Rijkajgasskasasj-barggo/Alta-2013/Alta-2013-kulturprogramma-gasskabaaddaasasj</origFileName><parallel_text xml:lang="sma" location="alta-2013-kultuvreprogramme-annjebodts.html"/><parallel_text xml:lang="sme" location="kulturprogramma.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Áltá>"
-	"Álltá" N Prop Sem/Plc Sg Gen @>Num #1->2
-: 
-"<2013>"
-	"2013" Num Arab Sem/Year Pl Nom @HNOUN #2->0
-	"2013" Num Arab Sem/Year Sg Nom @HNOUN #2->0
-: 
-"<kulturprográmma>"
-	"prográmma" N Sem/Act_Tool-it Sg Gen @Num< #3->2
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #3->2
-	"prográmma" N Sem/Act_Tool-it Sg Gen @Num< #3->2
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #3->2
-: 
-"<(>"
-	"(" PUNCT LEFT #4->5
-"<gasskabåddåsasj>"
-	"gasskabåddåsasj" A Sg Nom @<SPRED #5->2
-"<)>"
-	")" PUNCT RIGHT #6->12
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Áltá>"
-	"Álltá" N Prop Sem/Plc Sg Gen @>Num #8->9
-: 
-"<2013>"
-	"2013" Num Arab Sem/Year Pl Nom @X #9->0
-	"2013" Num Arab Sem/Year Sg Nom @X #9->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #10->11
-: 
-"<Rijkajgasskasasj>"
-	"rijkajgasskasasj" A Attr @>N #11->12
-: 
-"<barggo>"
-	"barggo" N Sem/Act_Plc Sg Nom @<SPRED #12->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #13->14
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SPRED #14->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #15->16
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @<SPRED #16->0
-: 
-"<¶>"
-	"¶" CLB #17->2
-:\n
-"<Áltá>"
 	"Álltá" N Prop Sem/Plc Sg Gen @>Num #1->2
 : 
 "<2013>"

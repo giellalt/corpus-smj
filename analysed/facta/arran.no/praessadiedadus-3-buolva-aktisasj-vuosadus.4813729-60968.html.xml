@@ -1,52 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>456</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/praessadiedadus-3-buolva-aktisasj-vuosadus.4813729-60968.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Præssadiedadus: 3 buolva aktisasj vuosadus - Árran - julevsáme guovdásj/lulesamisk senter</title><genre code="facta"/><author><unknown/></author><wordcount>445</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/praessadiedadus-3-buolva-aktisasj-vuosadus.4813729-60968.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Præssadiedadus>"
-	"Præssadiedadus" ? @X #1->0
-"<:>"
-	":" CLB #2->8
-: 
-"<3>"
-	"3" Num Arab Sem/Time-clock Sg Gen @>N #3->4
-	"3" Num Arab Sem/ID @>N #3->4
-	"3" Num Arab Sem/Time-clock Pl Nom @>N #3->4
-	"3" Num Arab Sg Nom @SUBJ> #3->4
-	"3" Num Arab Sem/Time-clock Sg Nom @SUBJ> #3->4
-: 
-"<buolva>"
-	"buolvva" N Sem/Body_Group_Hum_Time Sg Gen @X #4->0
-: 
-"<aktisasj>"
-	"aktisasj" A Sg Nom @X #5->0
-: 
-"<vuosadus>"
-	"vuosadus" ? @X #6->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #7->8
-: 
-"<Árran>"
-	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #8->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #9->10
-: 
-"<julevsáme>"
-	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #10->11
-: 
-"<guovdásj>"
-	"guovdásj" N Sem/Plc Sg Nom @X #11->0
-"</>"
-	"/" PUNCT MIDDLE #12->13
-"<lulesamisk>"
-	"lulesamisk" ? @X #13->0
-: 
-"<senter>"
-	"senter" ? @X #14->0
-: 
-"<¶>"
-	"¶" CLB #15->8
-:\n
-"<Præssadiedadus>"
 	"Præssadiedadus" ? @X #1->0
 "<:>"
 	":" CLB #2->2
@@ -1532,7 +1486,6 @@
 "<Petter>"
 	"Petter" N Prop Sem/Mal Sg Nom @<SUBJ #9->4
 : 
-
 "<Dass>"
 	"Dass" ? @X #10->0
 : 
@@ -1583,6 +1536,7 @@
 	"gålgådismánno" N Sem/Time Pl Nom @<ADVL #24->20
 	"gålgådismánno" N Sem/Time Sg Gen @>N #24->20
 : 
+
 "<álgon>"
 	"álggo" N Sem/Time Sg Ine @<ADVL #25->20
 "<.>"

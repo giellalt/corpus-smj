@@ -1,68 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>185</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/AAhpadus/Vuodoskaavlaa-ja-joarkkaskaavlaa/Stipendaj-lasedum-maksomiere-ja-vijdedum-ulmmejuogos-oahppijda-samegielajn-fahkasuorgen</origFileName><parallel_text xml:lang="nob" location="oekte-satser-og-utvidet-maalgruppe-for-stipend-til-elever-med-samisk-i-fagkretsen.html"/><parallel_text xml:lang="sma" location="lissiehtamme-stipendeaaasah-jih-vijriedamme-ulmiedaaehkie-stipendese-learoehkidie-mej-saemien-faagegievlesne.html"/><parallel_text xml:lang="sme" location="stipeanddas-stuorit-maksomearri-ja-eanet-oahppit-olahusjoavkkus-geain-lea-samegiella-fagan..html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Stipendaj lasedum máksomiere ja vijdedum ulmmejuogos oahppijda sámegielajn fáhkasuorgen  / Vuodoskåvlå ja joarkkaskåvlå / Åhpadus / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>166</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/AAhpadus/Vuodoskaavlaa-ja-joarkkaskaavlaa/Stipendaj-lasedum-maksomiere-ja-vijdedum-ulmmejuogos-oahppijda-samegielajn-fahkasuorgen</origFileName><parallel_text xml:lang="nob" location="oekte-satser-og-utvidet-maalgruppe-for-stipend-til-elever-med-samisk-i-fagkretsen.html"/><parallel_text xml:lang="sma" location="lissiehtamme-stipendeaaasah-jih-vijriedamme-ulmiedaaehkie-stipendese-learoehkidie-mej-saemien-faagegievlesne.html"/><parallel_text xml:lang="sme" location="stipeanddas-stuorit-maksomearri-ja-eanet-oahppit-olahusjoavkkus-geain-lea-samegiella-fagan..html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Stipendaj>"
-	"stipænnda" N Sem/Money Pl Com @ADVL> #1->2
-: 
-"<lasedum>"
-	"laseduvvat" <mv> V IV PrfPrc @IMV #2->0
-: 
-"<máksomiere>"
-	"máksomierre" N Sem/Dummytag Pl Nom @SUBJ> #3->15
-	"máksomierre" N Sem/Dummytag Sg Gen @<ADVL #3->15
-: 
-"<ja>"
-	"ja" CC @CNP #4->3
-: 
-"<vijdedum>"
-	"vijdedit" Ex/V Ex/TV Der/PassL <mv> V IV PrfPrc Sh @IMV #5->2
-: 
-"<ulmmejuogos>"
-	"ulmmejuogos" N Sem/Org Sg Nom @SUBJ> #6->15
-: 
-"<oahppijda>"
-	"oahppe" N Sem/Hum Gram/NomAg Pl Ill @<ADVL #7->5
-: 
-"<sámegielajn>"
-	"sámegiella" N Sem/Lang Sg Com @<ADVL #8->5
-	"sámegiella" N Sem/Lang Pl Ine @<ADVL #8->5
-: 
-"<fáhkasuorgen>"
-	"fáhkasuorgge" N Sem/Part Sg Ine @<ADVL #9->5
-: 
-"</>"
-	"/" PUNCT MIDDLE #10->11
-: 
-"<Vuodoskåvlå>"
-	"vuodoskåvllå" N Sem/Build_Edu_Org Pl Nom @SUBJ> #11->15
-: 
-"<ja>"
-	"ja" CC @CNP #12->11
-: 
-"<joarkkaskåvlå>"
-	"joarkkaskåvllå" N Sem/Edu_Org Pl Nom @SUBJ> #13->11
-: 
-"</>"
-	"/" PUNCT MIDDLE #14->15
-: 
-"<Åhpadus>"
-	"åhpadit" <mv> V TV Gram/3syll ImprtII Sg3 @FMV #15->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #16->17
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #17->15
-: 
-"<->"
-	"-" PUNCT MIDDLE #18->19
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #19->0
-: 
-"<¶>"
-	"¶" CLB #20->2
-:\n
-"<Stipendaj>"
 	"stipænnda" N Sem/Money Pl Com @ADVL> #1->2
 : 
 "<lasedum>"

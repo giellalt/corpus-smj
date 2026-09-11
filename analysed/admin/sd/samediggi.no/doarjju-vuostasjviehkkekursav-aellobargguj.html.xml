@@ -1,52 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>136</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Varresvuohta-ja-sosialla/Varresvuohta/Doarjju-vuostasjviehkkekursav-aellobargguj</origFileName><parallel_text xml:lang="nob" location="stoetter-foerstehjelpskurs-for-reindriften.html"/><parallel_text xml:lang="sma" location="voestesviehkiekuvsjem-baaatsose-daaarjohte.html"/><parallel_text xml:lang="sme" location="doarjja-algoveahkkekurssa-doallamii-boazodoalu.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Doarjju vuostasjviehkkekursav ællobargguj / Varresvuohta / Varresvuohta ja sosiálla / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>123</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Varresvuohta-ja-sosialla/Varresvuohta/Doarjju-vuostasjviehkkekursav-aellobargguj</origFileName><parallel_text xml:lang="nob" location="stoetter-foerstehjelpskurs-for-reindriften.html"/><parallel_text xml:lang="sma" location="voestesviehkiekuvsjem-baaatsose-daaarjohte.html"/><parallel_text xml:lang="sme" location="doarjja-algoveahkkekurssa-doallamii-boazodoalu.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Doarjju>"
-	"doarjjot" <mv> V TV ImprtII Sg2 @FMV #1->0
-	"doarjjot" <mv> V TV Ind Prt Sg2 @FMV #1->0
-	"doarjjot" <mv> V TV Ind Prs Pl3 @FMV #1->0
-	"doarjjot" <mv> V TV Ind Prs Sg3 @FMV #1->0
-: 
-"<vuostasjviehkkekursav>"
-	"kurssa" N Sem/Edu Sg Acc @<OBJ #2->1
-		"vuostasjviehkke" N Sem/Act Cmp/SgNom Cmp #2->1
-: 
-"<ællobargguj>"
-	"ællobarggo" N Sem/Domain Sg Ill @<ADVL #3->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Varresvuohta>"
-	"varresvuohta" N Sem/State Sg Nom @<SUBJ #5->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Varresvuohta>"
-	"varresvuohta" N Sem/State Sg Nom @<SUBJ #7->1
-: 
-"<ja>"
-	"ja" CC @CNP #8->7
-: 
-"<sosiálla>"
-	"sosiálla" N Sem/Org Sg Nom @<SUBJ #9->7
-: 
-"</>"
-	"/" PUNCT MIDDLE #10->11
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #11->1
-: 
-"<->"
-	"-" PUNCT MIDDLE #12->13
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #13->0
-: 
-"<¶>"
-	"¶" CLB #14->1
-:\n
-"<Doarjju>"
 	"doarjjot" <mv> V TV ImprtII Sg2 @FMV #1->0
 	"doarjjot" <mv> V TV Ind Prt Sg2 @FMV #1->0
 	"doarjjot" <mv> V TV Ind Prs Pl3 @FMV #1->0

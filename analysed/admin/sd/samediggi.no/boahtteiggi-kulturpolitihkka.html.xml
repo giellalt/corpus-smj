@@ -1,51 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>137</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Boahtteiggi-kulturpolitihkka</origFileName><parallel_text xml:lang="nob" location="framtidas-kulturpolitikk.html"/><parallel_text xml:lang="sma" location="baaetijen-aejkien-kultuvrepolitihke.html"/><parallel_text xml:lang="sme" location="boahtteiggi-kulturpolitihkka.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Boahtteiggi>"
-	"Boahtteiggi" ? @X #1->0
-: 
-"<kulturpolitihkka>"
-	"politihkka" N Sem/Domain Sg Nom @HNOUN #2->0
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #2->0
-	"politihkka" N Sem/Domain Sg Nom @HNOUN #2->0
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #2->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #3->4
-: 
-"<Artikler>"
-	"Artikler" ? @X #4->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #5->6
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #6->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #7->9
-: 
-"</>"
-	"/" PUNCT MIDDLE #8->9
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @HNOUN #9->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #10->11
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #11->9
-: 
-"<->"
-	"-" PUNCT MIDDLE #12->13
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #13->11
-: 
-"<¶>"
-	"¶" CLB #14->2
-:\n
-"<27.>"
+<document xml:lang="smj" id="no_id"><header><title>Boahtteiggi kulturpolitihkka  / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>122</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Boahtteiggi-kulturpolitihkka</origFileName><parallel_text xml:lang="nob" location="framtidas-kulturpolitikk.html"/><parallel_text xml:lang="sma" location="baaetijen-aejkien-kultuvrepolitihke.html"/><parallel_text xml:lang="sme" location="boahtteiggi-kulturpolitihkka.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<27.>"
 	"27" A Arab Ord Attr @X #1->0
 : 
 "<njoktje>"

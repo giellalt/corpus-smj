@@ -1,42 +1,8 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="bible"/><author><unknown/></author><wordcount>405</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.svenskakyrkan.se/omoss/navti-girkko-mahtta-duv-doarjjot</origFileName><parallel_text xml:lang="fin" location="default.aspx_id=775900.html"/><parallel_text xml:lang="sma" location="nemhtie-grhkoe-datnem-maahta-daarjodh.html"/><parallel_text xml:lang="sme" location="na-sahtta-girku-doarjut-du.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>
+	Nåvti girkko máhttá duv doarjjot - Svenska kyrkan - Om oss
+</title><genre code="bible"/><author><unknown/></author><wordcount>394</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.svenskakyrkan.se/omoss/navti-girkko-mahtta-duv-doarjjot</origFileName><parallel_text xml:lang="fin" location="default.aspx_id=775900.html"/><parallel_text xml:lang="sma" location="nemhtie-grhkoe-datnem-maahta-daarjodh.html"/><parallel_text xml:lang="sme" location="na-sahtta-girku-doarjut-du.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Nåvti>"
-	"nåvti" Adv @ADVL> #1->5
-: 
-"<girkko>"
-	"girkko" N Sem/Build_Org Sg Nom @SUBJ> #2->3
-: 
-"<máhttá>"
-	"máhttet" <aux> V TV Ind Prs Sg3 @FAUX #3->0
-: 
-"<duv>"
-	"dån" Pron Pers Sg2 Acc @OBJ> #4->5
-: 
-"<doarjjot>"
-	"doarjjot" <mv> V TV Inf @IMV #5->3
-: 
-"<->"
-	"-" PUNCT MIDDLE #6->7
-: 
-"<Svenska>"
-	"Svensk" N Prop Sem/Sur Sg Gen @X #7->0
-: 
-"<kyrkan>"
-	"kyrkan" ? @X #8->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #9->10
-: 
-"<Om>"
-	"om" N ABBR Gram/TNumAbbr Pl Nom @X #10->0
-: 
-"<oss>"
-	"oss" ? @X #11->0
-: 
-"<¶>"
-	"¶" CLB #12->3
-:\n
-"<Nåvti>"
 	"nåvti" Adv @ADVL> #1->5
 : 
 "<girkko>"

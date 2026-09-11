@@ -1,37 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title>MOADDA TJUODE MUSEADÁVVERA BÅHTI ÁRRAN JULEVSÁME GUOVDÁTJIJ</title><genre code="facta"/><author><person firstname="Harrieth" lastname="Aira" sex="f" born="1962" nationality="NO"/></author><year>2018</year><wordcount>567</wordcount><conversion_status type="standard"/><availability><license type="standard"/></availability><multilingual><language xml:lang="nob"/><language xml:lang="eng"/></multilingual><origFileName>http://arran.no/dahpaduvva/?Article=198</origFileName><parallel_text xml:lang="nob" location="flere_hundre_museumsgjenstander_til_arran_lulesamisk_senter.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 150288 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Moadda>"
-	"moadda" Pron Indef Sg Acc @OBJ> #1->4
-	"moadda" Pron Indef Sg Nom @SUBJ> #1->4
-: 
-"<tjuode>"
-	"tjuohte" Num Pl Nom @>N #2->3
-	"tjuohte" Num Sg Gen @>N #2->3
-: 
-"<museadávvera>"
-	"dávver" N Sem/Money_Obj Sg Gen @Num< #3->3
-		"musiedja" N Err/Orth Sem/Build_Org Cmp/SgGen Cmp #3->3
-	"dávver" N Sem/Money_Obj Sg Gen @Num< #3->3
-		"musiedja" N Err/Orth Sem/Build_Org Cmp/SgNom Cmp #3->3
-: 
-"<båhti>"
-	"boahtet" <mv> V IV Ind Prs Pl3 @FMV #4->0
-	"boahtet" <mv> V IV Ind Prt Sg2 @FMV #4->0
-: 
-"<Árran>"
-	"Árran" N Prop Sem/Org Sg Nom @<SUBJ #5->4
-: 
-"<Julevsáme>"
-	"julevsábme" N Sem/Hum_Lang Pl Nom @<SUBJ #6->7
-	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #6->7
-: 
-"<guovdátjij>"
-	"guovdásj" N Sem/Plc Sg Ill @<ADVL #7->4
-: 
-"<¶>"
-	"¶" CLB #8->4
-:\n
-"<>>"
+<document xml:lang="smj" id="no_id"><header><title>MOADDA TJUODE MUSEADÁVVERA BÅHTI ÁRRAN JULEVSÁME GUOVDÁTJIJ</title><genre code="facta"/><author><person firstname="Harrieth" lastname="Aira" sex="f" born="1962" nationality="NO"/></author><year>2018</year><wordcount>560</wordcount><conversion_status type="standard"/><availability><license type="standard"/></availability><multilingual><language xml:lang="nob"/><language xml:lang="eng"/></multilingual><origFileName>http://arran.no/dahpaduvva/?Article=198</origFileName><parallel_text xml:lang="nob" location="flere_hundre_museumsgjenstander_til_arran_lulesamisk_senter.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 150288 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<>>"
 	">" PUNCT RIGHT #1->2
 : 
 "<Mij>"
@@ -1643,7 +1612,6 @@
 : 
 "<båhti>"
 	"boahtet" <mv> V IV Ind Prs Pl3 @FMV #33->5
-
 "<,>"
 	"," CLB #34->30
 : 
@@ -1668,6 +1636,7 @@
 "<vaddá>"
 	"vaddet" <mv> V TV Ind Prs Sg3 @FMV #3->0
 : 
+
 "<ådå>"
 	"ådå" A Attr @>N #4->5
 : 

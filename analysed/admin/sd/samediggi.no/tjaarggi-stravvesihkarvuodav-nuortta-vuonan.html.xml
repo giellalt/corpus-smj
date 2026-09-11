@@ -1,66 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>328</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Biras-arealla-ja-kultursuodjalus/Energija-ja-minerala/Tjaarggi-stravvesihkarvuodav-Nuortta-Vuonan</origFileName><parallel_text xml:lang="nob" location="sikrer-kraftsikkerheten-i-nord-norge.html"/><parallel_text xml:lang="sma" location="elfaamoejearsoesvoetem-noerhte-noeoerjesne-gorrede.html"/><parallel_text xml:lang="sme" location="sihkkarasta-elfapmosihkkarvuoda-davvi-norggas.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Tjårggi strávvesihkarvuodav Nuortta-Vuonan  / Energija ja minerála / Birás, areálla ja kultursuodjalus  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>312</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Biras-arealla-ja-kultursuodjalus/Energija-ja-minerala/Tjaarggi-stravvesihkarvuodav-Nuortta-Vuonan</origFileName><parallel_text xml:lang="nob" location="sikrer-kraftsikkerheten-i-nord-norge.html"/><parallel_text xml:lang="sma" location="elfaamoejearsoesvoetem-noerhte-noeoerjesne-gorrede.html"/><parallel_text xml:lang="sme" location="sihkkarasta-elfapmosihkkarvuoda-davvi-norggas.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Tjårggi>"
-	"tjårggit" <mv> V TV Imprt Sg2 @FMV #1->0
-: 
-"<strávvesihkarvuodav>"
-	"sihkarvuohta" N Sem/State Sg Acc @<OBJ #2->1
-		"strávve" N Sem/Dummytag Cmp/SgGen Cmp #2->1
-	"sihkarvuohta" N Sem/State Sg Acc @<OBJ #2->1
-		"strávve" N Sem/Dummytag Cmp/SgNom Cmp #2->1
-: 
-"<Nuortta-Vuonan>"
-	"Nuortta-Vuodna" N Prop Sem/Plc Sg Ine @<ADVL #3->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Energija>"
-	"enersjijja" N Err/Orth Sem/Domain_Feat-phys Err/Orth Pl Nom @<SUBJ #5->1
-: 
-"<ja>"
-	"ja" CC @CNP #6->5
-: 
-"<minerála>"
-	"minerálla" N Sem/Mat Pl Nom @<SUBJ #7->5
-: 
-"</>"
-	"/" PUNCT MIDDLE #8->9
-: 
-"<Birás>"
-	"birás" N Sem/Plc Sg Nom @<SUBJ #9->1
-	"birástit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #9->1
-"<,>"
-	"," CLB #10->9
-: 
-"<areálla>"
-	"areálla" N Sem/Plc Sg Nom @<SUBJ #11->5
-: 
-"<ja>"
-	"ja" CC @CNP #12->11
-: 
-"<kultursuodjalus>"
-	"suodjalus" N Sem/Act Sg Nom @<SUBJ #13->5
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #13->5
-	"suodjalus" N Sem/Act Sg Nom @<SUBJ #13->5
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #13->5
-: 
-"</>"
-	"/" PUNCT MIDDLE #14->15
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #15->9
-: 
-"<->"
-	"-" PUNCT MIDDLE #16->17
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #17->0
-: 
-"<¶>"
-	"¶" CLB #18->1
-:\n
-"<Tjårggi>"
 	"tjårggit" <mv> V TV Imprt Sg2 @FMV #1->0
 : 
 "<strávvesihkarvuodav>"

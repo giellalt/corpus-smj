@@ -1,50 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>163</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Kultuvrraiellem/Dajdda-ja-kulturdaajmadibme/Musihkkajuollodime-Samedikkes</origFileName><parallel_text xml:lang="nob" location="musikktildelinger-fra-sametinget.html"/><parallel_text xml:lang="sma" location="musihkedaaarjoe-saemiedigkeste.html"/><parallel_text xml:lang="sme" location="samedikki-musihkkajuolludeamit.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Musihkkajuollodime Sámedikkes / Dájdda- ja kulturdåjmadibme / Kultuvrraiellem / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>151</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Kultuvrraiellem/Dajdda-ja-kulturdaajmadibme/Musihkkajuollodime-Samedikkes</origFileName><parallel_text xml:lang="nob" location="musikktildelinger-fra-sametinget.html"/><parallel_text xml:lang="sma" location="musihkedaaarjoe-saemiedigkeste.html"/><parallel_text xml:lang="sme" location="samedikki-musihkkajuolludeamit.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Musihkkajuollodime>"
-	"juollodibme" N Sem/Act Gram/NomAct Pl Nom @HNOUN #1->0
-		"musihkka" N Sem/Prod-audio Cmp/SgNom Cmp #1->0
-: 
-"<Sámedikkes>"
-	"Sámedigge" N Prop Sem/Org Sg Ela @ADVL> #2->6
-: 
-"</>"
-	"/" PUNCT MIDDLE #3->4
-: 
-"<Dájdda->"
-	"dájdda" N Sem/Prod-vis Cmp/SgNom Cmp/SplitR Cmp @>N #4->6
-: 
-"<ja>"
-	"ja" CC @CNP #5->4
-: 
-"<kulturdåjmadibme>"
-	"dåjmadibme" N Sem/Org Gram/NomAct Sg Nom @HNOUN #6->1
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #6->1
-	"dåjmadibme" N Sem/Org Gram/NomAct Sg Nom @HNOUN #6->1
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #6->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Kultuvrraiellem>"
-	"iellem" N Sem/Time Gram/NomAct Sg Nom @HNOUN #8->6
-		"kultuvrra" N Sem/Domain Cmp/SgNom Cmp #8->6
-: 
-"</>"
-	"/" PUNCT MIDDLE #9->10
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #10->8
-: 
-"<->"
-	"-" PUNCT MIDDLE #11->12
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #12->10
-: 
-"<¶>"
-	"¶" CLB #13->1
-:\n
-"<Musihkkajuollodime>"
 	"juollodibme" N Sem/Act Gram/NomAct Pl Nom @HNOUN #1->0
 		"musihkka" N Sem/Prod-audio Cmp/SgNom Cmp #1->0
 : 

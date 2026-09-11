@@ -1,18 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>1311</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.samediggi.se/1670</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Ortnamn>"
-	"Ortnamn" ? @X #1->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #2->3
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #3->0
-: 
-"<¶>"
-	"¶" CLB #4->3
-:\n
-"<Nils-Olof>"
+<document xml:lang="smj" id="no_id"><header><title>Ortnamn - Sametinget</title><genre code="facta"/><author><unknown/></author><wordcount>1308</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.samediggi.se/1670</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Nils-Olof>"
 	"Olof" N Prop Sem/Mal Sg Nom @HNOUN #1->0
 		"Nils" N Prop Sem/Mal Cmp/SgNom Cmp/OblHyph Cmp #1->0
 : 
@@ -1383,7 +1371,6 @@
 "<)>"
 	")" PUNCT RIGHT #37->38
 : 
-
 "<Darregájsse>"
 	"Darregájsse" N Prop Sem/Plc Sg Nom @<SPRED #38->0
 : 
@@ -1394,6 +1381,7 @@
 "<,>"
 	"," CLB #41->40
 : 
+
 "<BD10>"
 	"BD10" N Prop Sem/Txt ACR Sg Nom @<SPRED #42->34
 "<,>"
@@ -2727,7 +2715,6 @@
 "<,>"
 	"," CLB #95->94
 : 
-
 "<BD10>"
 	"BD10" N Prop Sem/Txt ACR Sg Nom @<SUBJ #96->88
 "<)>"
@@ -2741,6 +2728,7 @@
 	"o" N Sem/Sign ABBR Gram/TAbbr Sg Nom @HNOUN #1->0
 	"o" N Sem/Sign ABBR Gram/TAbbr Pl Nom @HNOUN #1->0
 : 
+
 "<Oalloluokta>"
 	"Oalloluokta" N Prop Sem/Plc Sg Nom @>N #2->3
 : 
@@ -4074,7 +4062,6 @@
 : 
 "<BD11>"
 	"BD11" N Prop Sem/Org ACR Dyn Sg Nom @X #6->0
-
 "<)>"
 	")" PUNCT RIGHT #7->8
 : 
@@ -4087,6 +4074,7 @@
 	"ij" <aux> V IV Neg Ind Prs Sg2 @FAUX #10->12
 	"i" N Sem/Sign ABBR Gram/TAbbr Sg Gen @>N #10->12
 : 
+
 "<Stuor>"
 	"stuorak" A Attr @>N #11->12
 	"stuorre" A Attr @>N #11->12

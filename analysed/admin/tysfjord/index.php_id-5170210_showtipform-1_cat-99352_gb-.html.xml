@@ -1,51 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>155</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/index.php?id=5170210&amp;showtipform=1&amp;cat=99352&amp;gb=</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Tysfjord>"
-	"Tysfjord" N Prop Sem/Plc Sg Nom @HNOUN #1->0
-: 
-"<kommune>"
-	"kommune" ? @X #2->0
-: 
-"<:>"
-	":" CLB #3->1
-: 
-"<Rudá>"
-	"ruhta" N Sem/Money Sg Gen @>N #4->5
-: 
-"<Merraæládusá>"
-	"merraæládus" N Sem/Dummytag Sg Gen @>N #5->6
-: 
-"<kultuvrra->"
-	"kultuvrra" N Sem/Domain Cmp/SgNom Cmp/SplitR Cmp @>N #6->8
-: 
-"<ja>"
-	"ja" CC @CNP #7->6
-: 
-"<æládusfåndas>"
-	"æládusfoannda" N Sem/Ctain-abstr Sg Ela @X #8->9
-	"æládusfoannda" N Sem/Ctain-abstr Sg Gen PxSg3 @>Num #8->9
-: 
-"<2013>"
-	"2013" Num Arab Sem/Year Pl Nom @X #9->0
-	"2013" Num Arab Sem/Year Sg Gen @X #9->0
-	"2013" Num Arab Sem/Year Sg Nom @X #9->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #10->11
-: 
-"<Tips>"
-	"Tips" ? @X #11->0
-: 
-"<en>"
-	"ij" <aux> V IV Neg Ind Prs Du1 @S< #12->1
-: 
-"<venn>"
-	"venn" ? @X #13->0
-: 
-"<¶>"
-	"¶" CLB #14->1
-:\n
-"<Rudá>"
+<document xml:lang="smj" id="no_id"><header><title>Tysfjord kommune : Rudá Merraæládusá kultuvrra- ja æládusfåndas 2013  - Tips en venn</title><genre code="admin"/><author><unknown/></author><wordcount>142</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/index.php?id=5170210&amp;showtipform=1&amp;cat=99352&amp;gb=</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Rudá>"
 	"ruhta" N Sem/Money Pl Nom @HNOUN #1->0
 : 
 "<Merraæládusá>"

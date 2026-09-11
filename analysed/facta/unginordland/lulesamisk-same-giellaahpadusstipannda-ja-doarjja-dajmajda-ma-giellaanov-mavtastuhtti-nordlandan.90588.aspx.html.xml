@@ -1,49 +1,8 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>383</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://www.unginordland.no/infonuorra-2/julevsamegiella/stipennda/lulesamisk-same-giellaahpadusstipannda-ja-doarjja-dajmajda-ma-giellaanov-mavtastuhtti-nordlandan.90588.aspx</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Lulesamisk>"
-	"Lulesamisk" ? @X #1->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #2->3
-: 
-"<Sáme>"
-	"sáme" A Attr @>N #3->4
-: 
-"<giellaåhpadusstipænnda>"
-	"stipænnda" N Sem/Money Sg Nom @SUBJ> #4->7
-		"giellaåhpadus" N Sem/Edu Cmp/SgNom Cmp #4->7
-: 
-"<ja>"
-	"ja" CC @CNP #5->4
-: 
-"<Doarjja>"
-	"doarjja" N Sem/Money Sg Nom @SUBJ> #6->4
-: 
-"<dåjmajda>"
-	"doajmmat" <mv> V IV Ind Prt Pl2 @FMV #7->0
-: 
-"<ma>"
-	"mij" Pron Rel Pl Nom @SUBJ> #8->10
-: 
-"<giellaanov>"
-	"giellaadno" N Sem/Act Sg Acc @OBJ> #9->10
-: 
-"<måvtåstuhtti>"
-	"måvtåstuhttet" <mv> V TV Ind Prs Pl3 @FS-N< #10->7
-: 
-"<Nordlándan>"
-	"Nordlánnda" N Prop Sem/Plc Sg Ine @<ADVL #11->10
-: 
-"<->"
-	"-" PUNCT MIDDLE #12->13
-: 
-"<Nordland fylkeskommune>"
-	"Nordland fylkeskommune" N Prop Sem/Org Sg Nom @X #13->0
-: 
-"<¶>"
-	"¶" CLB #14->7
-:\n
-"<Duodje>"
+<document xml:lang="smj" id="no_id"><header><title>
+	Lulesamisk - Sáme giellaåhpadusstipænnda ja Doarjja dåjmajda ma giellaanov måvtåstuhtti Nordlándan  - Nordland fylkeskommune
+</title><genre code="facta"/><author><unknown/></author><wordcount>369</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://www.unginordland.no/infonuorra-2/julevsamegiella/stipennda/lulesamisk-same-giellaahpadusstipannda-ja-doarjja-dajmajda-ma-giellaanov-mavtastuhtti-nordlandan.90588.aspx</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Duodje>"
 	"duodje" N Sem/Domain Sg Nom @HNOUN #1->0
 : 
 "<¶>"

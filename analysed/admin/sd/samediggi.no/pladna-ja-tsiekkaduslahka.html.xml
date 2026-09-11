@@ -1,66 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>436</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Biras-arealla-ja-kultursuodjalus/Areala/Samedikke-pladnabagadus/Pladna-ja-tsiekkaduslahka</origFileName><parallel_text xml:lang="nob" location="plan-og-bygningsloven.html"/><parallel_text xml:lang="sma" location="soejkesje-jih-bigkemelaake.html"/><parallel_text xml:lang="sme" location="plana-ja-huksenlahka.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Pládna->"
-	"pládna" N Sem/Prod-cogn Cmp/SgNom Cmp/SplitR Cmp @>N #1->6
-: 
-"<ja>"
-	"ja" CC @CNP #2->1
-: 
-"<tsiekkadusláhka>"
-	"tsiekkadusláhka" N Sem/Rule Sg Nom @SUBJ> #3->10
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Sámedikke>"
-	"Sámedigge" N Prop Sem/Org Sg Gen @>N #5->6
-: 
-"<pládnabagádus>"
-	"bagádus" N Sem/Semcon Sg Nom @SUBJ> #6->10
-		"pládna" N Sem/Prod-cogn Cmp/SgNom Cmp #6->10
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Areála>"
-	"areálla" N Sem/Plc Pl Nom @SUBJ> #8->10
-: 
-"</>"
-	"/" PUNCT MIDDLE #9->10
-: 
-"<Birás>"
-	"birástit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #10->0
-"<,>"
-	"," CLB #11->10
-: 
-"<areálla>"
-	"areálla" N Sem/Plc Sg Nom @<SUBJ #12->10
-: 
-"<ja>"
-	"ja" CC @CNP #13->12
-: 
-"<kultursuodjalus>"
-	"suodjalus" N Sem/Act Sg Nom @<SUBJ #14->12
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #14->12
-	"suodjalus" N Sem/Act Sg Nom @<SUBJ #14->12
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #14->12
-: 
-"</>"
-	"/" PUNCT MIDDLE #15->16
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #16->10
-: 
-"<->"
-	"-" PUNCT MIDDLE #17->18
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #18->0
-: 
-"<¶>"
-	"¶" CLB #19->10
-:\n
-"<Sámedikke>"
+<document xml:lang="smj" id="no_id"><header><title>Pládna- ja tsiekkadusláhka / Sámedikke pládnabagádus / Areála / Birás, areálla ja kultursuodjalus  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>419</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Biras-arealla-ja-kultursuodjalus/Areala/Samedikke-pladnabagadus/Pladna-ja-tsiekkaduslahka</origFileName><parallel_text xml:lang="nob" location="plan-og-bygningsloven.html"/><parallel_text xml:lang="sma" location="soejkesje-jih-bigkemelaake.html"/><parallel_text xml:lang="sme" location="plana-ja-huksenlahka.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Sámedikke>"
 	"Sámedigge" N Prop Sem/Org Sg Gen @>N #1->2
 	"sámedigge" N Sem/Build_Org Sg Gen @>N #1->2
 : 

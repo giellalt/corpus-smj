@@ -1,43 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>41</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Sammedikke-birra/Ajrrasa/Sjiema-ajrrasida</origFileName><parallel_text xml:lang="nob" location="skjema-for-folkevalgte.html"/><parallel_text xml:lang="sme" location="skovit-airasiidda.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Sjiemá ájrrasida / Ájrrasa / Sámmedikke birra  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>30</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Sammedikke-birra/Ajrrasa/Sjiema-ajrrasida</origFileName><parallel_text xml:lang="nob" location="skjema-for-folkevalgte.html"/><parallel_text xml:lang="sme" location="skovit-airasiidda.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Sjiemá>"
-	"sjiebmá" N Sem/Txt Pl Nom @HNOUN #1->2
-	"sjiebmá" N Sem/Txt Sg Gen @>N #1->2
-: 
-"<ájrrasida>"
-	"ájras" N Sem/Hum Err/Orth Pl Ill @<ADVL #2->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #3->4
-: 
-"<Ájrrasa>"
-	"ájras" N Sem/Hum Pl Nom @HNOUN #4->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #5->6
-: 
-"<Sámmedikke>"
-	"sámedigge" N Err/Orth Sem/Build_Org Sg Gen @>P #6->7
-: 
-"<birra>"
-	"birra" Po @ADVL> #7->9
-: 
-"</>"
-	"/" PUNCT MIDDLE #8->9
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #9->4
-: 
-"<->"
-	"-" PUNCT MIDDLE #10->11
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #11->9
-: 
-"<¶>"
-	"¶" CLB #12->12
-:\n
-"<Sjiemá>"
 	"sjiebmá" N Sem/Txt Pl Nom @HNOUN #1->0
 : 
 "<ájrrasida>"

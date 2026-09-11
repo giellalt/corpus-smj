@@ -1,52 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>294</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Sihta-manajgarddepolitihkav-tjielgadit</origFileName><parallel_text xml:lang="nob" location="oensker-aa-klargjoere-barnehagepolitikken.html"/><parallel_text xml:lang="sma" location="saejhta-maanagiertepolitihkem-tjielkestidh.html"/><parallel_text xml:lang="sme" location="haliida-cielggadit-manaidgardepolitihka.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Sihtá mánájgárddepolitihkav tjielgadit  / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>278</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Sihta-manajgarddepolitihkav-tjielgadit</origFileName><parallel_text xml:lang="nob" location="oensker-aa-klargjoere-barnehagepolitikken.html"/><parallel_text xml:lang="sma" location="saejhta-maanagiertepolitihkem-tjielkestidh.html"/><parallel_text xml:lang="sme" location="haliida-cielggadit-manaidgardepolitihka.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Sihtá>"
-	"sihtat" <aux> V TV Ind Prs Sg3 @FAUX #1->0
-: 
-"<mánájgárddepolitihkav>"
-	"politihkka" N Sem/Domain Sg Acc @OBJ> #2->3
-		"mánájgárdde" N Sem/Org Cmp/SgNom Cmp #2->3
-: 
-"<tjielgadit>"
-	"tjielgadit" <mv> V TV Gram/3syll Inf @IMV #3->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Artikler>"
-	"Artikler" ? @X #5->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #7->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #8->10
-: 
-"</>"
-	"/" PUNCT MIDDLE #9->10
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @<SUBJ #10->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #11->12
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #12->1
-: 
-"<->"
-	"-" PUNCT MIDDLE #13->14
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #14->0
-: 
-"<¶>"
-	"¶" CLB #15->1
-:\n
-"<Sihtá>"
 	"sihtat" <aux> V TV Ind Prs Sg3 @FAUX #1->0
 : 
 "<mánájgárddepolitihkav>"

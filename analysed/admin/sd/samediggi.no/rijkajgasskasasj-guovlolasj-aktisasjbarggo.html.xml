@@ -1,39 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>1135</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Rijkajgasskasasj-barggo/Rijkajgasskasasj-guovlolasj-aktisasjbarggo</origFileName><parallel_text xml:lang="nob" location="grenseoverskridende-regionalt-samarbeid.html"/><parallel_text xml:lang="sma" location="raastendaaaresth-regijovnaale-laavenjostoe.html"/><parallel_text xml:lang="sme" location="rajahis-guovlulas-ovttasbargu.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Rijkajgasskasasj>"
-	"rijkajgasskasasj" A Attr @>N #1->3
-: 
-"<guovlolasj>"
-	"guovlolasj" ? @X #2->0
-: 
-"<aktisasjbarggo>"
-	"aktisasjbarggo" N Sem/Act Sg Nom @HNOUN #3->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Rijkajgasskasasj>"
-	"rijkajgasskasasj" A Attr @>N #5->6
-: 
-"<barggo>"
-	"barggo" N Sem/Act_Plc Sg Nom @HNOUN #6->3
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #8->6
-: 
-"<->"
-	"-" PUNCT MIDDLE #9->10
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #10->8
-: 
-"<¶>"
-	"¶" CLB #11->3
-:\n
-"<Åtså>"
+<document xml:lang="smj" id="no_id"><header><title>Rijkajgasskasasj guovlolasj aktisasjbarggo  / Rijkajgasskasasj barggo  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>1125</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Rijkajgasskasasj-barggo/Rijkajgasskasasj-guovlolasj-aktisasjbarggo</origFileName><parallel_text xml:lang="nob" location="grenseoverskridende-regionalt-samarbeid.html"/><parallel_text xml:lang="sma" location="raastendaaaresth-regijovnaale-laavenjostoe.html"/><parallel_text xml:lang="sme" location="rajahis-guovlulas-ovttasbargu.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Åtså>"
 	"åhtsåt" <mv> V TV Imprt Sg2 @FMV #1->0
 : 
 "<biednikdårjav>"
@@ -1569,7 +1536,6 @@
 	"åvddån" Adv @ADVL> #12->13
 	"åvddånit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #12->13
 : 
-
 "<biejaduváj>"
 	"biejaduvvat" <mv> V IV Ind Prt Sg3 @FMV #13->0
 : 
@@ -1604,6 +1570,7 @@
 "<arktalasj>"
 	"arktalasj" A Attr @>N #7->8
 : 
+
 "<lánda>"
 	"lánnda" N Sem/Dummytag Sg Gen @>N #8->10
 : 
@@ -3126,7 +3093,6 @@
 "<,>"
 	"," CLB #4->3
 : 
-
 "<Dujsska>"
 	"Dusska" Err/Orth N Prop Sem/Plc Sg Nom @SUBJ> #5->1
 "<,>"
@@ -3157,6 +3123,7 @@
 "<Stuorrabritannia>"
 	"Stuorrabritannia" ? @X #15->0
 : 
+
 "<ja>"
 	"ja" CC @CNP #16->15
 : 

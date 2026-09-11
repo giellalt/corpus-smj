@@ -1,53 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>224</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Varresvuohta-ja-sosialla/Varresvuohta/Styrket-rus-og-psykiatritilbud</origFileName><parallel_text xml:lang="nob" location="styrket-rus-og-psykiatritilbud.html"/><parallel_text xml:lang="sme" location="styrket-rus-og-psykiatritilbud.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Styrket>"
-	"Styrket" ? @X #1->0
-: 
-"<rus>"
-	"rus" ? @X #2->0
-"<->"
-	"-" PUNCT MIDDLE #3->4
-: 
-"<og>"
-	"og" ? @X #4->0
-: 
-"<psykiatritilbud>"
-	"psykiatritilbud" ? @X #5->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Varresvuohta>"
-	"varresvuohta" N Sem/State Sg Nom @HNOUN #7->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #8->9
-: 
-"<Varresvuohta>"
-	"varresvuohta" N Sem/State Sg Nom @HNOUN #9->7
-: 
-"<ja>"
-	"ja" CC @CNP #10->9
-: 
-"<sosiálla>"
-	"sosiálla" N Sem/Org Sg Nom @HNOUN #11->9
-: 
-"</>"
-	"/" PUNCT MIDDLE #12->13
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #13->11
-: 
-"<->"
-	"-" PUNCT MIDDLE #14->15
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #15->13
-: 
-"<¶>"
-	"¶" CLB #16->7
-:\n
-"<Sáme>"
+<document xml:lang="smj" id="no_id"><header><title>Styrket rus- og psykiatritilbud / Varresvuohta / Varresvuohta ja sosiálla / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>210</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Varresvuohta-ja-sosialla/Varresvuohta/Styrket-rus-og-psykiatritilbud</origFileName><parallel_text xml:lang="nob" location="styrket-rus-og-psykiatritilbud.html"/><parallel_text xml:lang="sme" location="styrket-rus-og-psykiatritilbud.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Sáme>"
 	"Sábme" N Prop Sem/Plc Sg Gen @>N #1->3
 	"sábme" N Sem/Hum_Lang Sg Gen @>N #1->3
 : 

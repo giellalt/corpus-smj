@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title>Nordlánda fylkkasuohkana sámekonferánssa basádismáno 24. biejve jagen 2006 - regjeringen.no</title><genre code="admin"/><author><person firstname="" lastname="Bargodepartemeanta" sex="unknown" born="" nationality=""/></author><year>2006</year><publChannel><publication><publisher>regjeringen.no</publisher></publication></publChannel><wordcount>1852</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="" email="divvun@samediggi.no"/><origFileName>http://regjeringen.no/se/dep/aid/Aigeguovdil/Sartnit-ja-artihkkalat/politisk_ledelse/tidligere_statssekretar_berit_oskal_eira/2006/nordlanda-fylkkasuohkana-samekonferanssa.html?id=439163</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 34357 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Nordlánda fylkkasuohkana sámekonferánssa basádismáno 24. biejve jagen 2006 - regjeringen.no</title><genre code="admin"/><author><person firstname="" lastname="Bargodepartemeanta" sex="unknown" born="" nationality=""/></author><year>2006</year><publChannel><publication><publisher>regjeringen.no</publisher></publication></publChannel><wordcount>1842</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="" email="divvun@samediggi.no"/><origFileName>http://regjeringen.no/se/dep/aid/Aigeguovdil/Sartnit-ja-artihkkalat/politisk_ledelse/tidligere_statssekretar_berit_oskal_eira/2006/nordlanda-fylkkasuohkana-samekonferanssa.html?id=439163</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 34357 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Nordlánda>"
 	"Nordlánnda" N Prop Sem/Plc Sg Gen @>N #1->2
 : 
@@ -9,40 +9,6 @@
 "<sámekonferánssa>"
 	"sámekonferánssa" N Sem/Event Sg Nom @HNOUN #3->2
 : 
-"<basádismáno>"
-	"basádismánno" N Sem/Time Pl Nom @HNOUN #4->3
-: 
-"<24.>"
-	"24" A Arab Ord Attr @>N #5->6
-: 
-"<biejve>"
-	"biejvve" N Sem/Plc_Time Pl Nom @HNOUN #6->4
-: 
-"<jagen>"
-	"jahke" N Sem/Time Sg Ine @<ADVL #7->6
-: 
-"<2006>"
-	"2006" Num Arab Sem/Year Pl Nom @N< #8->7
-	"2006" Num Arab Sem/Year Sg Nom @N< #8->7
-: 
-"<->"
-	"-" PUNCT MIDDLE #9->9
-: 
-"<regjeringen.no>"
-	"regjeringen.no" URL #10->10
-: 
-"<¶>"
-	"¶" CLB #11->2
-:\n
-"<Nordlánda>"
-	"Nordlánnda" N Prop Sem/Plc Sg Gen @>N #1->2
-: 
-"<fylkkasuohkana>"
-	"fylkkasuohkan" N Sem/Org Pl Nom @HNOUN #2->0
-: 
-"<sámekonferánssa>"
-	"sámekonferánssa" N Sem/Event Sg Nom @HNOUN #3->2
-:\r 
 "<basádismáno>"
 	"basádismánno" N Sem/Time Pl Nom @<ADVL #4->3
 : 
@@ -1567,7 +1533,6 @@
 "<.>"
 	"." CLB #7->2
 : 
-
 "<Ráddidus>"
 	"ráddidus" N Sem/Org Sg Nom @SUBJ> #1->2
 : 
@@ -1602,6 +1567,7 @@
 "<ålggola>"
 	"ålggola" Po @<ADVL #11->8
 : 
+
 "<merraguovlojda>"
 	"merraguovllo" N Sem/Plc Pl Ill @<ADVL #12->7
 "<.>"
@@ -3152,7 +3118,6 @@
 "<SIVA:j>"
 	"SIVA" N Prop Sem/Org ACR Sg Ill @<ADVL #12->2
 : 
-
 "<ja>"
 	"ja" CC @CNP #13->12
 : 
@@ -3186,6 +3151,7 @@
 "<.>"
 	"." CLB #8->2
 : 
+
 "<Ráddidus>"
 	"ráddidus" N Sem/Org Sg Nom @SUBJ> #1->4
 : 
@@ -4730,7 +4696,6 @@
 	"premissa" N Sem/Semcon Sg Gen @>N #12->13
 	"premissa" N Sem/Semcon Sg Nom @<SUBJ #12->13
 : 
-
 "<nuorttaguovlo>"
 	"nuorttaguovllo" N Sem/Plc Pl Nom @<SUBJ #13->14
 	"nuorttaguovllo" N Sem/Plc Sg Gen @>N #13->14
@@ -4766,6 +4731,7 @@
 "<Sáme>"
 	"sáme" A Attr @>N #4->5
 : 
+
 "<Allaskåvllå>"
 	"allaskåvllå" N Sem/Edu_Org Sg Nom @SUBJ> #5->7
 : 
@@ -6328,7 +6294,6 @@
 "<gudi>"
 	"guhti" Pron Rel Pl Nom @SUBJ> #6->7
 : 
-
 "<dahki>"
 	"dahkat" <mv> V TV Ind Prs Pl3 @FS-N< #7->5
 : 
@@ -6364,6 +6329,7 @@
 		"nuorttaguovllo" N Sem/Plc Cmp/SgNom Cmp #4->3
 	"åvddånahttem" N Sem/Process Gram/NomAct Sg Ine @<ADVL #4->3
 		"nuorttaguovllo" N Sem/Plc Cmp/SgNom Cmp #4->3
+
 "<,>"
 	"," CLB #5->1
 : 

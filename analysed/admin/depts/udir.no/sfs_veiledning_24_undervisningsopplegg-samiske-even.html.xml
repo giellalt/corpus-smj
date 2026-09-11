@@ -1,36 +1,10 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>1082</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://veiledninger.udir.no/Samisk%20som%20f%f8rstespr%e5k/www.udir.no/Lareplaner/Veiledninger-til-lareplaner/Revidert-2013/Veiledning-til-lareplan-i-Samisk-som-forstespra/Samegiella-vuostasjgiellan-same-1/Jo3/Undervisningsopplegg-Samiske-even/index.html</origFileName><parallel_text xml:lang="nob" location="sfs_veiledning_24_undervisningsopplegg-samiske.html"/><parallel_text xml:lang="sma" location="sfs_veiledning_24_undervisningsopplegg-samiske-.html"/><parallel_text xml:lang="sme" location="sfs_veiledning_24_undervisningsopplegg-samiske-eventyr-og.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Udir.no>"
-	"Udir.no" N Prop Sem/Org Sg Nom @HNOUN #1->0
-	"Udir.no" URL #1->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #2->3
-: 
-"<Sáme>"
-	"Sábme" N Prop Sem/Plc Sg Gen @>N #3->5
-: 
-"<dålusj>"
-	"dålusj" A Attr @>N #4->5
-: 
-"<subttsasa>"
-	"subtsas" N Sem/Prod-ling Pl Nom @HNOUN #5->1
-: 
-"<ja>"
-	"ja" CC @CNP #6->5
-: 
-"<álggoálmmugij>"
-	"álggoálmmuk" N Sem/Group_Hum Sg Ill @ADVL> #7->8
-	"álggoálmmuk" N Sem/Group_Hum Pl Com @ADVL> #7->8
-	"álggoálmmuk" N Sem/Group_Hum Pl Gen @>N #7->8
-: 
-"<subttsasa>"
-	"subtsas" N Sem/Prod-ling Pl Nom @HNOUN #8->5
-: 
-"<¶>"
-	"¶" CLB #9->1
-:\n
-"<Sáme>"
+<document xml:lang="smj" id="no_id"><header><title>
+	
+                Udir.no - Sáme dålusj subttsasa ja álggoálmmugij subttsasa
+            
+</title><genre code="admin"/><author><unknown/></author><wordcount>1074</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://veiledninger.udir.no/Samisk%20som%20f%f8rstespr%e5k/www.udir.no/Lareplaner/Veiledninger-til-lareplaner/Revidert-2013/Veiledning-til-lareplan-i-Samisk-som-forstespra/Samegiella-vuostasjgiellan-same-1/Jo3/Undervisningsopplegg-Samiske-even/index.html</origFileName><parallel_text xml:lang="nob" location="sfs_veiledning_24_undervisningsopplegg-samiske.html"/><parallel_text xml:lang="sma" location="sfs_veiledning_24_undervisningsopplegg-samiske-.html"/><parallel_text xml:lang="sme" location="sfs_veiledning_24_undervisningsopplegg-samiske-eventyr-og.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Sáme>"
 	"Sábme" N Prop Sem/Plc Sg Gen @>N #1->3
 	"sábme" N Sem/Hum_Lang Sg Gen @>N #1->3
 : 
@@ -1541,7 +1515,6 @@
 		"oahppe" N Sem/Hum Gram/NomAg Cmp/SgGen Cmp #6->12
 	"guojmme" N Sem/Hum Sg Ill @ADVL> #6->12
 		"oahppe" N Sem/Hum Gram/NomAg Cmp/SgNom Cmp #6->12
-
 "<,>"
 	"," CLB #7->6
 : 
@@ -1571,6 +1544,7 @@
 "<gulldali>"
 	"gulldalit" <mv> V TV Gram/3syll Ind Prs Pl3 @FMV #2->0
 : 
+
 "<guhtik guojmesa>"
 	"guhtik guojmme" Pron Recipr Acc Pl3 @<OBJ #3->2
 	"guhtik guojmme" Pron Recipr Gen Pl3 @>N #3->2
@@ -3083,7 +3057,6 @@
 	"dáhpe" N Sem/Rule Sg Gen @>P #2->3
 		"subtsastit" Ex/V TV Der/alla Ex/V Der/NomAct N Cmp/SgNom Cmp #2->3
 : 
-
 "<birra>"
 	"birra" Po @ADVL> #3->4
 : 
@@ -3115,6 +3088,7 @@
 	"dáhpe" N Sem/Rule Sg Ill @ADVL> #6->7
 		"subtsastit" Ex/V TV Der/alla Ex/V Der/NomAct N Cmp/SgNom Cmp #6->7
 : 
+
 "<gulluji>"
 	"gullut" <mv> V IV Ind Prs Pl3 @FS-N< #7->3
 : 

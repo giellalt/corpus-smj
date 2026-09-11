@@ -278,36 +278,33 @@
 :\n
 "<–>"
 	"–" PUNCT MIDDLE #1->2
-: 
-"<Galggá>"
-	"galggat" <aux> V IV Ind Prs Sg3 @FAUX #2->0
-: 
+: �Galggá 
 "<liehket>"
-	"liehket" <mv> V IV Inf @IMV #3->2
+	"liehket" <mv> V IV Inf @IMV #2->0
 : 
 "<sadje>"
-	"sadje" N Sem/Plc_Pos Sg Nom @<SUBJ #4->2
+	"sadje" N Sem/Plc_Pos Sg Nom @SUBJ> #3->5
 : 
 "<sábmen>"
-	"sábme" N Sem/Hum_Lang Ess @SPRED> #5->6
+	"sábme" N Sem/Hum_Lang Ess @SPRED> #4->5
 : 
 "<liehket>"
-	"liehket" <mv> V IV Inf @IMV #6->3
+	"liehket" <mv> V IV Inf @IMV #5->2
 : 
 "<vájku>"
-	"vájku" CS @CVP #7->10
+	"vájku" CS @CVP #6->9
 : 
 "<stuorra>"
-	"stuorak" A Attr @>N #8->9
+	"stuorak" A Attr @>N #7->8
 : 
 "<stádan>"
-	"stáda" N Sem/Plc Sg Ine @ADVL> #9->10
+	"stáda" N Sem/Plc Sg Ine @ADVL> #8->9
 : 
 "<årru>"
-	"årrot" <mv> V IV Ind Prs Pl3 @FS-<ADVL #10->6
-	"årrot" <mv> V IV Ind Prs Sg3 @FS-<ADVL #10->6
+	"årrot" <mv> V IV Ind Prs Pl3 @FS-VFIN< #9->0
+	"årrot" <mv> V IV Ind Prs Sg3 @FS-VFIN< #9->0
 "<.>"
-	"." CLB #11->2
+	"." CLB #10->2
 : 
 "<Vuona>"
 	"Vuodna" N Prop Sem/Plc Sg Gen @>N #1->2
@@ -1536,10 +1533,10 @@
 "<makkir>"
 	"makkir" Pron Rel Sg Nom @SUBJ> #13->16
 : 
-
 "<dárbo>"
 	"dárbbo" N Sem/Perc-phys Pl Nom <ext> @SUBJ> #14->16
 : 
+
 "<dujna>"
 	"dån" Pron Pers Sg2 Ine <hab> @ADVL> #15->16
 : 

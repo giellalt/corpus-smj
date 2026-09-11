@@ -1,29 +1,8 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>174</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.lansstyrelsen.se/stockholm/Sv/manniska-och-samhalle/nationella-minoriteter/julevsamegiella/Pages/lenastivra-viddno.aspx</origFileName><parallel_text xml:lang="fin" location="nat-min-laaninhallituksen-tehtavat.html"/><parallel_text xml:lang="sma" location="nat-min-leenestuvrien-stilleme.html"/><parallel_text xml:lang="sme" location="nat-min-leanastivrra-bargogohccumus.html"/><parallel_text xml:lang="swe" location="nat-min-lansstyrelsens-uppdrag.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>
+	Lenastivra viddno - Länsstyrelsen i Stockholm
+</title><genre code="admin"/><author><unknown/></author><wordcount>168</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.lansstyrelsen.se/stockholm/Sv/manniska-och-samhalle/nationella-minoriteter/julevsamegiella/Pages/lenastivra-viddno.aspx</origFileName><parallel_text xml:lang="fin" location="nat-min-laaninhallituksen-tehtavat.html"/><parallel_text xml:lang="sma" location="nat-min-leenestuvrien-stilleme.html"/><parallel_text xml:lang="sme" location="nat-min-leanastivrra-bargogohccumus.html"/><parallel_text xml:lang="swe" location="nat-min-lansstyrelsens-uppdrag.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Lenastivra>"
-	"stivrra" N Sem/Org Sg Gen @>N #1->2
-		"ledna" N Sem/Dummytag Cmp/SgGen Cmp #1->2
-: 
-"<viddno>"
-	"viddno" N Sem/Dummytag Sg Nom @X #2->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #3->4
-: 
-"<Länsstyrelsen>"
-	"Länsstyrelsen" N Prop Sem/Org Sg Nom @X #4->0
-: 
-"<i>"
-	"ij" <aux> V IV Neg Ind Prs Sg2 @FAUX #5->6
-	"i" N Sem/Sign ABBR Gram/TAbbr Sg Gen @>N #5->6
-: 
-"<Stockholm>"
-	"Stockholm" N Prop Sem/Plc Sg Nom @<SUBJ #6->0
-: 
-"<¶>"
-	"¶" CLB #7->6
-:\n
-"<Lenastivra>"
 	"stivrra" N Sem/Org Pl Nom @HNOUN #1->0
 		"ledna" N Sem/Dummytag Cmp/SgGen Cmp #1->0
 : 

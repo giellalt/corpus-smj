@@ -1,39 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>41</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/mahttelisvuoda-nuorttaguovlojn.4497705-70805.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Máhttelisvuoda nuorttaguovlojn - Árran - julevsáme guovdásj/lulesamisk senter</title><genre code="facta"/><author><unknown/></author><wordcount>33</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/mahttelisvuoda-nuorttaguovlojn.4497705-70805.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Máhttelisvuoda>"
-	"máhttelisvuohta" N Sem/State Pl Nom @SUBJ> #1->2
-	"máhttelisvuohta" N Sem/State Sg Gen @>N #1->2
-: 
-"<nuorttaguovlojn>"
-	"nuorttaguovllo" N Sem/Plc Pl Ine @X #2->0
-	"nuorttaguovllo" N Sem/Plc Sg Com @X #2->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #3->4
-: 
-"<Árran>"
-	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #4->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #5->6
-: 
-"<julevsáme>"
-	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #6->7
-: 
-"<guovdásj>"
-	"guovdásj" N Sem/Plc Sg Nom @X #7->0
-"</>"
-	"/" PUNCT MIDDLE #8->9
-"<lulesamisk>"
-	"lulesamisk" ? @X #9->0
-: 
-"<senter>"
-	"senter" ? @X #10->0
-: 
-"<¶>"
-	"¶" CLB #11->4
-:\n
-"<Máhttelisvuoda>"
 	"máhttelisvuohta" N Sem/State Pl Nom @HNOUN #1->0
 : 
 "<nuorttaguovlojn>"

@@ -1,29 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id">
-  <header>
-    <title> 
-Brev
-</title>
-    <genre code="facta"/>
-    <author>
-      <unknown/>
-    </author>
-    <wordcount>637</wordcount>
-    <conversion_status type="standard"/>
-    <availability>
-      <free/>
-    </availability>
-    <submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/>
-    <multilingual/>
-    <origFileName>http://www.arran.no/getfile.php/335255.927.xsrfruvtqy/urfolksprosjekt2020pressemelding.doc</origFileName>
-    <parallel_text xml:lang="nob" location="urfolksprosjekt2020pressemelding.doc"/>
-    <metadata>
-      <uncomplete/>
-    </metadata>
-    <version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version>
-  </header>
-  <body>
-    <dependency><![CDATA["<Biejvve>"
+<document xml:lang="smj" id="no_id"><header><title>Brev</title><genre code="facta"/><author><unknown/></author><wordcount>518</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/getfile.php/335255.927.xsrfruvtqy/urfolksprosjekt2020pressemelding.doc</origFileName><parallel_text xml:lang="nob" location="urfolksprosjekt2020pressemelding.doc"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Biejvve>"
 	"biejvve" N Sem/Plc_Time Sg Nom @HNOUN #1->0
 "</>"
 	"/" PUNCT MIDDLE #2->3
@@ -823,7 +800,7 @@ Brev
 : 
 "<http://www.odin.dep.no/filarkiv/290101/Barents20203.pdf>"
 	"http://www.odin.dep.no/filarkiv/290101/Barents20203.pdf" URL #8->8
-: 
+:  
 "<¶>"
 	"¶" CLB #9->1
 :\n
@@ -855,138 +832,5 @@ Brev
 "<¶>"
 	"¶" CLB #1->1
 :\n
-"<Álgoálbmotvuoigatvuoðaid>"
-	"Álgoálbmotvuoigatvuoðaid" ? @X #1->0
-: 
-"<gelbbolašvuoðaguovddáš>"
-	"gelbbolašvuoðaguovddáš" ? @X #2->0
-"<,>"
-	"," CLB #3->2
-: 
-"<Árran>"
-	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #4->0
-"<,>"
-	"," CLB #5->4
-: 
-"<Sámi>"
-	"Sámi" ? @X #6->0
-: 
-"<Allaskuvla>"
-	"Allaskuvla" ? @X #7->0
-"</>"
-	"/" PUNCT MIDDLE #8->9
-"<Sámi>"
-	"Sámi" ? @X #9->0
-: 
-"<Instituhtta>"
-	"instituhtta" N Sem/Org Sg Nom @<SUBJ #10->4
-"<,>"
-	"," CLB #11->10
-: 
-"<Sámi>"
-	"Sámi" ? @X #12->0
-: 
-"<Ealahus>"
-	"Ealahus" ? @X #13->0
-"<->"
-	"-" PUNCT MIDDLE #14->15
-: 
-"<ja>"
-	"ja" CC @CVP #15->4
-: 
-"<Guorahallanguovddáš>"
-	"Guorahallanguovddáš" ? @X #16->0
-: 
-"<ja>"
-	"ja" CC @CVP #17->4
-: 
-"<Riikkaidgaskasaš>"
-	"Riikkaidgaskasaš" ? @X #18->0
-: 
-"<Boazodoalloguovddáš>"
-	"Boazodoalloguovddáš" ? @X #19->0
-: 
-"<li>"
-	"liehket" <aux> V IV Ind Prs Pl3 @FAUX #20->4
-: 
-"<29.06.2006>"
-	"29.06.2006" Num Arab Sem/Date Pl Nom @<SUBJ #21->20
-	"29.06.2006" Num Arab Sem/Date Sg Nom @<SUBJ #21->20
-: 
-"<Sáme>"
-	"sáme" A Attr @>N #22->23
-: 
-"<ásadusáj>"
-	"ásadus" N Sem/Org Pl Gen @>N #23->24
-: 
-"<nuorttaguovlo>"
-	"nuorttaguovllo" N Sem/Plc Sg Gen @Num< #24->21
-: 
-"<værmádagáv>"
-	"værmádahka" N Sem/Org Sg Acc @OBJ> #25->26
-: 
-"<ásadam>"
-	"ásadit" <mv> V TV Gram/3syll PrfPrc @IMV #26->20
-"<.>"
-	"." CLB #27->4
-: 
-"<Árran>"
-	"Árran" N Prop Sem/Org Sg Nom @SUBJ> #1->2
-: 
-"<la>"
-	"liehket" <mv> V IV Ind Prs Sg3 @FMV #2->0
-: 
-"<værmádagá>"
-	"værmádahka" N Sem/Org Pl Nom @<SUBJ #3->4
-	"værmádahka" N Sem/Org Sg Gen @>N #3->4
-: 
-"<tjoahkkájgiesse>"
-	"tjoahkkájgiesset" Ex/V Err/Cmp TV Der/NomAg N Pl Nom @<SPRED #4->2
-	"tjoahkkájgiesset" Ex/V Err/Cmp TV Der/NomAg N Sg Nom @<SPRED #4->2
-	"tjoahkkájgiesset" <mv> V Err/Cmp TV Imprt Du2 @FMV #4->2
-	"tjoahkkájgiesset" V Err/Cmp TV PrsPrc @X #4->2
-"<.>"
-	"." CLB #5->2
-: 
-"<¶>"
-	"¶" CLB #1->1
-:\n
-"<E-post>"
-	"E-post" ? @X #1->0
-"<:>"
-	":" CLB #2->4
-: 
-"<poassta@arran.no>"
-	"poassta@arran.no" URL #3->3
-: 
-"<Web>"
-	"Web" N Prop Sem/Org Sg Nom @HNOUN #4->0
-"<:>"
-	":" CLB #5->4
-: 
-"<www.arran.no>"
-	"www.arran.no" URL #6->6
-: 
-"<¶>"
-	"¶" CLB #7->4
-:\n
-"<Sáme>"
-	"sáme" A Attr @>N #1->2
-: 
-"<ásadusáj>"
-	"ásadus" N Sem/Org Pl Com @ADVL> #2->3
-	"ásadus" N Sem/Org Pl Gen @>N #2->3
-: 
-"<nuorttaguovlo>"
-	"nuorttaguovllo" N Sem/Plc Pl Nom @HNOUN #3->0
-: 
-"<værmádak>"
-	"værmádahka" N Sem/Org Sg Nom @HNOUN #4->3
-:  
-"<¶>"
-	"¶" CLB #5->3
-:\n
 
-]]></dependency>
-  </body>
-</document>
+]]></dependency></body></document>

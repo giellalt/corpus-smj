@@ -1,37 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>1073</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Giella/Diedo-samegielaj-birra</origFileName><parallel_text xml:lang="nob" location="fakta-om-samiske-spraak.html"/><parallel_text xml:lang="sma" location="bievnesh-saemien-gieli-bijre.html"/><parallel_text xml:lang="sme" location="faktadiedut-sami-gielaid-birra.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Diedo sámegielaj birra / Giella / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>1064</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Giella/Diedo-samegielaj-birra</origFileName><parallel_text xml:lang="nob" location="fakta-om-samiske-spraak.html"/><parallel_text xml:lang="sma" location="bievnesh-saemien-gieli-bijre.html"/><parallel_text xml:lang="sme" location="faktadiedut-sami-gielaid-birra.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Diedo>"
-	"diehto" N Sem/Prod-cogn_Txt Pl Nom @HNOUN #1->2
-	"diehto" N Sem/Prod-cogn_Txt Sg Gen @>N #1->2
-: 
-"<sámegielaj>"
-	"sámegiella" N Sem/Lang Pl Gen @>P #2->3
-: 
-"<birra>"
-	"birra" Po @ADVL> #3->5
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Giella>"
-	"giella" N Sem/Lang_Tool-catch Sg Nom @HNOUN #5->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #7->5
-: 
-"<->"
-	"-" PUNCT MIDDLE #8->9
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #9->7
-: 
-"<¶>"
-	"¶" CLB #10->5
-:\n
-"<Diedo>"
 	"diehto" N Sem/Prod-cogn_Txt Pl Nom @HNOUN #1->2
 	"diehto" N Sem/Prod-cogn_Txt Sg Gen @>N #1->2
 : 
@@ -1504,7 +1473,6 @@
 "<vuona>"
 	"vuodna" N Sem/Plc Sg Gen @>P #8->9
 : 
-
 "<bielen>"
 	"bielen" Po @<ADVL #9->2
 "<.>"
@@ -1531,6 +1499,7 @@
 "<,>"
 	"," CLB #8->7
 : 
+
 "<Lulep>"
 	"lulle" Ex/N Sem/Dummytag Der/Comp A Attr @>N #9->11
 : 
@@ -2982,7 +2951,6 @@
 "<Nuorttalij-Nordlándan>"
 	"Nordlánnda" N Prop Sem/Plc Sg Ine @<ADVL #15->13
 		"nuorttalij" N Sem/Plc Cmp/SgNom Cmp/Hyph Cmp #15->13
-
 "<.>"
 	"." CLB #16->3
 : 
@@ -3013,6 +2981,7 @@
 : 
 "<(>"
 	"(" PUNCT LEFT #6->7
+
 "<Ánarjávre>"
 	"Ánarjávre" ? @X #7->0
 : 

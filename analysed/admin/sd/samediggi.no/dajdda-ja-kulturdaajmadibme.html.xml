@@ -1,40 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>465</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Kultuvrraiellem/Dajdda-ja-kulturdaajmadibme</origFileName><parallel_text xml:lang="nob" location="kunst-og-kulturutoevelse.html"/><parallel_text xml:lang="sma" location="kaaanste-jih-kultuvrebarkoe.html"/><parallel_text xml:lang="sme" location="daidda-ja-kulturbargu.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Dájdda->"
-	"dájdda" N Sem/Prod-vis Cmp/SgNom Cmp/SplitR Cmp @>N #1->3
-: 
-"<ja>"
-	"ja" CC @CNP #2->1
-: 
-"<kulturdåjmadibme>"
-	"dåjmadibme" N Sem/Org Gram/NomAct Sg Nom @HNOUN #3->0
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #3->0
-	"dåjmadibme" N Sem/Org Gram/NomAct Sg Nom @HNOUN #3->0
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #3->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Kultuvrraiellem>"
-	"iellem" N Sem/Time Gram/NomAct Sg Nom @HNOUN #5->3
-		"kultuvrra" N Sem/Domain Cmp/SgNom Cmp #5->3
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #7->5
-: 
-"<->"
-	"-" PUNCT MIDDLE #8->9
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #9->7
-: 
-"<¶>"
-	"¶" CLB #10->3
-:\n
-"<Åtså>"
+<document xml:lang="smj" id="no_id"><header><title>Dájdda- ja kulturdåjmadibme / Kultuvrraiellem / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>456</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Kultuvrraiellem/Dajdda-ja-kulturdaajmadibme</origFileName><parallel_text xml:lang="nob" location="kunst-og-kulturutoevelse.html"/><parallel_text xml:lang="sma" location="kaaanste-jih-kultuvrebarkoe.html"/><parallel_text xml:lang="sme" location="daidda-ja-kulturbargu.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Åtså>"
 	"åhtsåt" <mv> V TV Imprt Sg2 @FMV #1->0
 : 
 "<biednikdårjav>"
@@ -1602,7 +1568,6 @@
 "<li>"
 	"liehket" <mv> V IV Ind Prs Pl3 @FMV #3->0
 : 
-
 "<rudá>"
 	"ruhta" N Sem/Money Pl Nom @<SPRED #4->3
 "<:>"
@@ -1632,6 +1597,7 @@
 "<dájddárorganisasjåvnåjda>"
 	"dájddárorganisasjåvnnå" N Sem/Org Pl Ill @N< #13->12
 : 
+
 "<ja>"
 	"ja" CC @CNP #14->13
 : 

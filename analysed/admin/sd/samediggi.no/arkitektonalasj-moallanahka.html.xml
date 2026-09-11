@@ -1,45 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>522</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Sammedikke-birra/Samediggeviesso/Arkitektonalasj-moallanahka</origFileName><parallel_text xml:lang="nob" location="arkitektonisk-uttrykk.html"/><parallel_text xml:lang="sma" location="arkitektovneles-guelmie.html"/><parallel_text xml:lang="sme" location="arkitektonalas-bealli.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Arkitektonalasj moallánahka / Sámediggeviesso / Sámmedikke birra  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>511</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Sammedikke-birra/Samediggeviesso/Arkitektonalasj-moallanahka</origFileName><parallel_text xml:lang="nob" location="arkitektonisk-uttrykk.html"/><parallel_text xml:lang="sma" location="arkitektovneles-guelmie.html"/><parallel_text xml:lang="sme" location="arkitektonalas-bealli.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Arkitektonalasj>"
-	"Arkitektonalasj" ? @X #1->0
-: 
-"<moallánahka>"
-	"moallánahka" N Sem/Prod-ling Sg Nom @X #2->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #3->4
-: 
-"<Sámediggeviesso>"
-	"viessot" V IV PrsPrc @X #4->2
-		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #4->2
-	"viesso" N Sem/Plc Sg Nom @HNOUN #4->2
-		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #4->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #5->6
-: 
-"<Sámmedikke>"
-	"sámedigge" N Err/Orth Sem/Build_Org Sg Gen @>P #6->7
-: 
-"<birra>"
-	"birra" Po @ADVL> #7->7
-: 
-"</>"
-	"/" PUNCT MIDDLE #8->9
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @X #9->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #10->11
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #11->0
-: 
-"<¶>"
-	"¶" CLB #12->12
-:\n
-"<Arkitektonalasj>"
 	"Arkitektonalasj" ? @X #1->0
 : 
 "<moallánahka>"
@@ -1566,7 +1527,6 @@
 "<ja>"
 	"ja" CC @CNP #15->14
 : 
-
 "<bládegålle>"
 	"gålle" N Sem/Mat Pl Nom @SUBJ> #16->14
 		"bláde" N Sem/Txt Cmp/SgGen Cmp #16->14
@@ -1612,6 +1572,7 @@
 : 
 "<kultuvrraj>"
 	"kultuvrra" N Sem/Domain Sg Ill @<ADVL #6->4
+
 "<,>"
 	"," CLB #7->8
 : 

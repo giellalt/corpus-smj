@@ -1,40 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>61</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/traktahtta-vaj-ij.4621000-70803.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Traktáhtta vaj ij - Árran - julevsáme guovdásj/lulesamisk senter</title><genre code="facta"/><author><unknown/></author><wordcount>52</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/traktahtta-vaj-ij.4621000-70803.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Traktáhtta>"
-	"traktáhtta" N Sem/Dummytag Sg Nom @SUBJ> #1->3
-: 
-"<vaj>"
-	"vaj" CS @CVP #2->3
-: 
-"<ij>"
-	"ij" <aux> V IV Neg Ind Prs Sg3 @FS-ADVL> #3->5
-: 
-"<->"
-	"-" PUNCT MIDDLE #4->5
-: 
-"<Árran>"
-	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #5->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #6->7
-: 
-"<julevsáme>"
-	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #7->8
-: 
-"<guovdásj>"
-	"guovdásj" N Sem/Plc Sg Nom @X #8->0
-"</>"
-	"/" PUNCT MIDDLE #9->10
-"<lulesamisk>"
-	"lulesamisk" ? @X #10->0
-: 
-"<senter>"
-	"senter" ? @X #11->0
-: 
-"<¶>"
-	"¶" CLB #12->5
-:\n
-"<Traktáhtta>"
 	"traktáhtta" N Sem/Dummytag Sg Nom @X #1->0
 : 
 "<vaj>"

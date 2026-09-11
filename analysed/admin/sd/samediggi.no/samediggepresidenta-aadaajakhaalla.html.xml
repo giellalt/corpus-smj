@@ -1,65 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>733</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><origFileName>http://www.samedigge.no/layout/set/print/Sammedikke-birra/Organisasjaavnaa-struktuvrra/Samedikkerade/Haala-ja-tjallaga/Samediggepresidenta-aadaajakhaalla</origFileName><parallel_text xml:lang="nob" location="sametingspresidentens-nyttaarstale-2014.html"/><parallel_text xml:lang="sma" location="saemiedigkiepresidenten-orrejaepienhaaaleme.html"/><parallel_text xml:lang="sme" location="samedikki-presideantta-oddajagisardni.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Sámediggepresidenta ådåjakhålla / Håla ja tjállaga / Sámedikkeráde / Organisasjåvnå struktuvrra / Sámmedikke birra  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>715</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><origFileName>http://www.samedigge.no/layout/set/print/Sammedikke-birra/Organisasjaavnaa-struktuvrra/Samedikkerade/Haala-ja-tjallaga/Samediggepresidenta-aadaajakhaalla</origFileName><parallel_text xml:lang="nob" location="sametingspresidentens-nyttaarstale-2014.html"/><parallel_text xml:lang="sma" location="saemiedigkiepresidenten-orrejaepienhaaaleme.html"/><parallel_text xml:lang="sme" location="samedikki-presideantta-oddajagisardni.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Sámediggepresidenta>"
-	"presidænnta" N Sem/Hum Sg Gen @>N #1->2
-		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #1->2
-: 
-"<ådåjakhålla>"
-	"ådåjakhålla" N Sem/Dummytag Sg Nom @SUBJ> #2->4
-: 
-"</>"
-	"/" PUNCT MIDDLE #3->4
-: 
-"<Håla>"
-	"hållat" <mv> V TV Imprt Sg2 @FMV #4->0
-	"hållat" <mv> V TV Ind Prs Sg2 @FMV #4->0
-: 
-"<ja>"
-	"ja" CC @CNP #5->4
-: 
-"<tjállaga>"
-	"tjála" N Sem/Txt Pl Nom @<SUBJ #6->4
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Sámedikkeráde>"
-	"Sámedikkeráde" N Prop Sem/Org Sg Nom @<SUBJ #8->4
-: 
-"</>"
-	"/" PUNCT MIDDLE #9->10
-: 
-"<Organisasjåvnå>"
-	"organisasjåvnnå" N Sem/Org Sg Gen @>N #10->11
-: 
-"<struktuvrra>"
-	"struktuvrra" N Sem/Feat-phys Sg Nom @<SUBJ #11->4
-: 
-"</>"
-	"/" PUNCT MIDDLE #12->13
-: 
-"<Sámmedikke>"
-	"sámedigge" N Err/Orth Sem/Build_Org Sg Gen @>P #13->14
-: 
-"<birra>"
-	"birra" Po @<ADVL #14->6
-: 
-"</>"
-	"/" PUNCT MIDDLE #15->16
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #16->4
-: 
-"<->"
-	"-" PUNCT MIDDLE #17->18
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #18->0
-: 
-"<¶>"
-	"¶" CLB #19->4
-:\n
-"<Sámediggepresidenta>"
 	"presidænnta" N Sem/Hum Pl Nom @HNOUN #1->0
 		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #1->0
 : 
@@ -1548,7 +1489,6 @@
 "<niejddemijda>"
 	"niejddet" Ex/V TV Der/NomAct N Pl Ill @ADVL> #13->11
 : 
-
 "<boahtte>"
 	"boahtet" <mv> V IV Imprt Du2 @FS-VFIN< #14->4
 : 
@@ -1606,6 +1546,7 @@
 "<.>"
 	"." CLB #6->3
 : 
+
 "<Ja>"
 	"ja" CC @CVP #1->3
 : 

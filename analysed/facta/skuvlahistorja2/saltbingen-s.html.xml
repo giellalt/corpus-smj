@@ -1,16 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title>Oajvveskuvrremiehttim vuodoskavlån</title><genre code="facta"/><author><person firstname="Frank A." lastname="Jenssen" sex="m" born="1952" nationality="NO"/></author><translator><person firstname="Kaia" lastname="Kalstad" sex="f" born="1935" nationality="NO"/></translator><translated_from xml:lang="nob"/><year>2007</year><wordcount>2384</wordcount><conversion_status type="standard"/><availability><free/></availability><origFileName>http://skuvla.info/skolehist/saltbingen-s.htm</origFileName><parallel_text xml:lang="nob" location="saltbingen-n.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 32948 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Oajvveskuvrremiehttim>"
-	"miehttit" Ex/V TV Der/NomAct N Sg Nom @HNOUN #1->0
-		"oajvveskuvrre" N Sem/Dummytag Cmp/SgNom Cmp #1->0
-: 
-"<vuodoskavlån>"
-	"vuodoskavlån" ? @X #2->0
-: 
-"<¶>"
-	"¶" CLB #3->1
-:\n
-"<På>"
+<document xml:lang="smj" id="no_id"><header><title>Oajvveskuvrremiehttim vuodoskavlån</title><genre code="facta"/><author><person firstname="Frank A." lastname="Jenssen" sex="m" born="1952" nationality="NO"/></author><translator><person firstname="Kaia" lastname="Kalstad" sex="f" born="1935" nationality="NO"/></translator><translated_from xml:lang="nob"/><year>2007</year><wordcount>2382</wordcount><conversion_status type="standard"/><availability><free/></availability><origFileName>http://skuvla.info/skolehist/saltbingen-s.htm</origFileName><parallel_text xml:lang="nob" location="saltbingen-n.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 32948 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<På>"
 	"På" ? @X #1->0
 : 
 "<norsk>"
@@ -1574,7 +1564,6 @@
 "<ij>"
 	"ij" <aux> V IV Neg Ind Prs Sg3 @FAUX #7->1
 : 
-
 "<avtajnik>"
 	"akta" Pron Indef Sg Com Foc/Neg-k @ADVL> #8->9
 	"akta" Pron Indef Sg Com Foc/Pos-k @ADVL> #8->9
@@ -1584,6 +1573,7 @@
 "<.>"
 	"." CLB #10->1
 : 
+
 "<Petter>"
 	"Petter" N Prop Sem/Mal Sg Nom @SUBJ> #1->3
 : 
@@ -3069,7 +3059,6 @@
 "<Gullat>"
 	"gullat" <mv> V TV Inf @IMV #1->0
 : 
-
 "<vargga>"
 	"vargga" Adv @<ADVL #2->1
 : 
@@ -3078,6 +3067,7 @@
 : 
 "<bæsstal>"
 	"bæsstalit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #4->0
+
 "<.>"
 	"." CLB #5->1
 : 
@@ -4561,7 +4551,6 @@
 "<.>"
 	"." CLB #5->4
 : 
-
 "<Åhpadiddje>"
 	"åhpadit" V TV Gram/3syll PrsPrc @X #1->7
 	"åhpadiddje" N Sem/Hum Gram/NomAg Pl Nom @SUBJ> #1->7
@@ -4573,6 +4562,7 @@
 "<lusi>"
 	"lusi" Po @ADVL> #3->7
 : 
+
 "<suojmma>"
 	"suojmma" Adv @ADVL> #4->7
 : 
@@ -6052,7 +6042,6 @@
 "<.>"
 	"." CLB #12->1
 : 
-
 "<Mij>"
 	"mij" Pron Interr Sg Nom @SUBJ> #1->2
 : 
@@ -6062,6 +6051,7 @@
 "<så>"
 	"så" Pcle @PCLE #3->2
 : 
+
 "<dal>"
 	"dal" Pcle @PCLE #4->3
 "<?>"
@@ -7525,7 +7515,6 @@
 "<,>"
 	"," CLB #4->5
 : 
-
 "<ja>"
 	"ja" CC @CVP #5->3
 : 
@@ -7534,6 +7523,7 @@
 "<.>"
 	"." CLB #7->3
 : 
+
 "<Dádjat>"
 	"dádjadit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #1->0
 : 

@@ -1,37 +1,8 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="bible"/><author><unknown/></author><wordcount>296</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.svenskakyrkan.se/default.aspx?id=766398</origFileName><parallel_text xml:lang="fin" location="default.aspx_id=655205.html"/><parallel_text xml:lang="sma" location="default.aspx_id=767243.html"/><parallel_text xml:lang="sme" location="default.aspx_id=767288.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>
+	Jábmem ja hávddádus - Svenska kyrkan - Om oss
+</title><genre code="bible"/><author><unknown/></author><wordcount>287</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.svenskakyrkan.se/default.aspx?id=766398</origFileName><parallel_text xml:lang="fin" location="default.aspx_id=655205.html"/><parallel_text xml:lang="sma" location="default.aspx_id=767243.html"/><parallel_text xml:lang="sme" location="default.aspx_id=767288.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Jábmem>"
-	"jábmem" N Sem/State Gram/NomAct Sg Nom @SUBJ> #1->3
-	"jábmet" V IV Actio Nom @X #1->3
-: 
-"<ja>"
-	"ja" CC @CNP #2->1
-: 
-"<hávddádus>"
-	"hávddádit" <mv> V TV Gram/3syll ImprtII Sg3 @FMV #3->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #4->5
-: 
-"<Svenska>"
-	"Svensk" N Prop Sem/Sur Sg Gen @X #5->0
-: 
-"<kyrkan>"
-	"kyrkan" ? @X #6->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #7->8
-: 
-"<Om>"
-	"om" N ABBR Gram/TNumAbbr Pl Nom @X #8->0
-: 
-"<oss>"
-	"oss" ? @X #9->0
-: 
-"<¶>"
-	"¶" CLB #10->3
-:\n
-"<Jábmem>"
 	"jábmem" N Sem/State Gram/NomAct Sg Nom @SUBJ> #1->3
 	"jábmet" V IV Actio Nom @X #1->3
 : 

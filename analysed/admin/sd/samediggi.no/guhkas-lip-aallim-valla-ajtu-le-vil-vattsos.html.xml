@@ -1,68 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>419</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Guhkas-lip-aallim-valla-ajtu-le-vil-vattsos</origFileName><parallel_text xml:lang="nob" location="vi-har-kommet-langt-men-det-er-fortsatt-en-vei-aa-gaa.html"/><parallel_text xml:lang="sma" location="mijjieh-gaahkese-baaateme-men-annje-guhkie-vaedtsedh.html"/><parallel_text xml:lang="sme" location="mii-leat-ollen-guhkas-muhto-matki-lea-guhki.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Guhkás lip ållim, valla ajtu le vil váttsos / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>398</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Guhkas-lip-aallim-valla-ajtu-le-vil-vattsos</origFileName><parallel_text xml:lang="nob" location="vi-har-kommet-langt-men-det-er-fortsatt-en-vei-aa-gaa.html"/><parallel_text xml:lang="sma" location="mijjieh-gaahkese-baaateme-men-annje-guhkie-vaedtsedh.html"/><parallel_text xml:lang="sme" location="mii-leat-ollen-guhkas-muhto-matki-lea-guhki.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Guhkás>"
-	"guhkás" Adv @ADVL> #1->3
-: 
-"<lip>"
-	"liehket" <aux> V IV Ind Prs Pl1 @FAUX #2->0
-: 
-"<ållim>"
-	"ållit" <mv> V TV PrfPrc @IMV #3->2
-"<,>"
-	"," CLB #4->5
-: 
-"<valla>"
-	"valla" CC @CVP #5->2
-: 
-"<ajtu>"
-	"ajtu" Adv @ADVL> #6->7
-: 
-"<le>"
-	"liehket" <mv> V IV Ind Prs Sg3 SentInit @FMV #7->2
-: 
-"<vil>"
-	"vil" Adv @<ADVL #8->7
-: 
-"<váttsos>"
-	"váttsos" N Sem/Dummytag Sg Nom <ext> @<SUBJ #9->7
-: 
-"</>"
-	"/" PUNCT MIDDLE #10->11
-: 
-"<Artikler>"
-	"Artikler" ? @X #11->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #12->13
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #13->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #14->16
-: 
-"</>"
-	"/" PUNCT MIDDLE #15->16
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @<SUBJ #16->7
-: 
-"</>"
-	"/" PUNCT MIDDLE #17->18
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #18->7
-: 
-"<->"
-	"-" PUNCT MIDDLE #19->20
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #20->0
-: 
-"<¶>"
-	"¶" CLB #21->2
-:\n
-"<Guhkás>"
 	"guhkás" Adv @ADVL> #1->3
 : 
 "<lip>"

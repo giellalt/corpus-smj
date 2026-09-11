@@ -1,51 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>154</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Rijkajgasskasasj-barggo/Same-aktisasjbarggo/Same-stuortjaahkanibme-Ubbmemin</origFileName><parallel_text xml:lang="nob" location="samisk-stormoete-i-umeaa.html"/><parallel_text xml:lang="sme" location="samisk-stormoete-i-umeaa.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Sáme stuortjåhkanibme  Ubbmemin  / Sáme aktisasjbarggo  / Rijkajgasskasasj barggo  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>141</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Rijkajgasskasasj-barggo/Same-aktisasjbarggo/Same-stuortjaahkanibme-Ubbmemin</origFileName><parallel_text xml:lang="nob" location="samisk-stormoete-i-umeaa.html"/><parallel_text xml:lang="sme" location="samisk-stormoete-i-umeaa.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Sáme>"
-	"sáme" A Attr @>N #1->2
-: 
-"<stuortjåhkanibme>"
-	"tjåhkanibme" N Sem/Event Gram/NomAct Sg Nom @HNOUN #2->0
-		"stuorak" A Cmp/Attr Cmp #2->0
-	"tjåhkanibme" N Sem/Event Gram/NomAct Sg Nom @HNOUN #2->0
-		"stuorre" A Cmp/Attr Cmp #2->0
-: 
-"<Ubbmemin>"
-	"Ubbmem" N Prop Sem/Plc Sg Ine @ADVL> #3->6
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Sáme>"
-	"sáme" A Attr @>N #5->6
-: 
-"<aktisasjbarggo>"
-	"aktisasjbarggo" N Sem/Act Sg Nom @HNOUN #6->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Rijkajgasskasasj>"
-	"rijkajgasskasasj" A Attr @>N #8->9
-: 
-"<barggo>"
-	"barggo" N Sem/Act_Plc Sg Nom @HNOUN #9->6
-: 
-"</>"
-	"/" PUNCT MIDDLE #10->11
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #11->9
-: 
-"<->"
-	"-" PUNCT MIDDLE #12->13
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #13->11
-: 
-"<¶>"
-	"¶" CLB #14->2
-:\n
-"<Sáme>"
 	"sáme" A Attr @>N #1->2
 : 
 "<stuortjåhkanibme>"

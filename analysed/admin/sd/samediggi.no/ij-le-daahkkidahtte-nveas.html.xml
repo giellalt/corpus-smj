@@ -1,56 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>169</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Ij-le-daahkkidahtte-NVEas</origFileName><parallel_text xml:lang="nob" location="uakseptabelt-av-nve.html"/><parallel_text xml:lang="sma" location="gaaaare-nve-ste.html"/><parallel_text xml:lang="sme" location="dohkketmeahttun-nve-beales.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Ij le dåhkkidahtte NVEas / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>152</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Ij-le-daahkkidahtte-NVEas</origFileName><parallel_text xml:lang="nob" location="uakseptabelt-av-nve.html"/><parallel_text xml:lang="sma" location="gaaaare-nve-ste.html"/><parallel_text xml:lang="sme" location="dohkketmeahttun-nve-beales.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Ij>"
-	"ij" <aux> V IV Neg Ind Prs Sg3 @FAUX #1->0
-: 
-"<le>"
-	"liehket" <mv> V IV Ind Prs Pl3 SentInit @FMV #2->1
-	"liehket" <mv> V IV Ind Prs Sg2 SentInit @FMV #2->1
-	"liehket" <mv> V IV Ind Prs Sg3 SentInit @FMV #2->1
-: 
-"<dåhkkidahtte>"
-	"dåhkkidahtte" A Sg Nom @<SPRED #3->2
-: 
-"<NVEas>"
-	"NVE" N Prop Sem/Org ACR Err/Orth Err/Orth Sg Ela @<ADVL #4->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #5->6
-: 
-"<Artikler>"
-	"Artikler" ? @X #6->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #8->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #9->11
-: 
-"</>"
-	"/" PUNCT MIDDLE #10->11
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @<SUBJ #11->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #12->13
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #13->2
-: 
-"<->"
-	"-" PUNCT MIDDLE #14->15
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #15->0
-: 
-"<¶>"
-	"¶" CLB #16->1
-:\n
-"<Ij>"
 	"ij" <aux> V IV Neg Ind Prs Sg3 @FAUX #1->0
 : 
 "<le>"

@@ -1,58 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>161</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Biras-arealla-ja-kultursuodjalus/Same-huonajsuodjalibme/Aktijvuohta-mijajn</origFileName><parallel_text xml:lang="sme" location="valdde-oktavuoda-minguin.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Aktijvuohta mijájn  / Sáme huonajsuodjalibme / Birás, areálla ja kultursuodjalus  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>147</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Biras-arealla-ja-kultursuodjalus/Same-huonajsuodjalibme/Aktijvuohta-mijajn</origFileName><parallel_text xml:lang="sme" location="valdde-oktavuoda-minguin.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Aktijvuohta>"
-	"aktijvuohta" N Sem/Plc-abstr_Rel_State Sg Nom @SUBJ> #1->7
-: 
-"<mijájn>"
-	"mån" Pron Pers Pl1 Com @ADVL> #2->7
-	"mån" Pron Pers Pl1 Ine @ADVL> #2->7
-: 
-"</>"
-	"/" PUNCT MIDDLE #3->4
-: 
-"<Sáme>"
-	"sáme" A Attr @>N #4->5
-: 
-"<huonajsuodjalibme>"
-	"suodjalibme" N Sem/Act Gram/NomAct Sg Nom @SUBJ> #5->7
-		"huonaj" N Sem/Build Cmp/SgNom Cmp #5->7
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Birás>"
-	"birástit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #7->0
-"<,>"
-	"," CLB #8->7
-: 
-"<areálla>"
-	"areálla" N Sem/Plc Sg Nom @<SUBJ #9->7
-: 
-"<ja>"
-	"ja" CC @CNP #10->9
-: 
-"<kultursuodjalus>"
-	"suodjalus" N Sem/Act Sg Nom @<SUBJ #11->9
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #11->9
-	"suodjalus" N Sem/Act Sg Nom @<SUBJ #11->9
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #11->9
-: 
-"</>"
-	"/" PUNCT MIDDLE #12->13
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #13->7
-: 
-"<->"
-	"-" PUNCT MIDDLE #14->15
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #15->0
-: 
-"<¶>"
-	"¶" CLB #16->7
-:\n
-"<Aktijvuohta>"
 	"aktijvuohta" N Sem/Plc-abstr_Rel_State Sg Nom @HNOUN #1->0
 : 
 "<mijájn>"

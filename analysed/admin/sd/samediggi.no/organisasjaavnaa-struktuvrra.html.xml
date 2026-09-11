@@ -1,36 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>143</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Sammedikke-birra/Organisasjaavnaa-struktuvrra</origFileName><parallel_text xml:lang="nob" location="organisasjonsstruktur.html"/><parallel_text xml:lang="sma" location="aaaarganisasjovnestruktuvre.html"/><parallel_text xml:lang="sme" location="organisasuvdnastruktuvra.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Organisasjåvnå struktuvrra / Sámmedikke birra  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>134</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Sammedikke-birra/Organisasjaavnaa-struktuvrra</origFileName><parallel_text xml:lang="nob" location="organisasjonsstruktur.html"/><parallel_text xml:lang="sma" location="aaaarganisasjovnestruktuvre.html"/><parallel_text xml:lang="sme" location="organisasuvdnastruktuvra.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Organisasjåvnå>"
-	"organisasjåvnnå" N Sem/Org Sg Gen @>N #1->2
-: 
-"<struktuvrra>"
-	"struktuvrra" N Sem/Feat-phys Sg Nom @HNOUN #2->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #3->4
-: 
-"<Sámmedikke>"
-	"sámedigge" N Err/Orth Sem/Build_Org Sg Gen @>P #4->5
-: 
-"<birra>"
-	"birra" Po @ADVL> #5->7
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #7->2
-: 
-"<->"
-	"-" PUNCT MIDDLE #8->9
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #9->7
-: 
-"<¶>"
-	"¶" CLB #10->2
-:\n
-"<Organisasjåvnå>"
 	"organisasjåvnnå" N Sem/Org Pl Nom @HNOUN #1->0
 : 
 "<struktuvrra>"

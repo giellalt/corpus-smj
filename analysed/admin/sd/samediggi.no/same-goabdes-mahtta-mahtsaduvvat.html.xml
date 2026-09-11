@@ -1,56 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>229</wordcount><conversion_status type="standard"/><availability><free/></availability><multilingual/><origFileName>http://www.samedigge.no/layout/set/print/Kultuvrraiellem/Dajdda-ja-kulturdaajmadibme/Same-goabdes-mahtta-mahtsaduvvat</origFileName><parallel_text xml:lang="nob" location="samisk-runebomme-kan-tilbakefoeres.html"/><parallel_text xml:lang="sma" location="saemien-gievrie-maahta-baaaastede.html"/><parallel_text xml:lang="sme" location="sami-goavddis-sahta-mahcahuvvot.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Sáme goabdes máhttá máhtsaduvvat  / Dájdda- ja kulturdåjmadibme / Kultuvrraiellem / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>215</wordcount><conversion_status type="standard"/><availability><free/></availability><multilingual/><origFileName>http://www.samedigge.no/layout/set/print/Kultuvrraiellem/Dajdda-ja-kulturdaajmadibme/Same-goabdes-mahtta-mahtsaduvvat</origFileName><parallel_text xml:lang="nob" location="samisk-runebomme-kan-tilbakefoeres.html"/><parallel_text xml:lang="sma" location="saemien-gievrie-maahta-baaaastede.html"/><parallel_text xml:lang="sme" location="sami-goavddis-sahta-mahcahuvvot.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Sáme>"
-	"sáme" A Attr @>N #1->2
-: 
-"<goabdes>"
-	"goabdes" N Sem/Dummytag Sg Nom @SUBJ> #2->3
-: 
-"<máhttá>"
-	"máhttet" <aux> V TV Ind Prs Sg3 @FAUX #3->0
-: 
-"<máhtsaduvvat>"
-	"máhtsadit" Ex/V Ex/TV Der/PassL <mv> V IV Inf @IMV #4->3
-	"máhttsat" Ex/V Ex/IV Der/PassL <mv> V IV Inf @IMV #4->3
-: 
-"</>"
-	"/" PUNCT MIDDLE #5->6
-: 
-"<Dájdda->"
-	"dájdda" N Sem/Prod-vis Cmp/SgNom Cmp/SplitR Cmp @>N #6->8
-: 
-"<ja>"
-	"ja" CC @CNP #7->6
-: 
-"<kulturdåjmadibme>"
-	"dåjmadibme" N Sem/Org Gram/NomAct Sg Nom @<SUBJ #8->3
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #8->3
-	"dåjmadibme" N Sem/Org Gram/NomAct Sg Nom @<SUBJ #8->3
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #8->3
-: 
-"</>"
-	"/" PUNCT MIDDLE #9->10
-: 
-"<Kultuvrraiellem>"
-	"iellem" N Sem/Time Gram/NomAct Sg Nom @<SUBJ #10->3
-		"kultuvrra" N Sem/Domain Cmp/SgNom Cmp #10->3
-: 
-"</>"
-	"/" PUNCT MIDDLE #11->12
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #12->3
-: 
-"<->"
-	"-" PUNCT MIDDLE #13->14
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #14->0
-: 
-"<¶>"
-	"¶" CLB #15->3
-:\n
-"<Sáme>"
 	"sáme" A Attr @>N #1->2
 : 
 "<goabdes>"

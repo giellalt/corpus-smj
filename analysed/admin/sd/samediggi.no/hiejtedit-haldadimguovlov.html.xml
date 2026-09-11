@@ -1,48 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>334</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Hiejtedit-haldadimguovlov</origFileName><parallel_text xml:lang="nob" location="legg-ned-forvaltningsomraadet.html"/><parallel_text xml:lang="sma" location="hiejhtieh-reeremedajvem.html"/><parallel_text xml:lang="sme" location="heaittihetnot-halddasanguovllu.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Hiejtedit háldadimguovlov / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>319</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Hiejtedit-haldadimguovlov</origFileName><parallel_text xml:lang="nob" location="legg-ned-forvaltningsomraadet.html"/><parallel_text xml:lang="sma" location="hiejhtieh-reeremedajvem.html"/><parallel_text xml:lang="sme" location="heaittihetnot-halddasanguovllu.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Hiejtedit>"
-	"hiejtedit" <mv> V TV Gram/3syll Imprt Pl2 Sh @FMV #1->0
-: 
-"<háldadimguovlov>"
-	"háldadimguovllo" N Sem/Plc Sg Acc @<OBJ #2->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #3->4
-: 
-"<Artikler>"
-	"Artikler" ? @X #4->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #5->6
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #6->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #7->9
-: 
-"</>"
-	"/" PUNCT MIDDLE #8->9
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @<SUBJ #9->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #10->11
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #11->1
-: 
-"<->"
-	"-" PUNCT MIDDLE #12->13
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #13->0
-: 
-"<¶>"
-	"¶" CLB #14->1
-:\n
-"<Hiejtedit>"
 	"hiejtedit" <mv> V TV Gram/3syll Imprt Pl2 Sh @FMV #1->0
 	"hiejtedit" <mv> V TV Gram/3syll Inf @IMV #1->0
 : 

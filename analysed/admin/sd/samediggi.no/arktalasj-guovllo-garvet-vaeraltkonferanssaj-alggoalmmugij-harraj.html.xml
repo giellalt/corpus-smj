@@ -1,61 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>473</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Rijkajgasskasasj-barggo/Alta-2013/Arktalasj-guovllo-garvet-vaeraltkonferanssaj-alggoalmmugij-harraj</origFileName><parallel_text xml:lang="nob" location="arktiske-region-forbereder-seg-mot-verdenskonferansen-om-urfolk.html"/><parallel_text xml:lang="sma" location="arktiske-dajve-veartenekonferansese-aalkoealmetji-bijre-ryoejrede.html"/><parallel_text xml:lang="sme" location="arktiske-region-forbereder-seg-mot-verdenskonferansen-om-urfolk.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Arktalasj guovllo gárvet væráltkonferánssaj álggoálmmugij hárráj / Áltá 2013 / Rijkajgasskasasj barggo  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>457</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Rijkajgasskasasj-barggo/Alta-2013/Arktalasj-guovllo-garvet-vaeraltkonferanssaj-alggoalmmugij-harraj</origFileName><parallel_text xml:lang="nob" location="arktiske-region-forbereder-seg-mot-verdenskonferansen-om-urfolk.html"/><parallel_text xml:lang="sma" location="arktiske-dajve-veartenekonferansese-aalkoealmetji-bijre-ryoejrede.html"/><parallel_text xml:lang="sme" location="arktiske-region-forbereder-seg-mot-verdenskonferansen-om-urfolk.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Arktalasj>"
-	"arktalasj" A Attr @>N #1->2
-: 
-"<guovllo>"
-	"guovllo" N Sem/Plc Sg Nom @SUBJ> #2->3
-: 
-"<gárvet>"
-	"gárvedit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #3->0
-: 
-"<væráltkonferánssaj>"
-	"konferánssa" N Sem/Event Sg Ill @<ADVL #4->3
-		"værált" N Sem/Plc Cmp/SgNom Cmp #4->3
-: 
-"<álggoálmmugij>"
-	"álggoálmmuk" N Sem/Group_Hum Pl Gen @>N #5->6
-: 
-"<hárráj>"
-	"hárre" N G3 Sem/Ani-fish Sg Ill @<ADVL #6->3
-	"hárre" N Sem/Ani-fish Sg Ill @<ADVL #6->3
-	"hárráj" Po @<ADVL #6->3
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Áltá>"
-	"Álltá" N Prop Sem/Plc Sg Gen @>Num #8->9
-: 
-"<2013>"
-	"2013" Num Arab Sem/Year Pl Nom @<ADVL #9->3
-	"2013" Num Arab Sem/Year Sg Nom @<ADVL #9->3
-: 
-"</>"
-	"/" PUNCT MIDDLE #10->11
-: 
-"<Rijkajgasskasasj>"
-	"rijkajgasskasasj" A Attr @>N #11->12
-: 
-"<barggo>"
-	"barggo" N Sem/Act_Plc Sg Nom @<SUBJ #12->3
-: 
-"</>"
-	"/" PUNCT MIDDLE #13->14
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #14->3
-: 
-"<->"
-	"-" PUNCT MIDDLE #15->16
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #16->0
-: 
-"<¶>"
-	"¶" CLB #17->3
-:\n
-"<Arktalasj>"
 	"arktalasj" A Attr @>N #1->2
 : 
 "<guovllo>"
@@ -1637,7 +1582,6 @@
 	"aj" Adv @ADVL> #21->25
 	"aj" Pcle @PCLE #21->25
 : 
-
 "<riek>"
 	"riek" Adv @ADVL> #22->25
 : 
@@ -1698,6 +1642,7 @@
 "<oassálasstemav>"
 	"oassálasstem" N Sem/Hum Gram/NomAct Sg Acc @<OBJ #6->5
 : 
+
 "<rijkajgasskasasj>"
 	"rijkajgasskasasj" A Attr @>N #7->8
 : 

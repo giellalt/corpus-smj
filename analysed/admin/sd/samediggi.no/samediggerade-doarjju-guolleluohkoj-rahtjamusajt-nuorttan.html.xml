@@ -1,53 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>233</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/AEladus/Marijna-aeladusa/Samediggerade-doarjju-guolleluohkoj-rahtjamusajt-nuorttan</origFileName><parallel_text xml:lang="nob" location="sametingsraadet-stoetter-kystaksjonen.html"/><parallel_text xml:lang="sma" location="saemiedigkieraerie-goeoelemevierhtiegaemhpoem-daaarjohte-noerhtene.html"/><parallel_text xml:lang="sme" location="samediggeraddi-doarju-rahcamusa-guolleresurssaid-ovddas-davvin.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Sámediggeráde doarjju guolleluohkoj rahtjamusájt nuorttan / Marijna æládusá  / Æládus / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>219</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/AEladus/Marijna-aeladusa/Samediggerade-doarjju-guolleluohkoj-rahtjamusajt-nuorttan</origFileName><parallel_text xml:lang="nob" location="sametingsraadet-stoetter-kystaksjonen.html"/><parallel_text xml:lang="sma" location="saemiedigkieraerie-goeoelemevierhtiegaemhpoem-daaarjohte-noerhtene.html"/><parallel_text xml:lang="sme" location="samediggeraddi-doarju-rahcamusa-guolleresurssaid-ovddas-davvin.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Sámediggeráde>"
-	"ráde" N Sem/Org_Prod-cogn Sg Nom @SUBJ> #1->2
-		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #1->2
-: 
-"<doarjju>"
-	"doarjjot" <mv> V TV Ind Prs Sg3 @FMV #2->0
-: 
-"<guolleluohkoj>"
-	"luohkko" N Sem/Dummytag Pl Gen @>N #3->4
-		"guolle" N Sem/Ani-fish Cmp/SgNom Cmp #3->4
-: 
-"<rahtjamusájt>"
-	"rahtjamus" N Sem/Dummytag Pl Acc @<OBJ #4->2
-: 
-"<nuorttan>"
-	"nuorttan" Adv @<ADVL #5->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Marijna>"
-	"marijnna" A Attr @>N #7->8
-: 
-"<æládusá>"
-	"æládus" N Sem/Domain Pl Nom @<SUBJ #8->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #9->10
-: 
-"<Æládus>"
-	"æládus" N Sem/Domain Sg Nom @<SUBJ #10->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #11->12
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #12->2
-: 
-"<->"
-	"-" PUNCT MIDDLE #13->14
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #14->0
-: 
-"<¶>"
-	"¶" CLB #15->2
-:\n
-"<Sámediggeráde>"
 	"ráde" N Sem/Org_Prod-cogn Sg Nom @SUBJ> #1->2
 		"sámedigge" N Sem/Build_Org Cmp/SgNom Cmp #1->2
 : 

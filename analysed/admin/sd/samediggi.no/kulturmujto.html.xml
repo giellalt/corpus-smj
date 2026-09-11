@@ -1,47 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>686</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Biras-arealla-ja-kultursuodjalus/Kulturmujto</origFileName><parallel_text xml:lang="nob" location="kulturminner.html"/><parallel_text xml:lang="sma" location="kultuvremojhtesh.html"/><parallel_text xml:lang="sme" location="kulturmuittut.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Kulturmujto>"
-	"mujtto" N Sem/Prod-cogn Pl Nom @SUBJ> #1->3
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #1->3
-	"mujtto" N Sem/Prod-cogn Pl Nom @SUBJ> #1->3
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #1->3
-: 
-"</>"
-	"/" PUNCT MIDDLE #2->3
-: 
-"<Birás>"
-	"birástit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #3->0
-"<,>"
-	"," CLB #4->3
-: 
-"<areálla>"
-	"areálla" N Sem/Plc Sg Nom @<SUBJ #5->3
-: 
-"<ja>"
-	"ja" CC @CNP #6->5
-: 
-"<kultursuodjalus>"
-	"suodjalus" N Sem/Act Sg Nom @<SUBJ #7->5
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #7->5
-	"suodjalus" N Sem/Act Sg Nom @<SUBJ #7->5
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #7->5
-: 
-"</>"
-	"/" PUNCT MIDDLE #8->9
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #9->3
-: 
-"<->"
-	"-" PUNCT MIDDLE #10->11
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #11->0
-: 
-"<¶>"
-	"¶" CLB #12->3
-:\n
-"<Åtså>"
+<document xml:lang="smj" id="no_id"><header><title>Kulturmujto / Birás, areálla ja kultursuodjalus  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>676</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Biras-arealla-ja-kultursuodjalus/Kulturmujto</origFileName><parallel_text xml:lang="nob" location="kulturminner.html"/><parallel_text xml:lang="sma" location="kultuvremojhtesh.html"/><parallel_text xml:lang="sme" location="kulturmuittut.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Åtså>"
 	"åhtsåt" <mv> V TV Imprt Sg2 @FMV #1->0
 : 
 "<biednikdårjav>"
@@ -1629,7 +1588,6 @@
 "<,>"
 	"," CLB #7->8
 : 
-
 "<gånnå>"
 	"gånnå" Adv @ADVL> #8->10
 : 
@@ -1673,6 +1631,7 @@
 		"mujtto" N Sem/Prod-cogn Cmp/SgNom Cmp #1->2
 			"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #1->2
 : 
+
 "<vaddá>"
 	"vaddet" <mv> V TV Ind Prs Sg3 @FMV #2->0
 : 

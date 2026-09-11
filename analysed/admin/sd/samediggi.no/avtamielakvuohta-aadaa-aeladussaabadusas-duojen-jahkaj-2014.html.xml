@@ -1,64 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>128</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Avtamielakvuohta-aadaa-aeladussaabadusas-duojen-jahkaj-2014</origFileName><parallel_text xml:lang="nob" location="enighet-om-en-ny-naeringsavtale-for-duodji-for-2014.html"/><parallel_text xml:lang="sma" location="siemes-akten-orre-jielemelatjkoen-bijre-duadtan-2014.html"/><parallel_text xml:lang="sme" location="odda-duodjeealahussiehtadus-jagi-2014-varas-sohppojuvvon.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Avtamielakvuohta ådå æládussåbadusás duojen jahkáj 2014 / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>109</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Avtamielakvuohta-aadaa-aeladussaabadusas-duojen-jahkaj-2014</origFileName><parallel_text xml:lang="nob" location="enighet-om-en-ny-naeringsavtale-for-duodji-for-2014.html"/><parallel_text xml:lang="sma" location="siemes-akten-orre-jielemelatjkoen-bijre-duadtan-2014.html"/><parallel_text xml:lang="sme" location="odda-duodjeealahussiehtadus-jagi-2014-varas-sohppojuvvon.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Avtamielakvuohta>"
-	"avtamielakvuohta" N Sem/Semcon Sg Nom @HNOUN #1->0
-: 
-"<ådå>"
-	"ådå" A Attr @>N #2->3
-: 
-"<æládussåbadusás>"
-	"såbadus" N Sem/Prod-ling Sg Ela @ADVL> #3->13
-		"æládus" N Sem/Domain Cmp/SgNom Cmp #3->13
-	"såbadus" N Sem/Prod-ling Sg Gen PxSg3 @>N #3->13
-		"æládus" N Sem/Domain Cmp/SgNom Cmp #3->13
-: 
-"<duojen>"
-	"duodje" N Sem/Domain Sg Ine @ADVL> #4->13
-: 
-"<jahkáj>"
-	"jahke" N Sem/Time Sg Ill @<ADVL #5->1
-: 
-"<2014>"
-	"2014" Num Arab Sem/Year Pl Nom @N< #6->5
-	"2014" Num Arab Sem/Year Sg Nom @N< #6->5
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Artikler>"
-	"Artikler" ? @X #8->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #9->10
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #10->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #11->13
-: 
-"</>"
-	"/" PUNCT MIDDLE #12->13
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @HNOUN #13->5
-: 
-"</>"
-	"/" PUNCT MIDDLE #14->15
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #15->13
-: 
-"<->"
-	"-" PUNCT MIDDLE #16->17
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #17->15
-: 
-"<¶>"
-	"¶" CLB #18->1
-:\n
-"<Avtamielakvuohta>"
 	"avtamielakvuohta" N Sem/Semcon Sg Nom @HNOUN #1->0
 : 
 "<ådå>"

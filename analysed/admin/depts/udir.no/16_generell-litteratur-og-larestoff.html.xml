@@ -1,28 +1,10 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>2235</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://veiledninger.udir.no/Samisk%20andrespr%e5k/www.udir.no/Lareplaner/Veiledninger-til-lareplaner/Revidert-2013/Samisk-som-andrespraak/Samegiella-nubbengiellan-samegiella-2-ja-samegi/Hoyremeny-toppniva/Generell-litteratur-og-larestoff/index.html</origFileName><parallel_text xml:lang="nob" location="16_generell-litteratur-og-larestoff.html"/><parallel_text xml:lang="sma" location="16_generell-litteratur-og-larestoff.html"/><parallel_text xml:lang="sme" location="16_generell-litteratur-og-larestoff.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Udir.no>"
-	"Udir.no" N Prop Sem/Org Sg Nom @HNOUN #1->0
-	"Udir.no" URL #1->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #2->3
-: 
-"<Dábálasj>"
-	"dábálasj" A Attr @>N #3->4
-: 
-"<girjjálasjvuohta>"
-	"girjálasjvuohta" N Err/Orth Sem/Txt Sg Nom @HNOUN #4->1
-: 
-"<ja>"
-	"ja" CC @CNP #5->4
-: 
-"<oahppamusá>"
-	"oahppat" Ex/V TV Der/mus N Pl Nom @HNOUN #6->4
-: 
-"<¶>"
-	"¶" CLB #7->1
-:\n
-"<Dábálasj>"
+<document xml:lang="smj" id="no_id"><header><title>
+	
+                Udir.no - Dábálasj  girjjálasjvuohta ja oahppamusá
+            
+</title><genre code="admin"/><author><unknown/></author><wordcount>2229</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://veiledninger.udir.no/Samisk%20andrespr%e5k/www.udir.no/Lareplaner/Veiledninger-til-lareplaner/Revidert-2013/Samisk-som-andrespraak/Samegiella-nubbengiellan-samegiella-2-ja-samegi/Hoyremeny-toppniva/Generell-litteratur-og-larestoff/index.html</origFileName><parallel_text xml:lang="nob" location="16_generell-litteratur-og-larestoff.html"/><parallel_text xml:lang="sma" location="16_generell-litteratur-og-larestoff.html"/><parallel_text xml:lang="sme" location="16_generell-litteratur-og-larestoff.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Dábálasj>"
 	"dábálasj" A Attr @>N #1->2
 :  
 "<girjjálasjvuohta>"
@@ -1448,7 +1430,6 @@
 	"1991" Num Arab Sem/Year Pl Nom @<ADVL #9->6
 	"1991" Num Arab Sem/Year Sg Gen @<ADVL #9->6
 	"1991" Num Arab Sem/Year Sg Nom @<ADVL #9->6
-
 "<.>"
 	"." CLB #10->6
 : 
@@ -1469,6 +1450,7 @@
 	"haŋŋá" N Sem/Ani Pl Nom @SUBJ> #5->6
 	"haŋŋá" N Sem/Ani Sg Nom @SUBJ> #5->6
 : 
+
 "<boade>"
 	"boahtet" <mv> V IV Imprt Sg2 @FMV #6->0
 : 

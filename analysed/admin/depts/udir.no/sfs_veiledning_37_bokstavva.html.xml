@@ -1,37 +1,10 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>755</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://veiledninger.udir.no/Samisk%20som%20f%f8rstespr%e5k/www.udir.no/Lareplaner/Veiledninger-til-lareplaner/Revidert-2013/Veiledning-til-lareplan-i-Samisk-som-forstespra/Samegiella-vuostasjgiellan-same-1/Hoyremeny/Artiklerressurser/bokstavva/index.html</origFileName><parallel_text xml:lang="nob" location="sfs_veiledning_37_om-boksta.html"/><parallel_text xml:lang="sma" location="sfs_veiledning_37_om-bokstav.html"/><parallel_text xml:lang="sme" location="sfs_veiledning_37_om-bokstavopplaringe.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Udir.no>"
-	"Udir.no" URL #1->1
-: 
-"<->"
-	"-" PUNCT MIDDLE #2->3
-: 
-"<Bokstávvaåhpadusá>"
-	"åhpadus" N Sem/Edu Sg Gen @>P #3->4
-		"bokstávva" N Sem/Sign Cmp/SgNom Cmp #3->4
-: 
-"<birra>"
-	"birra" Po @ADVL> #4->6
-: 
-"<–>"
-	"–" PUNCT MIDDLE #5->6
-: 
-"<árvustallam>"
-	"árvustallam" N Sem/Act Gram/NomAct Sg Nom @HNOUN #6->7
-	"árvustallat" V TV Actio Nom @>N #6->7
-: 
-"<bargadahttijn>"
-	"bargadahttet" Ex/V TV Der/NomAg N Pl Ine @<ADVL #7->7
-	"bargadahttet" Ex/V TV Der/NomAg N Sg Com @<ADVL #7->7
-	"barggat" Ex/V TV Der/dahtte Ex/V Der/NomAg N Sg Com @<ADVL #7->7
-	"bargadit" Ex/V TV Der/Caus Ex/V Der/NomAg N Pl Ine @<ADVL #7->7
-	"bargadit" Ex/V TV Der/Caus Ex/V Der/NomAg N Sg Com @<ADVL #7->7
-	"barggat" Ex/V TV Der/dahtte Ex/V Der/NomAg N Pl Ine @<ADVL #7->7
-: 
-"<¶>"
-	"¶" CLB #8->8
-:\n
-"<Bokstávvaåhpadusá>"
+<document xml:lang="smj" id="no_id"><header><title>
+	
+                Udir.no - Bokstávvaåhpadusá birra – árvustallam bargadahttijn
+            
+</title><genre code="admin"/><author><unknown/></author><wordcount>748</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>http://veiledninger.udir.no/Samisk%20som%20f%f8rstespr%e5k/www.udir.no/Lareplaner/Veiledninger-til-lareplaner/Revidert-2013/Veiledning-til-lareplan-i-Samisk-som-forstespra/Samegiella-vuostasjgiellan-same-1/Hoyremeny/Artiklerressurser/bokstavva/index.html</origFileName><parallel_text xml:lang="nob" location="sfs_veiledning_37_om-boksta.html"/><parallel_text xml:lang="sma" location="sfs_veiledning_37_om-bokstav.html"/><parallel_text xml:lang="sme" location="sfs_veiledning_37_om-bokstavopplaringe.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Bokstávvaåhpadusá>"
 	"åhpadus" N Sem/Edu Sg Gen @>P #1->2
 		"bokstávva" N Sem/Sign Cmp/SgNom Cmp #1->2
 : 
@@ -1580,7 +1553,6 @@
 "<bokstávav>"
 	"bokstávva" N Sem/Sign Sg Acc @<OBJ #2->1
 : 
-
 "<mij>"
 	"mij" Pron Rel Sg Nom @SUBJ> #3->5
 : 
@@ -1609,6 +1581,7 @@
 "<ja>"
 	"ja" CC @CNP #4->3
 : 
+
 "<unnesbokstávatjav>"
 	"bokstávva" Ex/N Sem/Sign Der/Dimin N Sg Acc @<OBJ #5->3
 		"unne" A Cmp/Attr Cmp #5->3

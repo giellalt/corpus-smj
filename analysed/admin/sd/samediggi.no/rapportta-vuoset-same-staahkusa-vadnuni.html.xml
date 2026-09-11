@@ -1,58 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>236</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Rapportta-vuoset-same-staahkusa-vadnuni</origFileName><parallel_text xml:lang="nob" location="mangel-paa-samiske-leker-viser-rapport.html"/><parallel_text xml:lang="sma" location="saemien-staaaakegaevnieh-faaaatesieh-reektehtse-vuesehte.html"/><parallel_text xml:lang="sme" location="raporta-cajeha-ahte-sami-stoahkanhearvvat-vailot.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Rapportta vuoset sáme ståhkusa vádnuni / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>218</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Rapportta-vuoset-same-staahkusa-vadnuni</origFileName><parallel_text xml:lang="nob" location="mangel-paa-samiske-leker-viser-rapport.html"/><parallel_text xml:lang="sma" location="saemien-staaaakegaevnieh-faaaatesieh-reektehtse-vuesehte.html"/><parallel_text xml:lang="sme" location="raporta-cajeha-ahte-sami-stoahkanhearvvat-vailot.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Rapportta>"
-	"rappårttå" N Err/Orth Sem/Txt Sg Nom @SUBJ> #1->2
-: 
-"<vuoset>"
-	"vuosedit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #2->4
-	"vuosse" N Sem/Dummytag Err/Orth Sg Gen PxSg2 @>N #2->4
-: 
-"<sáme>"
-	"sáme" A Attr @>N #3->4
-: 
-"<ståhkusa>"
-	"stoagos" N Sem/Obj Pl Nom @SUBJ> #4->5
-: 
-"<vádnuni>"
-	"vádnunit" <mv> V IV Gram/3syll Ind Prs Pl3 @FMV #5->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Artikler>"
-	"Artikler" ? @X #7->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #8->9
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #9->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #10->12
-: 
-"</>"
-	"/" PUNCT MIDDLE #11->12
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @<SUBJ #12->5
-: 
-"</>"
-	"/" PUNCT MIDDLE #13->14
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #14->5
-: 
-"<->"
-	"-" PUNCT MIDDLE #15->16
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #16->0
-: 
-"<¶>"
-	"¶" CLB #17->5
-:\n
-"<Rapportta>"
 	"rappårttå" N Err/Orth Sem/Txt Sg Nom @SUBJ> #1->2
 : 
 "<vuoset>"

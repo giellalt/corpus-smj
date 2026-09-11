@@ -1,34 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>185</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/apningstider.107275.no.html</origFileName><parallel_text xml:lang="eng" location="apningstider.107275.no.html"/><parallel_text xml:lang="nob" location="apningstider.107275.no.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Åpningstider>"
-	"Åpningstider" ? @X #1->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #2->3
-: 
-"<Árran>"
-	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #3->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #4->5
-: 
-"<julevsáme>"
-	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #5->6
-: 
-"<guovdásj>"
-	"guovdásj" N Sem/Plc Sg Nom @X #6->0
-"</>"
-	"/" PUNCT MIDDLE #7->8
-"<lulesamisk>"
-	"lulesamisk" ? @X #8->0
-: 
-"<senter>"
-	"senter" ? @X #9->0
-: 
-"<¶>"
-	"¶" CLB #10->3
-:\n
-"<Mandag-Fredag>"
+<document xml:lang="smj" id="no_id"><header><title>Åpningstider - Árran - julevsáme guovdásj/lulesamisk senter</title><genre code="facta"/><author><unknown/></author><wordcount>178</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/apningstider.107275.no.html</origFileName><parallel_text xml:lang="eng" location="apningstider.107275.no.html"/><parallel_text xml:lang="nob" location="apningstider.107275.no.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Mandag-Fredag>"
 	"Mandag-Fredag" ? @X #1->0
 : 
 "</>"

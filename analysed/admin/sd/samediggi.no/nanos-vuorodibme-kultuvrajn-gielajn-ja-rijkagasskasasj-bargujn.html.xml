@@ -1,69 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>492</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Nanos-vuorodibme-kultuvrajn-gielajn-ja-rijkagasskasasj-bargujn</origFileName><parallel_text xml:lang="nob" location="sterk-satsning-paa-kultur-spraak-og-internasjonal-arbeid.html"/><parallel_text xml:lang="sma" location="naennoes-skreejreme-kultuvrese-gielese-jih-gaskenasjovnaale-barkose.html"/><parallel_text xml:lang="sme" location="nana-angirussamat-kultuvrras-gielas-ja-riikkaidgaskasas-barggus.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Nanos vuorodibme kultuvrajn, gielajn ja rijkagasskasasj bargujn / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>472</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Nanos-vuorodibme-kultuvrajn-gielajn-ja-rijkagasskasasj-bargujn</origFileName><parallel_text xml:lang="nob" location="sterk-satsning-paa-kultur-spraak-og-internasjonal-arbeid.html"/><parallel_text xml:lang="sma" location="naennoes-skreejreme-kultuvrese-gielese-jih-gaskenasjovnaale-barkose.html"/><parallel_text xml:lang="sme" location="nana-angirussamat-kultuvrras-gielas-ja-riikkaidgaskasas-barggus.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Nanos>"
-	"nanostit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #1->0
-: 
-"<vuorodibme>"
-	"vuorodibme" N Sem/Dummytag Gram/NomAct Sg Nom @<SUBJ #2->3
-	"vuorodit" V TV Gram/3syll Actio Nom @>N #2->3
-: 
-"<kultuvrajn>"
-	"kultuvrra" N Sem/Domain Pl Ine @<ADVL #3->1
-	"kultuvrra" N Sem/Domain Sg Com @<ADVL #3->1
-"<,>"
-	"," CLB #4->3
-: 
-"<gielajn>"
-	"giella" N Sem/Lang_Tool-catch Pl Ine @<ADVL #5->1
-	"giella" N Sem/Lang_Tool-catch Sg Com @<ADVL #5->1
-: 
-"<ja>"
-	"ja" CC @CNP #6->5
-: 
-"<rijkagasskasasj>"
-	"gaskas" Ex/N Sem/Plant Der/Dimin N Sg Nom @<SUBJ #7->1
-		"rijkka" N Sem/Org Cmp/SgGen Cmp #7->1
-: 
-"<bargujn>"
-	"barggo" N Sem/Act_Plc Sg Com @<ADVL #8->7
-: 
-"</>"
-	"/" PUNCT MIDDLE #9->10
-: 
-"<Artikler>"
-	"Artikler" ? @X #10->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #11->12
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #12->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #13->15
-: 
-"</>"
-	"/" PUNCT MIDDLE #14->15
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @<SUBJ #15->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #16->17
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #17->1
-: 
-"<->"
-	"-" PUNCT MIDDLE #18->19
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #19->0
-: 
-"<¶>"
-	"¶" CLB #20->1
-:\n
-"<Nanos>"
 	"nanos" A Attr @>N #1->2
 : 
 "<vuorodibme>"
@@ -1589,7 +1526,6 @@
 "<sámegielav>"
 	"sámegiella" N Sem/Lang Sg Acc @<OBJ #12->11
 : 
-
 "<ienep>"
 	"ienep" Adv @<ADVL #13->11
 : 
@@ -1655,6 +1591,7 @@
 "<.>"
 	"." CLB #15->5
 : 
+
 "<Sámedigge>"
 	"Sámedigge" N Prop Sem/Org Sg Nom @SUBJ> #1->2
 : 

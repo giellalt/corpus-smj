@@ -1,54 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>296</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Giellaguovdatja-li-ajnas-asadusa</origFileName><parallel_text xml:lang="nob" location="spraaksentrene-er-viktige-institusjoner.html"/><parallel_text xml:lang="sma" location="gielejarngh-vihkeles-institusjovnh.html"/><parallel_text xml:lang="sme" location="giellaguovddazat-leat-deatalas-asahusat.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Giellaguovdátja li ájnas ásadusá / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>279</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Giellaguovdatja-li-ajnas-asadusa</origFileName><parallel_text xml:lang="nob" location="spraaksentrene-er-viktige-institusjoner.html"/><parallel_text xml:lang="sma" location="gielejarngh-vihkeles-institusjovnh.html"/><parallel_text xml:lang="sme" location="giellaguovddazat-leat-deatalas-asahusat.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Giellaguovdátja>"
-	"giellaguovdásj" N Sem/Org Pl Nom @SUBJ> #1->2
-: 
-"<li>"
-	"liehket" <mv> V IV Ind Prs Pl3 @FMV #2->0
-: 
-"<ájnas>"
-	"ájnas" A Attr @>N #3->4
-: 
-"<ásadusá>"
-	"ásadus" N Sem/Org Pl Nom @<SPRED #4->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #5->6
-: 
-"<Artikler>"
-	"Artikler" ? @X #6->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #8->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #9->11
-: 
-"</>"
-	"/" PUNCT MIDDLE #10->11
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @<SUBJ #11->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #12->13
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #13->2
-: 
-"<->"
-	"-" PUNCT MIDDLE #14->15
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #15->0
-: 
-"<¶>"
-	"¶" CLB #16->2
-:\n
-"<Giellaguovdátja>"
 	"giellaguovdásj" N Sem/Org Pl Nom @SUBJ> #1->2
 : 
 "<li>"

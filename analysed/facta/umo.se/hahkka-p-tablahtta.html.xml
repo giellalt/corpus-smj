@@ -1,16 +1,10 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="swe"/><wordcount>552</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.umo.se/Andra-sprak/Lulesamiska/Hahkka-p-tablahtta</origFileName><parallel_text xml:lang="fin" location="jalkiehkaisypilleri.html"/><parallel_text xml:lang="fit" location="akyytti-p-pilleri.html"/><parallel_text xml:lang="sma" location="akute-p-pillere.html"/><parallel_text xml:lang="sme" location="fahkkatla-p-pillar.html"/><parallel_text xml:lang="swe" location="akut-p-piller.html"/><parallel_text xml:lang="rmu" location="kris-p-drabb.html"/><parallel_text xml:lang="rmy-rka" location="akutno-p-drab.html"/><parallel_text xml:lang="rmf" location="sigutno-p-pilleri-akut-p-pilleri.html"/><parallel_text xml:lang="rmy-rlo" location="akutno-p-piller-preventivno-tabletka.html"/><parallel_text xml:lang="rmn" location="akutno-pipula.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>
+	
+    Hähkka-p-tablähtta
+
+</title><genre code="facta"/><author><unknown/></author><translator><unknown/></translator><translated_from xml:lang="swe"/><wordcount>551</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.umo.se/Andra-sprak/Lulesamiska/Hahkka-p-tablahtta</origFileName><parallel_text xml:lang="fin" location="jalkiehkaisypilleri.html"/><parallel_text xml:lang="fit" location="akyytti-p-pilleri.html"/><parallel_text xml:lang="sma" location="akute-p-pillere.html"/><parallel_text xml:lang="sme" location="fahkkatla-p-pillar.html"/><parallel_text xml:lang="swe" location="akut-p-piller.html"/><parallel_text xml:lang="rmu" location="kris-p-drabb.html"/><parallel_text xml:lang="rmy-rka" location="akutno-p-drab.html"/><parallel_text xml:lang="rmf" location="sigutno-p-pilleri-akut-p-pilleri.html"/><parallel_text xml:lang="rmy-rlo" location="akutno-p-piller-preventivno-tabletka.html"/><parallel_text xml:lang="rmn" location="akutno-pipula.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Hähkka-p>"
-	"Hähkka-p" ? @X #1->0
-"<->"
-	"-" PUNCT MIDDLE #2->3
-"<tablähtta>"
-	"tablæhtta" N Sem/Food-med Sg Nom @HNOUN #3->0
-: 
-"<¶>"
-	"¶" CLB #4->3
-:\n
-"<Hähkka-p>"
 	"Hähkka-p" ? @X #1->0
 "<->"
 	"-" PUNCT MIDDLE #2->3
@@ -1526,7 +1520,6 @@
 "<nåv>"
 	"nåvti" Adv Sh @<ADVL #6->5
 : 
-
 "<ruvva>"
 	"ruvva" Adv @<ADVL #7->5
 : 
@@ -1538,6 +1531,7 @@
 "<,>"
 	"," CLB #10->8
 : 
+
 "<ietján>"
 	"ietján" Adv @<ADVL #11->9
 : 

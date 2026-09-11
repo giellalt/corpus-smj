@@ -1,77 +1,48 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id">
-  <header>
-    <title>Stivrrajådediddje Tone Finnesena buorástattalamhålla Árrana dutkamkonferánsan snjuktjamáno 21.-22. biejve jagen 2006 Ájluovtan Divtasvuonan</title>
-    <genre code="facta"/>
-    <author>
-      <person firstname="Tone" lastname="Finnesen" sex="f" born="" nationality="NO"/>
-    </author>
-    <translator>
-      <unknown/>
-    </translator>
-    <translated_from xml:lang="nob"/>
-    <year>2006</year>
-    <wordcount>497</wordcount>
-    <conversion_status type="standard"/>
-    <availability>
-      <free/>
-    </availability>
-    <submitter name="Trond Trosterud" email="trond.trosterud@hum.uit.no"/>
-    <origFileName>ToneFi210306_S.DOC</origFileName>
-    <metadata>
-      <uncomplete/>
-    </metadata>
-    <version>XSLtemplate  1.9 ; file-specific xsl  $Revision: 1.8 $; common.xsl  $Revision$; </version>
-  </header>
-  <body>
-    <dependency><![CDATA["<Stivrrajådedi>"
-	"Stivrrajådedi" ? @X #1->0
-: 
-"<ddje>"
-	"ddje" ? @X #2->0
+<document xml:lang="smj" id="no_id"><header><title>Stivrrajådediddje Tone Finnesena buorástattalamhålla Árrana dutkamkonferánsan snjuktjamáno 21.-22. biejve jagen 2006 Ájluovtan Divtasvuonan</title><genre code="facta"/><author><person firstname="Tone" lastname="Finnesen" sex="f" born="" nationality="NO"/></author><translator><unknown/></translator><translated_from xml:lang="nob"/><year>2006</year><wordcount>474</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Trond Trosterud" email="trond.trosterud@hum.uit.no"/><origFileName>ToneFi210306_S.DOC</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate  1.9 ; file-specific xsl  $Revision: 1.8 $; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Stivrrajådediddje>"
+	"stivrrajådediddje" N Sem/Hum Gram/NomAg Sg Nom @>N #1->2
+	"stivrrajådediddje" N Sem/Hum Gram/NomAg Pl Nom @HNOUN #1->2
 : 
 "<Tone>"
-	"Tone" N Prop Sem/Fem Attr @>N #3->4
+	"Tone" N Prop Sem/Fem Attr @>N #2->3
 : 
 "<Finnesena>"
-	"Finnesen" N Prop Sem/Sur Sg Gen @X #4->0
+	"Finnesen" N Prop Sem/Sur Sg Gen @X #3->0
 : 
-"<buorástattala>"
-	"buorástattala" ? @X #5->0
-: 
-"<mhålla>"
-	"mhålla" ? @X #6->0
+"<buorástattalamhålla>"
+	"buorástattalamhålla" ? @X #4->0
 : 
 "<Árrana>"
-	"Árran" N Prop Sem/Org Sg Gen @>N #7->8
+	"Árran" N Prop Sem/Org Sg Gen @>N #5->6
 : 
 "<dutkamkonferánsan>"
-	"konferánssa" N Sem/Event Sg Ine @ADVL> #8->9
-		"dutkam" N Sem/Act Gram/NomAct Cmp/SgNom Cmp #8->9
+	"konferánssa" N Sem/Event Sg Ine @<ADVL #6->1
+		"dutkam" N Sem/Act Gram/NomAct Cmp/SgNom Cmp #6->1
 : 
 "<snjuktjamáno>"
-	"snjuktjamánno" N Sem/Time Pl Nom @HNOUN #9->4
+	"snjuktjamánno" N Sem/Time Pl Nom @<ADVL #7->1
 : 
 "<21.-22.>"
-	"21.-22" A Arab Ord Attr @>N #10->11
+	"21.-22" A Arab Ord Attr @>N #8->9
 : 
 "<biejve>"
-	"biejvve" N Sem/Plc_Time Pl Nom @<ADVL #11->9
+	"biejvve" N Sem/Plc_Time Pl Nom @<ADVL #9->1
 : 
 "<jagen>"
-	"jahke" N Sem/Time Sg Ine @<ADVL #12->9
+	"jahke" N Sem/Time Sg Ine @<ADVL #10->1
 : 
 "<2006>"
-	"2006" Num Arab Sem/Year Sg Ine Attr @>N #13->14
+	"2006" Num Arab Sem/Year Sg Ine Attr @>N #11->12
 : 
 "<Ájluovtan>"
-	"Ájluokta" N Prop Sem/Plc Sg Ine @<ADVL #14->9
+	"Ájluokta" N Prop Sem/Plc Sg Ine @<ADVL #12->1
 : 
 "<Divtasvuonan>"
-	"Divtasvuodna" N Prop Sem/Plc Sg Ine @<ADVL #15->9
-:  
+	"Divtasvuodna" N Prop Sem/Plc Sg Ine @<ADVL #13->1
+:   
 "<¶>"
-	"¶" CLB #16->16
+	"¶" CLB #14->14
 :\n
 "<Sámediggepresidænnta>"
 	"presidænnta" N Sem/Hum Sg Nom @HNOUN #1->0
@@ -1186,15 +1157,15 @@
 : 
 "<(>"
 	"(" PUNCT LEFT #1->2
-: 
+:  
 "<www.odin.dep.no/aidnorsk/aktuelt/taler/politisk_ledelse/dok-bu.html>"
 	"www.odin.dep.no/aidnorsk/aktuelt/taler/politisk_ledelse/dok-bu.html" URL #2->2
-: 
+:  
 "<)>"
 	")" PUNCT RIGHT #3->2
 "<.>"
 	"." CLB #4->4
-:  
+:   
 "<¶>"
 	"¶" CLB #1->1
 :\n
@@ -1356,14 +1327,14 @@
 	"Hánsa" N Prop Sem/Mal Sg Ela @<ADVL #7->2
 	"Hánssa" N Prop Sem/Mal Sg Ela @<ADVL #7->2
 : 
-"<->"
-	"-" PUNCT MIDDLE #8->9
+"<–>"
+	"–" PUNCT MIDDLE #8->9
 : 
 "<Keviselie>"
 	"Keviselie" N Prop Sem/Mal Sg Nom @X #9->0
 : 
-"<->"
-	"-" PUNCT MIDDLE #10->11
+"<–>"
+	"–" PUNCT MIDDLE #10->11
 : 
 "<Hans>"
 	"Hans" N Prop Sem/Mal Attr @>N #11->12
@@ -1393,8 +1364,8 @@
 "<”>"
 	"”" PUNCT RIGHT #6->5
 : 
-"<->"
-	"-" PUNCT MIDDLE #7->13
+"<–>"
+	"–" PUNCT MIDDLE #7->13
 : 
 "<”>"
 	"”" PUNCT RIGHT #8->9
@@ -1574,13 +1545,13 @@
 "<Håkon>"
 	"Håkon" N Prop Sem/Mal Attr @>N #11->12
 : 
-
 "<M.>"
 	"M" N Sem/Sign ABBR Gram/TAbbr Sg Acc @>N #12->13
 	"M" N Sem/Sign ABBR Gram/TAbbr Sg Gen @>N #12->13
 : 
 "<Pettersen>"
 	"Pettersen" N Prop Sem/Sur Sg Nom @<SUBJ #13->7
+
 "<.>"
 	"." CLB #14->7
 : 
@@ -1720,80 +1691,5 @@
 "<¶>"
 	"¶" CLB #1->1
 :\n
-"<Adr>"
-	"adr." N Sem/Plc ABBR Gram/TAbbr Pl Nom @HNOUN #1->0
-"<:>"
-	":" CLB #2->1
-: 
-"<8270>"
-	"8270" Num Arab Sem/ID @>N #3->4
-	"8270" Num Arab TEL @>N #3->4
-: 
-"<Drag>"
-	"Drag" N Prop Sem/Plc Sg Nom @HNOUN #4->1
-	"Drag" N Prop Sem/Sur Sg Nom @HNOUN #4->1
-"</>"
-	"/" PUNCT MIDDLE #5->6
-"<Ájluokta>"
-	"Ájluokta" N Prop Sem/Plc Sg Nom @HNOUN #6->4
-: 
-"<Tlf>"
-	"tlf" N Sem/Obj-el ABBR Gram/TNumAbbr Pl Nom @HNOUN #7->6
-	"tlf" N Sem/Obj-el ABBR Gram/TNumAbbr Sg Nom @HNOUN #7->6
-"<:>"
-	":" CLB #8->1
-: 
-"<75 77 51 00>"
-	"75 77 51 00" Num Arab TEL @X #9->0
-: 
-"<Faks>"
-	"Faks" ? @X #10->0
-"<:>"
-	":" CLB #11->1
-: 
-"<75 77 51 01>"
-	"75 77 51 01" Num Arab TEL @X #12->0
-: 
-"<Org.nr>"
-	"Org.nr" URL #13->13
-"<:>"
-	":" CLB #14->1
-: 
-"<976550234>"
-	"976550234" Num Arab Sem/ID @>N #15->16
-	"976550234" Num Arab TEL @>N #15->16
-: 
-"<Bank>"
-	"Bank" N Prop Sem/Mal Sg Nom @HNOUN #16->7
-"<:>"
-	":" CLB #17->1
-: 
-"<4509.11.56885>"
-	"4509.11.56885" Num Arab Sem/ID @X #18->0
-: 
-"<¶>"
-	"¶" CLB #19->1
-:\n
-"<E-post>"
-	"E-post" ? @X #1->0
-"<:>"
-	":" CLB #2->4
-: 
-"<poassta@arran.no>"
-	"poassta@arran.no" URL #3->3
-: 
-"<Web>"
-	"Web" N Prop Sem/Org Sg Nom @HNOUN #4->0
-"<:>"
-	":" CLB #5->4
-: 
-"<www.arran.no>"
-	"www.arran.no" URL #6->6
-: 
-"<¶>"
-	"¶" CLB #7->4
-:\n
 
-]]></dependency>
-  </body>
-</document>
+]]></dependency></body></document>

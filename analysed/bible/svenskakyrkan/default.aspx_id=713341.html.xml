@@ -1,56 +1,8 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="bible"/><author><unknown/></author><wordcount>378</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.svenskakyrkan.se/default.aspx?id=713341</origFileName><parallel_text xml:lang="fin" location="default.aspx_id=642909.html"/><parallel_text xml:lang="sma" location="default.aspx_id=713329.html"/><parallel_text xml:lang="sme" location="default.aspx_id=713339.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>
+	Svieriga girkkon barggat la dåjmadit juoŋga åvdås masi jáhkká - Svenska kyrkan - Om oss
+</title><genre code="bible"/><author><unknown/></author><wordcount>363</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.svenskakyrkan.se/default.aspx?id=713341</origFileName><parallel_text xml:lang="fin" location="default.aspx_id=642909.html"/><parallel_text xml:lang="sma" location="default.aspx_id=713329.html"/><parallel_text xml:lang="sme" location="default.aspx_id=713339.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Svieriga>"
-	"svieriga" A Attr @>N #1->2
-: 
-"<girkkon>"
-	"girkko" N Sem/Build_Org Ess @ADVL> #2->3
-	"girkko" N Sem/Build_Org Sg Ine @ADVL> #2->3
-: 
-"<barggat>"
-	"barggat" <mv> V TV Inf @IMV #3->4
-: 
-"<la>"
-	"liehket" <aux> V IV Ind Prs Sg2 @FAUX #4->0
-	"liehket" <aux> V IV Ind Prs Sg3 @FAUX #4->0
-: 
-"<dåjmadit>"
-	"dåjmadit" <mv> V TV Gram/3syll Inf @IMV #5->4
-: 
-"<juoŋga>"
-	"juoga" Pron Indef Sg Gen @>P #6->7
-: 
-"<åvdås>"
-	"åvdås" Po @<ADVL #7->5
-: 
-"<masi>"
-	"mij" Pron Rel Sg Ill @ADVL> #8->9
-: 
-"<jáhkká>"
-	"jáhkket" <mv> V TV Ind Prs Sg3 @FS-N< #9->6
-: 
-"<->"
-	"-" PUNCT MIDDLE #10->11
-: 
-"<Svenska>"
-	"Svensk" N Prop Sem/Sur Sg Gen @X #11->0
-: 
-"<kyrkan>"
-	"kyrkan" ? @X #12->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #13->14
-: 
-"<Om>"
-	"om" N ABBR Gram/TNumAbbr Pl Nom @X #14->0
-: 
-"<oss>"
-	"oss" ? @X #15->0
-: 
-"<¶>"
-	"¶" CLB #16->4
-:\n
-"<Svieriga>"
 	"svieriga" A Attr @>N #1->2
 : 
 "<girkkon>"

@@ -1,21 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title>- Dan ájge ulmusj</title><genre code="facta"/><author><person firstname="Svein" lastname="Lund" sex="m" born="19511015" nationality="NO"/></author><translator><person firstname="Kaia" lastname="Kalstad" sex="f" born="1935" nationality="NO"/></translator><translated_from xml:lang="nno"/><year>2007</year><wordcount>2631</wordcount><conversion_status type="standard"/><availability><free/></availability><multilingual/><origFileName>http://skuvla.info/skolehist/kaia-s.htm</origFileName><parallel_text xml:lang="nno" location="kaia-n.htm"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 32948 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<->"
-	"-" PUNCT MIDDLE #1->2
-: 
-"<Dan>"
-	"dat" Pron Dem Sg Gen @>N #2->3
-: 
-"<ájge>"
-	"ájgge" N Sem/Time Pl Nom @HNOUN #3->0
-: 
-"<ulmusj>"
-	"ulmusj" N Sem/Hum Sg Nom @HNOUN #4->3
-: 
-"<¶>"
-	"¶" CLB #5->3
-:\n
-"<Artihkal>"
+<document xml:lang="smj" id="no_id"><header><title>- Dan ájge ulmusj</title><genre code="facta"/><author><person firstname="Svein" lastname="Lund" sex="m" born="19511015" nationality="NO"/></author><translator><person firstname="Kaia" lastname="Kalstad" sex="f" born="1935" nationality="NO"/></translator><translated_from xml:lang="nno"/><year>2007</year><wordcount>2627</wordcount><conversion_status type="standard"/><availability><free/></availability><multilingual/><origFileName>http://skuvla.info/skolehist/kaia-s.htm</origFileName><parallel_text xml:lang="nno" location="kaia-n.htm"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 32948 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Artihkal>"
 	"artihkal" N Sem/Txt Sg Nom @HNOUN #1->0
 : 
 "<girjes>"
@@ -1624,7 +1609,6 @@
 "<,>"
 	"," CLB #6->5
 : 
-
 "<javlaj>"
 	"javlla" N Sem/Time Pl Com @<ADVL #7->5
 	"javlla" N Sem/Time Pl Gen @<ADVL #7->5
@@ -1641,6 +1625,7 @@
 "<Tjuovo>"
 	"tjuovvot" <mv> V TV Imprt Sg2 @FMV #2->0
 : 
+
 "<sæmmi>"
 	"sæmmi" Adv @<ADVL #3->2
 	"sæmmi" Pron Indef Sg Nom @<SUBJ #3->2
@@ -3324,7 +3309,6 @@
 "<moares>"
 	"moarre" N Sem/Perc-emo_Wthr Sg Acc PxSg3 @OBJ> #10->11
 : 
-
 "<dárbaha>"
 	"dárbahit" <mv> V TV Gram/3syll Ind ConNeg @FS-N<IMV #11->6
 : 
@@ -3339,6 +3323,7 @@
 "<årruv>"
 	"årrot" <mv> V IV Ind Prt Sg1 @FMV #2->0
 : 
+
 "<sijdan>"
 	"sijdda" N Sem/Org Sg Ine @<ADVL #3->2
 "<,>"
@@ -5038,7 +5023,6 @@
 	"ietjá" Pron Indef Pl Nom @<SUBJ #4->2
 	"ietjá" Pron Indef Sg Gen @<SUBJ #4->2
 : 
-
 "<gå>"
 	"gå" CS @CVP #5->9
 : 
@@ -5054,6 +5038,7 @@
 : 
 "<váttse>"
 	"vádtset" <mv> V IV Imprt Sg2 @FS-<ADVL #9->2
+
 "<.>"
 	"." CLB #10->2
 : 
@@ -6524,7 +6509,6 @@
 "<mån>"
 	"mån" Pron Pers Sg1 Nom @SUBJ> #2->3
 : 
-
 "<lidjiv>"
 	"liehket" <mv> V IV Ind Prt Sg1 @FMV #3->0
 : 
@@ -6541,6 +6525,7 @@
 "<,>"
 	"," CLB #7->13
 : 
+
 "<åhpadiv>"
 	"åhpadit" <mv> V TV Gram/3syll Ind Prt Sg1 @FMV #8->3
 : 
@@ -8058,7 +8043,6 @@
 "<valla>"
 	"valla" CC @CVP #9->2
 : 
-
 "<ittjij>"
 	"ij" <aux> V IV Neg Ind Prt Sg3 @FAUX #10->2
 : 
@@ -8074,6 +8058,7 @@
 "<vájkkudam>"
 	"vájkkudit" <mv> V TV Gram/3syll PrfPrc @IMV #14->10
 : 
+
 "<julevsáme>"
 	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #15->16
 : 
@@ -9628,7 +9613,6 @@
 "<¶>"
 	"¶" CLB #3->2
 :\n
-
 "<Juska>"
 	"juska" Adv @ADVL> #1->6
 : 
@@ -9646,6 +9630,7 @@
 	"åhpadiddje" N Sem/Hum Gram/NomAg Ess @OPRED> #5->6
 	"åhpadiddje" N Sem/Hum Gram/NomAg Sg Ine @ADVL> #5->6
 : 
+
 "<hæjttám>"
 	"hiejttet" <mv> V TV PrfPrc @IMV #6->4
 "<,>"

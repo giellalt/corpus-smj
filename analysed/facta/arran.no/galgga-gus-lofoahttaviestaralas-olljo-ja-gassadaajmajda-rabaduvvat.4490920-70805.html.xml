@@ -1,64 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>67</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/galgga-gus-lofoahttaviestaralas-olljo-ja-gassadaajmajda-rabaduvvat.4490920-70805.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Galggá gus Lofoahtta/Viestarálas olljo- ja gássadåjmajda rabáduvvat? - Árran - julevsáme guovdásj/lulesamisk senter</title><genre code="facta"/><author><unknown/></author><wordcount>54</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/galgga-gus-lofoahttaviestaralas-olljo-ja-gassadaajmajda-rabaduvvat.4490920-70805.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Galggá>"
-	"galggat" <aux> V IV Ind Prs Sg3 @FAUX #1->0
-: 
-"<gus>"
-	"gus" Pcle Qst @PCLE #2->1
-: 
-"<Lofoahtta>"
-	"Lofoahtta" N Prop Sem/Plc Sg Nom @<SUBJ #3->1
-"</>"
-	"/" PUNCT MIDDLE #4->5
-"<Viestarálas>"
-	"Viestarálas" N Prop Sem/Plc Sg Nom @<SUBJ #5->1
-: 
-"<olljo->"
-	"oalljo" N Err/Orth Sem/Substnc Cmp/SgNom Cmp/SplitR Cmp @>N #6->8
-: 
-"<ja>"
-	"ja" CC @CNP #7->6
-: 
-"<gássadåjmajda>"
-	"doajmma" N Sem/Act Pl Ill @ADVL> #8->9
-		"gássa" N G3 Sem/Substnc Cmp/SgGen Cmp #8->9
-	"doajmma" N Sem/Act Pl Ill @ADVL> #8->9
-		"gássa" N G3 Sem/Substnc Cmp/SgNom Cmp #8->9
-	"doajmma" N Sem/Act Pl Ill @ADVL> #8->9
-		"gássa" N Sem/Ani Cmp/SgNom Cmp #8->9
-: 
-"<rabáduvvat>"
-	"rabádit" Ex/V Ex/TV Der/PassL <mv> V IV Inf @IMV #9->1
-	"rahpat" Ex/V Ex/TV Der/PassL <mv> V IV Inf @IMV #9->1
-"<?>"
-	"?" CLB #10->1
-: 
-"<->"
-	"-" PUNCT MIDDLE #1->2
-: 
-"<Árran>"
-	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #2->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #3->4
-: 
-"<julevsáme>"
-	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #4->5
-: 
-"<guovdásj>"
-	"guovdásj" N Sem/Plc Sg Nom @X #5->0
-"</>"
-	"/" PUNCT MIDDLE #6->7
-"<lulesamisk>"
-	"lulesamisk" ? @X #7->0
-: 
-"<senter>"
-	"senter" ? @X #8->0
-: 
-"<¶>"
-	"¶" CLB #9->2
-:\n
-"<Galggá>"
 	"galggat" <aux> V IV Ind Prs Sg3 @FAUX #1->0
 : 
 "<gus>"

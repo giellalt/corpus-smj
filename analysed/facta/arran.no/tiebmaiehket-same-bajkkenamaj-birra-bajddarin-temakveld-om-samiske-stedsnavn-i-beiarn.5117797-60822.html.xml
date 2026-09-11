@@ -1,68 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>438</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/tiebmaiehket-same-bajkkenamaj-birra-bajddarin-temakveld-om-samiske-stedsnavn-i-beiarn.5117797-60822.html</origFileName><parallel_text xml:lang="nob" location="tiebmaiehket-same-bajkkenamaj-birra-bajddarin-temakveld-om-samiske-stedsnavn-i-beiarn.5117797-60822.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Tiebmáiehket sáme bájkkenamáj birra Bájddárin / Temakveld om samiske stedsnavn i Beiarn - Árran - julevsáme guovdásj/lulesamisk senter</title><genre code="facta"/><author><unknown/></author><wordcount>420</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual/><origFileName>http://www.arran.no/tiebmaiehket-same-bajkkenamaj-birra-bajddarin-temakveld-om-samiske-stedsnavn-i-beiarn.5117797-60822.html</origFileName><parallel_text xml:lang="nob" location="tiebmaiehket-same-bajkkenamaj-birra-bajddarin-temakveld-om-samiske-stedsnavn-i-beiarn.5117797-60822.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Tiebmáiehket>"
-	"iehket" N Sem/Time Sg Nom @SUBJ> #1->11
-		"tiebmá" N Sem/Semcon Cmp/SgNom Cmp #1->11
-: 
-"<sáme>"
-	"sáme" A Attr @>N #2->3
-: 
-"<bájkkenamáj>"
-	"bájkkenamma" N Sem/Cat Pl Gen @>P #3->4
-: 
-"<birra>"
-	"birra" Po @ADVL> #4->14
-: 
-"<Bájddárin>"
-	"Bájdár" N Prop Sem/Plc Sg Ine @ADVL> #5->14
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Temakveld>"
-	"Temakveld" ? @X #7->0
-: 
-"<om>"
-	"om" N ABBR Gram/TNumAbbr Pl Nom @SUBJ> #8->11
-: 
-"<samiske>"
-	"samiske" ? @X #9->0
-: 
-"<stedsnavn>"
-	"stedsnavn" ? @X #10->0
-: 
-"<i>"
-	"ij" <aux> V IV Neg Ind Prs Sg2 @FAUX #11->0
-: 
-"<Beiarn>"
-	"Beiarn" N Prop Sem/Plc Sg Nom @<SUBJ #12->11
-: 
-"<->"
-	"-" PUNCT MIDDLE #13->14
-: 
-"<Árran>"
-	"árranit" <mv> V IV Gram/3syll Ind Prs Sg3 @FMV #14->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #15->16
-: 
-"<julevsáme>"
-	"julevsábme" N Sem/Hum_Lang Sg Gen @>N #16->17
-: 
-"<guovdásj>"
-	"guovdásj" N Sem/Plc Sg Nom @X #17->0
-"</>"
-	"/" PUNCT MIDDLE #18->19
-"<lulesamisk>"
-	"lulesamisk" ? @X #19->0
-: 
-"<senter>"
-	"senter" ? @X #20->0
-: 
-"<¶>"
-	"¶" CLB #21->11
-:\n
-"<Tiebmáiehket>"
 	"iehket" N Sem/Time Sg Nom @X #1->0
 		"tiebmá" N Sem/Semcon Cmp/SgNom Cmp #1->0
 : 

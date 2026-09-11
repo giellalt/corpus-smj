@@ -1,61 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>247</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Oahppe-oadtju-ienep-same-kulturmahtudagav</origFileName><parallel_text xml:lang="nob" location="studenter-faar-mer-samisk-kulturkunnskap.html"/><parallel_text xml:lang="sme" location="studeanttat-ozzot-eanet-sami-kulturmahtu.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Oahppe oadtju ienep sáme kulturmáhtudagáv / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>229</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Oahppe-oadtju-ienep-same-kulturmahtudagav</origFileName><parallel_text xml:lang="nob" location="studenter-faar-mer-samisk-kulturkunnskap.html"/><parallel_text xml:lang="sme" location="studeanttat-ozzot-eanet-sami-kulturmahtu.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Oahppe>"
-	"oahppe" N Sem/Hum Gram/NomAg Sg Nom @SUBJ> #1->2
-	"oahppat" V TV PrsPrc @X #1->2
-: 
-"<oadtju>"
-	"oadtjot" <mv> V TV Ind Prs Sg3 @FMV #2->0
-: 
-"<ienep>"
-	"ienep" A Gram/Comp Attr @>N #3->5
-: 
-"<sáme>"
-	"sáme" A Attr @>N #4->5
-: 
-"<kulturmáhtudagáv>"
-	"máhtudahka" N Sem/Edu Sg Acc @<OBJ #5->2
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #5->2
-	"máhtudahka" N Sem/Edu Sg Acc @<OBJ #5->2
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #5->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Artikler>"
-	"Artikler" ? @X #7->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #8->9
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #9->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #10->12
-: 
-"</>"
-	"/" PUNCT MIDDLE #11->12
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @<SUBJ #12->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #13->14
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @<SUBJ #14->2
-: 
-"<->"
-	"-" PUNCT MIDDLE #15->16
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #16->0
-: 
-"<¶>"
-	"¶" CLB #17->2
-:\n
-"<Oahppe>"
 	"oahppe" N Sem/Hum Gram/NomAg Sg Nom @SUBJ> #1->2
 	"oahppat" V TV PrsPrc @X #1->2
 : 

@@ -1,29 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>113</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/hamnna-ja-merrajaahtulakdivuda.5398397-99245.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Tysfjord>"
-	"Tysfjord" N Prop Sem/Plc Sg Nom @HNOUN #1->0
-: 
-"<kommune>"
-	"kommune" ? @X #2->0
-: 
-"<:>"
-	":" CLB #3->1
-: 
-"<Hámnna->"
-	"hámnna" N Sem/Plc Cmp/SgNom Cmp/SplitR Cmp @>N #4->6
-: 
-"<ja>"
-	"ja" CC @CNP #5->4
-: 
-"<merrajåhtulakdivuda>"
-	"divut" N Sem/Money Pl Nom @HNOUN #6->1
-		"jåhtulahka" N Sem/Act_Route Cmp/SgNom Cmp #6->1
-			"merra" N Sem/Plc Cmp/SgNom Cmp #6->1
-: 
-"<¶>"
-	"¶" CLB #7->1
-:\n
-"<Hámnna->"
+<document xml:lang="smj" id="no_id"><header><title>Tysfjord kommune : Hámnna- ja merrajåhtulakdivuda</title><genre code="admin"/><author><unknown/></author><wordcount>107</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/hamnna-ja-merrajaahtulakdivuda.5398397-99245.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Hámnna->"
 	"hámnna" N Sem/Plc Cmp/SgNom Cmp/SplitR Cmp @>N #1->3
 : 
 "<ja>"

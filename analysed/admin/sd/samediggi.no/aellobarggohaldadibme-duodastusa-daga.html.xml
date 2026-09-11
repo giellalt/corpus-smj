@@ -1,52 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>248</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/AEllobarggohaldadibme-duodastusa-daga</origFileName><parallel_text xml:lang="nob" location="en-reindriftsforvaltning-uten-legitimitet.html"/><parallel_text xml:lang="sma" location="akte-baaatsoeburriejreereme-bielelen-luhpiesvoete.html"/><parallel_text xml:lang="sme" location="boazodoallohalddaseapmi-legitimitehta-haga.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Ællobarggoháldadibme duodastusá dagá / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>232</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/AEllobarggohaldadibme-duodastusa-daga</origFileName><parallel_text xml:lang="nob" location="en-reindriftsforvaltning-uten-legitimitet.html"/><parallel_text xml:lang="sma" location="akte-baaatsoeburriejreereme-bielelen-luhpiesvoete.html"/><parallel_text xml:lang="sme" location="boazodoallohalddaseapmi-legitimitehta-haga.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Ællobarggoháldadibme>"
-	"háldadibme" N Sem/Act_Org Gram/NomAct Sg Nom @HNOUN #1->0
-		"ællobarggo" N Sem/Domain Cmp/SgNom Cmp #1->0
-: 
-"<duodastusá>"
-	"duodastus" N Sem/Txt Sg Gen @>P #2->3
-: 
-"<dagá>"
-	" dagá" Po @ADVL> #3->10
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Artikler>"
-	"Artikler" ? @X #5->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #7->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #8->10
-: 
-"</>"
-	"/" PUNCT MIDDLE #9->10
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @HNOUN #10->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #11->12
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #12->10
-: 
-"<->"
-	"-" PUNCT MIDDLE #13->14
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #14->12
-: 
-"<¶>"
-	"¶" CLB #15->1
-:\n
-"<Ællobarggoháldadibme>"
 	"háldadibme" N Sem/Act_Org Gram/NomAct Sg Nom @HNOUN #1->0
 		"ællobarggo" N Sem/Domain Cmp/SgNom Cmp #1->0
 : 

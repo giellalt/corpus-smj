@@ -1,18 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="facta"/><author><unknown/></author><wordcount>5118</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.samediggi.se/1089</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Ordbank>"
-	"Ordbank" ? @X #1->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #2->3
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #3->0
-: 
-"<¶>"
-	"¶" CLB #4->3
-:\n
-"<ÅLLESTJÅHKANIMÁJRAS>"
+<document xml:lang="smj" id="no_id"><header><title>Ordbank - Sametinget</title><genre code="facta"/><author><unknown/></author><wordcount>5115</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer+apertium@mm.st"/><multilingual><language xml:lang="swe"/><language xml:lang="smj"/></multilingual><origFileName>http://www.samediggi.se/1089</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision: 104145 $; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<ÅLLESTJÅHKANIMÁJRAS>"
 	"ájras" N Sem/Hum Sg Nom @SUBJ> #1->0
 		"ållestjåhkanibme" N Sem/Event Gram/NomAct Cmp/SgNom Cmp #1->0
 : 

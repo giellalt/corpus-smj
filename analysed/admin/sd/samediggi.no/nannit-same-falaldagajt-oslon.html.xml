@@ -1,58 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>222</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Kultuvrraiellem/Arena-same-kulturdaajmadibmaj/Nannit-same-falaldagajt-Oslon</origFileName><parallel_text xml:lang="nob" location="styrke-det-samiske-tilbudet-i-oslo.html"/><parallel_text xml:lang="sma" location="saemien-faalenassem-oslosne-naennoestehtedh.html"/><parallel_text xml:lang="sme" location="nannet-sami-falaldaga-oslos.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Nannit sáme fálaldagájt Oslon. / Arena sáme kulturdåjmadibmáj / Kultuvrraiellem / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>208</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Kultuvrraiellem/Arena-same-kulturdaajmadibmaj/Nannit-same-falaldagajt-Oslon</origFileName><parallel_text xml:lang="nob" location="styrke-det-samiske-tilbudet-i-oslo.html"/><parallel_text xml:lang="sma" location="saemien-faalenassem-oslosne-naennoestehtedh.html"/><parallel_text xml:lang="sme" location="nannet-sami-falaldaga-oslos.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Nannit>"
-	"nannit" <mv> V TV Inf @IMV #1->0
-: 
-"<sáme>"
-	"sáme" A Attr @>N #2->3
-: 
-"<fálaldagájt>"
-	"fálaldahka" N Sem/Prod-cogn Pl Acc @<OBJ #3->1
-: 
-"<Oslon>"
-	"Oslo" N Prop Sem/Plc Sg Ine @<ADVL #4->1
-	"Oslo" N Prop Sem/Sur Sg Ine @<ADVL #4->1
-"<.>"
-	"." CLB #5->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #1->2
-: 
-"<Arena>"
-	"ariedná" N Err/Orth Sem/Plc Pl Nom @HNOUN #2->0
-: 
-"<sáme>"
-	"sáme" A Attr @>A #3->3
-: 
-"<kulturdåjmadibmáj>"
-	"dåjmadibme" N Sem/Org Gram/NomAct Sg Ill @<ADVL #4->2
-		"kultuvrra" N Sem/Domain Cmp/Unass Cmp #4->2
-	"dåjmadibme" N Sem/Org Gram/NomAct Sg Ill @<ADVL #4->2
-		"kultuvrra" N Sem/Dummytag Cmp/Unass Cmp #4->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #5->6
-: 
-"<Kultuvrraiellem>"
-	"iellem" N Sem/Time Gram/NomAct Sg Nom @HNOUN #6->4
-		"kultuvrra" N Sem/Domain Cmp/SgNom Cmp #6->4
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #8->6
-: 
-"<->"
-	"-" PUNCT MIDDLE #9->10
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #10->8
-: 
-"<¶>"
-	"¶" CLB #11->2
-:\n
-"<Nannit>"
 	"nannit" <mv> V TV Inf @IMV #1->0
 : 
 "<sáme>"

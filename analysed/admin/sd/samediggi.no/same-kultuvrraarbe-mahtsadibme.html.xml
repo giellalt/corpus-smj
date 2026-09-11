@@ -1,53 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>340</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Same-kultuvrraarbe-mahtsadibme</origFileName><parallel_text xml:lang="nob" location="samisk-kulturarv.html"/><parallel_text xml:lang="sma" location="baaaastedefoeresjimmie-saemien-kultuvreaerpeste.html"/><parallel_text xml:lang="sme" location="kulturarbi-ruovttolutta.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Sáme kultuvrraárbe máhtsadibme / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>324</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Same-kultuvrraarbe-mahtsadibme</origFileName><parallel_text xml:lang="nob" location="samisk-kulturarv.html"/><parallel_text xml:lang="sma" location="baaaastedefoeresjimmie-saemien-kultuvreaerpeste.html"/><parallel_text xml:lang="sme" location="kulturarbi-ruovttolutta.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Sáme>"
-	"sáme" A Attr @>N #1->2
-: 
-"<kultuvrraárbe>"
-	"árbbe" N Sem/Dummytag Sg Gen @>N #2->3
-		"kultuvrra" N Sem/Domain Cmp/SgNom Cmp #2->3
-: 
-"<máhtsadibme>"
-	"máhtsadibme" N Sem/Act Gram/NomAct Sg Nom @HNOUN #3->0
-	"máhtsadit" V TV Gram/3syll Actio Nom @X #3->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Artikler>"
-	"Artikler" ? @X #5->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #7->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #8->10
-: 
-"</>"
-	"/" PUNCT MIDDLE #9->10
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @X #10->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #11->12
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @X #12->0
-: 
-"<->"
-	"-" PUNCT MIDDLE #13->14
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @X #14->0
-: 
-"<¶>"
-	"¶" CLB #15->3
-:\n
-"<Sáme>"
 	"sáme" A Attr @>N #1->2
 : 
 "<kultuvrraárbe>"

@@ -1,67 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>285</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/vuorbbadusaj-ja-vuododusaj-oahttse-galgga-12-milliarda-kraavnaa-juogadit-lassearvvodivudin-luojvoj-siebrijda-ja-organisasjaavnaajda.5504660-99245.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Tysfjord>"
-	"Tysfjord" N Prop Sem/Plc Sg Nom @HNOUN #1->0
-: 
-"<kommune>"
-	"kommune" ? @X #2->0
-: 
-"<:>"
-	":" CLB #3->1
-: 
-"<Vuorbbádusáj>"
-	"vuorbbádus" N Sem/Dummytag Pl Com @ADVL> #4->12
-	"vuorbbádus" N Sem/Dummytag Pl Gen @>N #4->12
-: 
-"<ja>"
-	"ja" CC @CNP #5->4
-: 
-"<vuododusáj>"
-	"vuododus" N Sem/Dummytag Pl Com @ADVL> #6->4
-	"vuododus" N Sem/Dummytag Pl Gen @>N #6->4
-: 
-"<oahttse>"
-	"oahttse" N Sem/Hum Sg Nom @SUBJ> #7->8
-: 
-"<galggá>"
-	"galggat" <aux> V IV Ind Prs Sg3 @FAUX #8->0
-: 
-"<1,2>"
-	"1,2" Num Arab Sem/Time-clock Pl Nom @<SUBJ #9->8
-	"1,2" Num Arab Sem/Time-clock Sg Nom @<SUBJ #9->8
-	"1,2" Num Arab Sg Nom @<SUBJ #9->8
-: 
-"<milliarda>"
-	"milliarda" ? @X #10->0
-: 
-"<kråvnå>"
-	"kråvnnå" N Sem/Clth-jewl_Curr Sg Gen @Num< #11->9
-: 
-"<juogadit>"
-	"juogadit" <mv> V TV Gram/3syll Inf @IMV #12->8
-: 
-"<lasseárvvodivudin>"
-	"divut" N Sem/Money Ess @<OPRED #13->12
-		"lasseárvvo" N Sem/Dummytag Cmp/SgNom Cmp #13->12
-	"divut" N Sem/Money Sg Ine @<ADVL #13->12
-		"lasseárvvo" N Sem/Dummytag Cmp/SgNom Cmp #13->12
-: 
-"<luojvoj>"
-	"luojvvo" N Sem/Dummytag Pl Gen @>N #14->15
-: 
-"<siebrijda>"
-	"siebrre" N Sem/Org Pl Ill @<ADVL #15->12
-: 
-"<ja>"
-	"ja" CC @CNP #16->15
-: 
-"<organisasjåvnåjda>"
-	"organisasjåvnnå" N Sem/Org Pl Ill @<ADVL #17->15
-: 
-"<¶>"
-	"¶" CLB #18->1
-:\n
-"<Vuorbbádusáj>"
+<document xml:lang="smj" id="no_id"><header><title>Tysfjord kommune : Vuorbbádusáj ja vuododusáj oahttse galggá 1,2 milliarda kråvnå juogadit lasseárvvodivudin luojvoj siebrijda ja organisasjåvnåjda</title><genre code="admin"/><author><unknown/></author><wordcount>268</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/vuorbbadusaj-ja-vuododusaj-oahttse-galgga-12-milliarda-kraavnaa-juogadit-lassearvvodivudin-luojvoj-siebrijda-ja-organisasjaavnaajda.5504660-99245.html</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Vuorbbádusáj>"
 	"vuorbbádus" N Sem/Dummytag Pl Com @ADVL> #1->9
 	"vuorbbádus" N Sem/Dummytag Pl Gen @>N #1->9
 : 

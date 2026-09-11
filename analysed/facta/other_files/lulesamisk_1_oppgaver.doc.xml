@@ -1,26 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id">
-  <header>
-    <title>Julevsámegiella 1</title>
-    <genre code="facta"/>
-    <author>
-      <person firstname="Berit Ellen" lastname="Bongo" sex="f" born="1976" nationality="NO"/>
-    </author>
-    <year>2002</year>
-    <wordcount>326</wordcount>
-    <conversion_status type="standard"/>
-    <availability>
-      <free/>
-    </availability>
-    <submitter name="Børre Gaup" email="borre.gaup@samediggi.no"/>
-    <origFileName>Lulesamisk_1_oppgaver.doc</origFileName>
-    <metadata>
-      <uncomplete/>
-    </metadata>
-    <version>XSLtemplate  1.14 ; file-specific xsl  $Revision: 1.1 $; common.xsl  $Revision$; </version>
-  </header>
-  <body>
-    <dependency><![CDATA["<Julevsámegiella>"
+<document xml:lang="smj" id="no_id"><header><title>Julevsámegiella 1</title><genre code="facta"/><author><person firstname="Berit Ellen" lastname="Bongo" sex="f" born="1976" nationality="NO"/></author><year>2002</year><wordcount>327</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Børre Gaup" email="borre.gaup@samediggi.no"/><origFileName>Lulesamisk_1_oppgaver.doc</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate  1.14 ; file-specific xsl  $Revision: 1.1 $; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Julevsámegiella>"
 	"julevsámegiella" N Sem/Lang Sg Nom @HNOUN #1->0
 : 
 "<1.>"
@@ -70,7 +50,7 @@
 : 
 "<TÆKSTATJOAHKKÁJ>"
 	"tækstatjoahkke" N Sem/Dummytag Sg Ill @<ADVL #2->1
-:  
+: 
 "<¶>"
 	"¶" CLB #3->1
 :\n
@@ -255,7 +235,6 @@
 	"gåvvå" N Sem/Prod-vis Sg Nom @HNOUN #1->0
 : 
 "<3>"
-	"3" Num Arab Sem/Time-clock Sg Gen @ADVL> #2->1
 	"3" Num Arab Sem/Time-clock Pl Nom @HNOUN #2->1
 	"3" Num Arab Sg Nom @HNOUN #2->1
 	"3" Num Arab Sem/Time-clock Sg Nom @HNOUN #2->1
@@ -263,26 +242,35 @@
 "<Sámiid>"
 	"Sámiid" ? @X #3->0
 : 
-"<Vuorká-DávviratII>"
-	"Vuorká-DávviratII" ? @X #4->0
-"<->"
-	"-" PUNCT MIDDLE #5->6
-"<OASSE>"
-	"oasse" N Sem/Part Sg Nom @HNOUN #6->9
-"<:>"
-	":" CLB #7->1
-: 
-"<DAHKAMUSÁV>"
-	"dahkamus" N Sem/Semcon Sg Acc @OBJ> #8->10
-: 
-"<MÁHTÁ>"
-	"máhttet" <aux> V TV Ind Prs Sg2 @FAUX #9->0
-: 
-"<VÁLLJIT>"
-	"válljit" <mv> V TV Inf @IMV #10->9
+"<Vuorká-Dávvirat>"
+	"Vuorká-Dávvirat" ? @X #4->0
 : 
 "<¶>"
-	"¶" CLB #11->1
+	"¶" CLB #5->1
+:\n
+"<II-OASSE>"
+	"oasse" N Sem/Part Sg Nom @HNOUN #1->4
+		"II" N Prop Sem/Org ACR Cmp/OblHyph Cmp #1->4
+	"oasse" N Sem/Part Sg Nom @HNOUN #1->4
+		"II" N Prop Sem/Org ACR Dyn Cmp/OblHyph Cmp #1->4
+	"oasse" N Sem/Part Sg Nom @HNOUN #1->4
+		"II" N Prop Sem/Org ACR Dyn Err/Orth Cmp/Hyph Cmp #1->4
+	"oasse" N Sem/Part Sg Nom @HNOUN #1->4
+		"II" N Prop Sem/Org ACR Err/Orth Cmp/Hyph Cmp #1->4
+"<:>"
+	":" CLB #2->4
+: 
+"<DAHKAMUSÁV>"
+	"dahkamus" N Sem/Semcon Sg Acc @OBJ> #3->5
+: 
+"<MÁHTÁ>"
+	"máhttet" <aux> V TV Ind Prs Sg2 @FAUX #4->0
+: 
+"<VÁLLJIT>"
+	"válljit" <mv> V TV Inf @IMV #5->4
+: 
+"<¶>"
+	"¶" CLB #6->4
 :\n
 "<Vállji>"
 	"válljit" <mv> V TV Imprt Sg2 @FMV #1->0
@@ -1358,6 +1346,4 @@
 	"¶" CLB #6->1
 :\n
 
-]]></dependency>
-  </body>
-</document>
+]]></dependency></body></document>

@@ -1,45 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>46</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/index.php?id=5236784&amp;showtipform=1&amp;cat=99352&amp;gb=</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
-<body><dependency><![CDATA["<Tysfjord>"
-	"Tysfjord" N Prop Sem/Plc Sg Nom @HNOUN #1->0
-: 
-"<kommune>"
-	"kommune" ? @X #2->0
-: 
-"<:>"
-	":" CLB #3->1
-: 
-"<Rørvik>"
-	"Rørvik" N Prop Sem/Sur Sg Nom @SUBJ> #4->6
-: 
-"<gård>"
-	"gård" ? @X #5->0
-: 
-"<ásat>"
-	"ásadit" <mv> V TV Gram/3syll Ind Prs Sg3 @FMV #6->0
-: 
-"<rabás>"
-	"rabás" A Attr @>N #7->8
-: 
-"<biejvev>"
-	"biejvve" N Sem/Plc_Time Sg Acc @<ADVL #8->6
-: 
-"<->"
-	"-" PUNCT MIDDLE #9->10
-: 
-"<Tips>"
-	"Tips" ? @X #10->0
-: 
-"<en>"
-	"ij" <aux> V IV Neg Ind Prs Du1 @S< #11->1
-: 
-"<venn>"
-	"venn" ? @X #12->0
-: 
-"<¶>"
-	"¶" CLB #13->1
-:\n
-"<Rørvik>"
+<document xml:lang="smj" id="no_id"><header><title>Tysfjord kommune : Rørvik gård ásat rabás biejvev  - Tips en venn</title><genre code="admin"/><author><unknown/></author><wordcount>34</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="swe"/><language xml:lang="nob"/><language xml:lang="smj"/></multilingual><origFileName>https://www.tysfjord.kommune.no/index.php?id=5236784&amp;showtipform=1&amp;cat=99352&amp;gb=</origFileName><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<body><dependency><![CDATA["<Rørvik>"
 	"Rørvik" N Prop Sem/Sur Sg Nom @SUBJ> #1->3
 : 
 "<gård>"

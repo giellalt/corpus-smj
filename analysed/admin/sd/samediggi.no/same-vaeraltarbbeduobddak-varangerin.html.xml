@@ -1,56 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>538</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Same-vaeraltarbbeduobddak-Varangerin</origFileName><parallel_text xml:lang="nob" location="et-samisk-verdensarvsted-i-varanger.html"/><parallel_text xml:lang="sma" location="akte-saemien-vearteneaerpiesijjie-varangerisnie.html"/><parallel_text xml:lang="sme" location="sami-mailmmiarbebaiki-varjjagis.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Sáme væráltárbbeduobddák Varangerin / Artikler / Valgperiode 2009 - 2013 / Arkiv  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>522</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Arkiv/Valgperiode-2009-2013/Artikler/Same-vaeraltarbbeduobddak-Varangerin</origFileName><parallel_text xml:lang="nob" location="et-samisk-verdensarvsted-i-varanger.html"/><parallel_text xml:lang="sma" location="akte-saemien-vearteneaerpiesijjie-varangerisnie.html"/><parallel_text xml:lang="sme" location="sami-mailmmiarbebaiki-varjjagis.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Sáme>"
-	"sáme" A Attr @>N #1->2
-: 
-"<væráltárbbeduobddák>"
-	"duobddák" N Sem/Plc Sg Nom @HNOUN #2->0
-		"árbbe" N Sem/Dummytag Cmp/SgNom Cmp #2->0
-			"værált" N Sem/Plc Cmp/SgNom Cmp #2->0
-	"duobdá" N Sem/Plc Err/Orth Sg Nom @HNOUN #2->0
-		"árbbe" N Sem/Dummytag Cmp/SgNom Cmp #2->0
-			"værált" N Sem/Plc Cmp/SgNom Cmp #2->0
-: 
-"<Varangerin>"
-	"Varanger" N Prop Sem/Plc Sg Ine Err/Orth @ADVL> #3->10
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Artikler>"
-	"Artikler" ? @X #5->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #6->7
-: 
-"<Valgperiode>"
-	"Valgperiode" ? @X #7->0
-: 
-"<2009 - 2013>"
-	"2009 - 2013" Num Arab TEL @>N #8->10
-: 
-"</>"
-	"/" PUNCT MIDDLE #9->10
-: 
-"<Arkiv>"
-	"Arkiv" N Prop Sem/Obj Sg Nom @HNOUN #10->2
-: 
-"</>"
-	"/" PUNCT MIDDLE #11->12
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #12->10
-: 
-"<->"
-	"-" PUNCT MIDDLE #13->14
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #14->12
-: 
-"<¶>"
-	"¶" CLB #15->2
-:\n
-"<Sáme>"
 	"sáme" A Attr @>N #1->2
 : 
 "<væráltárbbeduobddák>"
@@ -1587,7 +1537,6 @@
 	"åssko" N Sem/Prod-cogn Pl Nom @<SUBJ #4->3
 	"åssko" N Sem/Prod-cogn Sg Gen @<ADVL #4->3
 : 
-
 "<ja>"
 	"ja" CC @CNP #5->4
 : 
@@ -1633,6 +1582,7 @@
 "<ja>"
 	"ja" CC @CNP #19->18
 : 
+
 "<dálásjájgev>"
 	"dálásjájgge" N Sem/Time Sg Acc @<ADVL #20->18
 "<.>"

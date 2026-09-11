@@ -1,39 +1,6 @@
 <?xml version='1.0' encoding='utf8'?>
-<document xml:lang="smj" id="no_id"><header><title/><genre code="admin"/><author><unknown/></author><wordcount>850</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Sammedikke-birra/Duogasj/Rievtesvuoda</origFileName><parallel_text xml:lang="nob" location="rettigheter.html"/><parallel_text xml:lang="sma" location="reaktah.html"/><parallel_text xml:lang="sme" location="vuoigatvuodat.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
+<document xml:lang="smj" id="no_id"><header><title>Rievtesvuoda / Duogásj / Sámmedikke birra  / Sámedigge - Sametinget</title><genre code="admin"/><author><unknown/></author><wordcount>840</wordcount><conversion_status type="standard"/><availability><free/></availability><submitter name="Kevin Brubeck Unhammer" email="unhammer@fsfe.org"/><multilingual><language xml:lang="nob"/><language xml:lang="eng"/><language xml:lang="smj"/><language xml:lang="sme"/></multilingual><origFileName>http://www.samedigge.no/layout/set/print/Sammedikke-birra/Duogasj/Rievtesvuoda</origFileName><parallel_text xml:lang="nob" location="rettigheter.html"/><parallel_text xml:lang="sma" location="reaktah.html"/><parallel_text xml:lang="sme" location="vuoigatvuodat.html"/><metadata><uncomplete/></metadata><version>XSLtemplate $Revision$; file-specific xsl  Revision; common.xsl  $Revision$; </version></header>
 <body><dependency><![CDATA["<Rievtesvuoda>"
-	"rievtesvuohta" N Sem/Rule Pl Nom @HNOUN #1->0
-: 
-"</>"
-	"/" PUNCT MIDDLE #2->3
-: 
-"<Duogásj>"
-	"duogásj" N Sem/Feat Gram/Dimin Sg Nom @HNOUN #3->1
-: 
-"</>"
-	"/" PUNCT MIDDLE #4->5
-: 
-"<Sámmedikke>"
-	"sámedigge" N Err/Orth Sem/Build_Org Sg Gen @>P #5->6
-: 
-"<birra>"
-	"birra" Po @ADVL> #6->8
-: 
-"</>"
-	"/" PUNCT MIDDLE #7->8
-: 
-"<Sámedigge>"
-	"Sámedigge" N Prop Sem/Org Sg Nom @HNOUN #8->3
-: 
-"<->"
-	"-" PUNCT MIDDLE #9->10
-: 
-"<Sametinget>"
-	"Sametinget" N Prop Sem/Org Sg Nom @HNOUN #10->8
-: 
-"<¶>"
-	"¶" CLB #11->1
-:\n
-"<Rievtesvuoda>"
 	"rievtesvuohta" N Sem/Rule Pl Nom @HNOUN #1->0
 : 
 "<¶>"
@@ -1580,7 +1547,6 @@
 "<ja>"
 	"ja" CC @CVP #40->32
 : 
-
 "<dåjmadit>"
 	"dåjmadit" <mv> V TV Gram/3syll Inf @IMV #41->37
 : 
@@ -1615,6 +1581,7 @@
 "<guosská>"
 	"guosskat" <mv> V IV Ind Prs Sg3 @FS-N< #2->0
 : 
+
 "<álggoálmmugijt>"
 	"álggoálmmuk" N Sem/Group_Hum Pl Acc @<OBJ #3->2
 : 
